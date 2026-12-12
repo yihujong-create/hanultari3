@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c0f1a">
+<title>한울타리 볼링클럽</title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAABh0SURBVHhe7Z35k1zVdcdlEJukWXq2XqaXmenZp2ef6b17ZlqAxKYFxC6QRJwq4jKminJsHCeOHdsJsZ0ElzeC7ZRTCdjGUYITExNsUwaHxIaASRwFScBIQhL4vzip73nvNdKbGalfT/f0u++eHz41jOjp7vfe+d57zrnnnrtpS0vwY02t4cNbm0OCoBWw+03bWkL/1uyLUlNrWBC0Ana/yVQCbWsJCYJWwO5FAIK2iAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSIAQWtEAILWiAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSIAQWtEAILWiAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSIAQWtEAILWiAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSIAQWtEAILWiAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSKADWCryZaWEF3RHKTLm4N0WXOQNjcF6JKmAH2gKUCXNgVoc5Px73jNlc1Bfj3+zv5+Qu0QAdSBq0zj3rQN+PknDBzG3OULU6Q9QvGOKI12xmja30vzgV6a6Oqhoc4Y9bZHqbstQu2t3SwEiMN4Dz//NwQCYdg/U6gOEUANuKo5xAZuGWpLa4gSXT10XXiA7usdoT8amqS/TszSD2fS9LO5LP0imaNfpQr0erpIb2QX6M3cIv1vpkivpgv0n6k8vTCfo+fmsvT9qRT9xdg0PdSfoDtiw7QYirNAIAxLWJhNZJaoHhFAlWAUhvsCQ8TvGMHvjA3TF0en6ZnZDP0mU6Tl/CKdLZSYdwpLdDK/xP/2Vm6Rjf54bpGO5hboaHaBjpm/4/+9nVvk153KL9HpwhK9WyjxT/zNy6kCPTGZpIcHJ2hneIB62iNl8WF2EDE4QwTgABiXZWxwc2b8vfTQQIKenknRkewCG+mZQolO5JfYoDG6/1+NwHtBKBDBO/klFhUE9XIqT4+Pz9HtsSGKtkdMlynAs4T9+wsrEQFUAAx/kxmswm//UHyMfjCVYqO0DBEGbzfaemO5TxAewOzwlcQs7Y0McqxhzQr26xHeRwRwAeDmYDSFq5MO9NGXx2bYtYFLAvfkWG6lUTYSiAEz0On8Ev18PkcPxBMUaYuwEJBhsl+fIAJYE4z4lzUFqRSK0zfH59g/x2iPn3bDcxuYGZbzRuzwy1SePj4wzlknCAFBc9Mq16srIgAbcBlgKHP+XvrOxDydMEfVRrg4tQBBNYTw63SBPjYwTp144Nv8kko1EQGYIKiFYfh9YfrU0CQHnDB8/LQblYpACO8VS5yG3RMZ5GAeMY39PuiG9gKAOwBjgLuDXPuL8zkeMVVwdaoBATtSst8en6Pxrh4jo7XKfdEFrQXA2Z1tfgr5wpxKhI+PFKbdaLwGYoQzhSU6klmgD/aOcpCPIFnH2EBLAeBBo9YGxo/VVay8vlss1TRvrwJwi84WlugrYzPs+iHjZb9XXkc7AcD4EegiG/JgfIxTh3ALsJBlNxAdgOjh8iE2yAb7tAuQtRIAjB/TfXNLiL6RmKX3TF9fV+M/F2td4+7YsFZxgTYCgPEjt4+p/smpJGdEdHN5LgQGAbhEEAJWuuEOwU2030evoYUA2Pi3Bbhw7EezGZ7y7QZQNZkiHUkX6Egqb/xMF+mI9W/87wX+fcXfuRCIADMiAuQ/GJygS82aIi8Hx54XgGX8qOH5+XyWc/v2B++Ycwz8jfwSHS9dS2/tvJGWb9pDJ/buo5O33EYn9uzj39/ccQMdXbjaeL0iQsCiHwaJR0am6IomY4OO/b56BU8LwDJ+1NAj08Opv1UeeKVYIzqM/s2dN7Khn75zP5259yCdPXiIzh68j84eOPQ++LcDh+jMPQfoxM376GixxO9hf183ggXA3xZL9KcjU/QBD7tDnhWAFfAGfGGuz8fIX7XxY8RPFejo4tW0vGsvnb5rf9nIYfww8AvCArmPxWLNBis+w4VABEiT/v7AuGezQ54UgJXqbGkJ0Xenkuvy+S03Z3nXHjZmGHJFRr8K+NtTt92x4jPczDFzn8MH+0ZZBF7bcONJAWC6vrwpSF9HqrNYpfGbfv6b117PI/d6DP88ERw4RG9ec50yswDAWglWyLHPwNoB5xU8JwAub9jqpwfjiapTnTzq46HvvoXOHjjI2A25WiCk5d03s0tl/1y3AtcRWzT/O1OkRGeM4yqvZIY8JQAj6DXKG6w9t/aHeTGQzjy6sJ3euf0uY9RfxYjXA2YABMRrzQBGLb+xywtxCwrXcC321200xpbPEj09neaFRKyk2++/inhKAJc2BbmwDbuhUN5gf4gXA6PysdK1dPque8rZm1qDzNDynltWCACGj0WoE/lF7giBTThw4f5ucp5eSRU4g4WFqqoD+RqBWfUzQ5M8C3ghHvCMALY0h+iypgA9lpjloNepoWDkP759h2GkdTJ+gPd+67qbznOBkG3BiP8P0ylupdLW2m12nDD6ACGN+0B/gtumQCROr62WHDVXi3d7JB7wjADg99/bM8wlzU79fozGRxevoTP7762r8YOz9x7khTNrBrBG/k8NTpQrVPHTGl2RekSpMq5vuCPKKV24RY0UAQJi9C/CfmM0ALM/C5XwhAA2Nwcp3Bbh/a/LTv3lTJHewEbyO++uv/EfOESnbr2DP9P6fLg2j47NlPfr2q/tXPCaeHuUm2q9nXd4nTUGrhBWilVPjSovAGtTy+dHprim3/6gLgZG4pM331qXgNcOp0Cvvb7s/sCnh2hj7VHelWa/ttXATIBNLHCZ7NeykaBcAsF5PhhXOiukvABw87OBvqqyPlaev94jP0Dwe+rW283PNmYAZHn+ZHiSjdp+XWuBWQIVrWivCAHZr2mjsBqBIW7ZYjbztX9XFVBaAOjJiRv/vamk8xERbgi6rG2A68MLaPsPcCkFqkXx+fD9kanCBnUnO7Gs7nTYwlnJNeNzEGQDp7HRxcD7IeY60DOibECstABw028ID3CrQKcPF24IKjXrbvzm6G9kfvLlz4dBYgTPBfocd2fAdX9uZPKCJR5wUSAQBNhWL1IIDrOO05nyQiAg/ul8ljNXKs4CygoA2RG4A09OVjH6g0yRA9J6C4BXfnftXTXvjya4xWDckQCMmCdAfzYyxaPviuvKLnCWCO+Pvb77okPc1S4V6KNdkUH60ug0r+hWdc/WAKLa32PsJLN/X7ejrABgBEuhfl41ddy7J1Pk0uTTd99Tk/qetYDxY38A7wOw7QWAgcJQnRqOIfwAPTGV5NHdfm1YrT08naJ5fy/fI7w3BHbuOQOJzh5u+oXXOp05VwMzy49m0mazgZXf2c0oKQAjNx6gb03MVbXBBaMxFr2Qk7cbbU1A+TNKHlDzs4rxW6CH57fG53jRq9JSY7wWm3vQo9TuymBUR/VrqzlArJaetGYQFAt+LTFb1f2zw2JGsVx0yJGY3YCSArCa1XJ//VUeyMV4P/tTewEYxXOH6O0bdhtuzxrGD6w4YDHUz4ZzsVSi0azXT18YnV5huPDxX0sXabADxWoXfi9jr0SQO0i/mMzRcm7lTOIUzGZPTaW4w16lYnYDSgoAD/jTw5NV5f0BDBM1P7V2fxDsYrPM8WuuN41/5WfbOZlfpJ/OZctdnFcbtQGfCrO1i26LDXHsYBc+Nq58YnDcUUoVr/2d3lFejLN/L6fgoA+IEAOTk5im0SgnABhCR2s3PT+XZf/f/iAqAqu/aBGIOv8azAIY8cHJvfvoDZQpOCh1Rj4doycK4BCoWn66dWgeOlnAUJHyvb9vtLwAde57oD4H4O+xfdF+z9YCbuRAR5Reg0tYg1bvyEp9cnBCKTdIOQHAf70+PMCB13oCOBjp8o176N11rABbho9dXsev3smjfjUb3yEC63q+OjZDt0WH+PSZoY4YFUNxblOC88XgZ6/Wxwhu1H8k81wOcrFyinOBu+JrDdGPZzM1aQmJluw/mcuST6GUqFICgHuAEe6vxmZW+MCOwSyAysZb76B3DznY7WUGuPiJlV3EEnB17GnOasDoDncEMwJ+/x8z0LV6lq4leLhELyRz1OlzZnjw1bGK+/RMuqrycTv4fvie13Qjpql8JmokSgkAoxt8ZdTP1KQMwFwNRp4eK7VWF4cVcMcHw+hRNId6/mOlHeXN8pX4+k6AIUEMwO7rr4Z1eF5ve8TRkUiWO4kYpFbFdRDrn5tFcvbPcyNKCaBW7s95mHt/0a0Bq7UojMPIDrcGGD1+buGszvHSDnojv2i4OjUY8WuFMfIu0s7uAUeGh/uJ9QIulahBDADgBiGeUWVlWDEB+OkTgxNrroCuB+7mhi5uZq1OmXLnN9Poq/DxawUMfa2aHqwBYBcZMjCVpCGtvdOool23O3kOEBK+36y/l9PV9s91G8oIAA8VUzYK31ZbAfUqMCZcrxUHwPVD9svaL2y5SPiJWYB3am3tWjOdagHjzwXj/Hf2BbX1gjjmQK8aBXLKCIC3BnZE6RUsYtX4gbkRZHrgl8Pdg+gf7E9w4V8m0Ec7wgOcGfrbiXkWBITBr88t0uuZAm3HwtpWI5WKgWPl7rIuHqFfSubLf2v//PUAcSJRcckaq9FuQhkB1MX/dykwSIz6v0rluVzaWATD+oBV02PU9cDAt3f30/PzWXaBrPYluD9wFQc7ouY2S+P1SCL0tEfpw/EEvZ4p1u1cBHwHxAEqpEMVEoCfHuwf4xVP+w33EjBIjMo4q2wMZ3iZi2D2+wGs0ohYe+S8vcJGh+cSG/n3p5L0yMg09/j8+8l5+q80OkyUeBath/EDfD4qTse6Yq7fM6yQAAL0l7XI/7scTn9mF4ythhWUNVi9kEa7YnwU6rnpYRgiRnnEDwCzyka4j4grsDebXTGXrwcoIQC0PNnSEqSnNAiAUaL8uWHnm80hlo/EEzWp66kF+B4HFdgppoQA4LsG2yJcuViTBTCXYh3GPdnV4ziFiJ5I0fYIL4htxCh/Mcr7nWUGWD/IXIyYNfCqntheCfD9/3nGaD145Sr34UJgtsB9+puJ+XIpRSPBDIB1CQjZyUy20SghANzEpL+3XCJgv9lewVrMqtZo4G4g2K3HQqFT4Kpiu6rb9wcoIQBMo1d397P7U0ltjKrAbcDplWvt5roYEAD6dl5os/xGYc1mrS5PhSojgFuig55fA8D1/cDss+N01LTapTw2PsuBtP29Nxos4mF9Aj2M3HzGmCIC8HPvGa+nQJG2RO5+oMN5/txqmOWWRAECcVTtonrXyR6FjUYZAWDrnhum9noDkX8UZ3JVsAZw3j3i5sAjNW13sh4gZuw0w8qzkxLtjUYNAZj9MKvdA6wSGL2xuR1Zr0py6FgIwyahYFuYT8JEObL9PRsBBPDrTJHrt0QA6wSGcA+7QO54uPXEqgP619kMlzhA/GsFxEaLEz+1t3aXG4TVq7zBKeIC1RA8ZHQ4g2F4OQi24Maz+SUe0a3thbgHyPNjNOWKTvPfsBHeOgbW/j6NBJWpOKknKEHw+sHDvjE8UK50tN9sL2IVxcElQgOrmyKDNNYZo3hHlN0j7P764uh0eb+A/e8bDZ7Vs3MZ6nC4T3mjUUMATcY6AKZVL68DrAauF6M7UqRYCUeWCJvlrU0xbl0YhHjRyQJnNWMxzP5M3YISAsDKKLooH8vVbu+qalir4Agu8dPtMyFmJXSKQ5yyVjm3G1BCAPB50SMHNeZuHfGE88FiHBblqi3r2CiUEACCKPSx/FkN23cI9QUZuz8cQpc4Zwt6G40SAkBZAAKpJ7EfQINUqBeAALAwV8laRiNRQgCAd4St0hVZcB+IT7Agh8SFzAA1AjfyoX737HgS1gaBOjJVE109FZ9+2SgUEoCfe964MectnI9RCZpz/RoAUEYAyAQNdMbMVt4SCLsZuKlYvMPo7+YMEFBGAMglX9US4nNpa9HJWKgfEMDv9o26PgAGyggA4Ib+8dCkK7b8CauDlWssWPJhHS73/4FiAghwHICDIuw3XnAH6AcE/7/TF3a9/w+UEsBlTUHqa49ydzM3tP4QVgL358tjM46OamokSgnA2vf69Rod7ynUFqsy9aaws3MKGolSAgC4sTiP1joN3f4QhMaB9Cf2MKBsxc17AM5FOQFgd1HIF6aXkjnedGF/CELjQHLis9wNTo3RHygnAIAbjHOoJBvkHlCmjgFpIRhXIvtjoaQAEGAtheKccdBtg4xbwdrMv8yk+flgvcb+zNyKkgKwqkO/O5XkvbP2hyFsLIjFkJRQofrTjpICALjRu8w1AQmGGwu2P+KoVZwMqUrwa6GsAFAagXMD/mk6LXsEGgwalt3fN6bc6A+UFQDADb89NiTBcANB3f+/J3MU8IVd3f9nLZQWAOIA9NJ/ZjYtZdIN4r1CiT4SV3P0B0oLwDgfK0A7u/vZD9W1Y0SjwKDz7GxGSd/fQmkBAGSEkBb9amKGzhZLrmkN6HWQfkbq8zqz7AGDkf3ZqIDyAgCoDxrqxCmJRVe0BtcBBL5fS8zwopfTswzchCcEANBE9sPxMXpPgw7SjQY1P+jRhF5NTg/zcxueEcCVZlr0e1NJzgqJK1QfjEWvJT6wRNXA91w8IwDuk98UoIGOKL2SKnDvTPvDE9YPZljU+1+yLcBHOdmfg2p4RgAWcIXQSRkBmrRRrB2YUVGC/txshjpbu2mzB4wfeE4ACMisvcO/lXigZryFNHN2gZKBXqWzPnY8JwBg5aRxaooO54rVG8ykOH3mUO+I47PL3I4nBYDR6dKmIC/P46ghBG0SFFcHRn0MIh/HwX3b/EqnPFfDkwIAvErcFOATVXB0KKpGRQTOQMYHQe8jI1Oc7lShy4NTPCsAYJVKTHb10KvpAi/diwgqA8aPGAo9/q9oCipZ6FYJnhaABabufLCPRYBMhojgwlgj/7fH57jYEG0pvRL02tFCAAAiQLfiF5I56TB9AY6ZPv+XRqf5bC8vGz/QRgAA7hAaa6F8WrJD54NZEU2HsbXxk4MTtLkpQJd73PiBVgKwYgK/L0xPTCbZx5XFsvePZMXi4e+ZO7uQSva68QOtBADwUK2D2z4zPMmBMcomdI4LzhaW6OVUgW4wS5tV6uqwXrQTAIAIkNXAw745OshnDujYahGzH1xBdNdAuhj3w+39/GuNlgKwsMomhjtifO4AXCJd9hMgG4a+Sg8PjnOwq1Izq1rCAtjSHDq8tSXM5cQ6sRW0dBsHuTWH6IF4gl5LF/mM26NZbwoBAsds9/RMhhaD/bRpa4AuM++D/f7oAOx+k88XPNzRHqI2X0BL2n0Bamr10yXNnTTuj9DjE9McFJ7Ie8ctOpaF4W9nd++B/mG+7s3NXeXrt98TXYDdb0qEfIcnwu00FmrTnt5AK/UEWumeeIyem0vRO/kSi0HV5ltcyJYv0fHsIj02MUHFqJ+6/S00GPStuHYdgd1vGg35Do+H22k01KY9uCkjoTaKBlooEWqjDw300TOzSTqZLzGq9CJFTh+u3JHMAj0+MUm7erqpJ9BCfcHWFdesM7B7EcAaDAV9FAm00HDQR4f6e+jwzBz70BhR38q5b1ZA3AK37Ux+O72eLtCj4+O0IxakWKCFjR/Ctl+j7ogAKmAo5OMZAW7Dvr4wPTqeoF8ks+wawUXCcU2NEgNmpOXcEosS//3D2Xl6eHiQFqJ+/s4Y8cXw10YE4IDhUBuPpDCsme4OOtjfQ9+cnKRX0vmyEcJNqpcg8J4Y5d/OGcIDCG5/Mp+mz4+O0k093TxrhQMtFBdXpyJEAFWC2QBCgCAykS7aH4/RZ0dH6KnpWfplKseu0ql8iU4XtvNPCARuE8QB/xzBKYwZRm2B3/Hv+P94HV6PWQbCMsRlFPE9n0yz8D46NMC+/XionV01BPAQqf27CmsjAlgncC8Ggj72s2GE/cFWSoc76ba+CD00NEBfSIzRdyan6cdzSXoplaWX03l6LVOg32SKZfcFhm2deol+O6+m8yyiF5MZ+seZOfrGxAR9enSY7h/oo+t7QjTZ3c7Cs4weo779ewmVIQKoMZYgLFcp4m8uuyNwm7KRLipFA2zIN/eG6a54lO7t76Hb+yK0u7ebdsRC7L+nwp1s6MMh473C/mYWGXx6GLz49bVBBLABwFhhyHCbIA4IAoaM0RtGbblS+B3/D7MIXgdDx9+JsdcPEYCgNSIAQWtEAILWiAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSIAQWtEAILWiAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSIAQWtEAILWiAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSIAQWtEAILWiAAErREBCFojAhC0RgQgaI0IQNAaEYCgNSIAQWtEAILWiAAErTEF0PbsVLSDfxEEnYDd/z9ruxoR8CcXggAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<style id="hucss">
+:root{--bg:#0c0f1a;--s1:#131928;--s2:#1b2236;--s3:#26324c;--bdr:#2d3d5c;--red:#f25555;--ora:#f0a832;--grn:#36d27c;--blu:#5fb0ff;--pur:#b19cff;--txt:#eef2ff;--txt2:#a5b2cd;--ink:#1b2440;--paper:#f4f3ef;--pen:#1f3fae;--mark:#d42f2f;--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{font-size:16px;-webkit-text-size-adjust:100%}html.big{font-size:18.5px}
+html,body{height:100%;background:var(--bg);color:var(--txt);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;overflow:hidden;overscroll-behavior:none}
+button,input,select,textarea{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;touch-action:manipulation}
+[hidden]{display:none!important}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--blu);outline-offset:1px}
+#app{position:fixed;inset:0;display:flex;flex-direction:column;max-width:760px;margin:auto}
+header{background:linear-gradient(160deg,#2a0d10,var(--s1));border-bottom:1px solid #5b2430;padding:calc(8px + var(--sat)) 12px 8px}
+.h1row,.h2row{display:flex;align-items:center;gap:8px}.logo{font-size:1.2rem;font-weight:900;color:#ff6b6b;flex:1;letter-spacing:-.02em}
+.sync{font-size:.75rem;color:var(--txt2);padding:6px}.who{font-size:.8rem;border:1px solid var(--bdr);border-radius:99px;padding:5px 12px;background:var(--s2)}
+.h2row{margin-top:6px}.dnav{width:44px;height:38px;border-radius:10px;background:var(--s2);font-size:1.3rem;line-height:1}.dnav:disabled{opacity:.3}
+.dcur{flex:1;height:38px;border-radius:10px;background:var(--s2);font-weight:700;font-size:.95rem}
+main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px 10px 36px}
+main.kpopen{padding-bottom:340px}
+nav{display:flex;background:var(--s1);border-top:1px solid var(--bdr);padding-bottom:var(--sab)}
+nav button{flex:1;padding:8px 2px 7px;color:var(--txt2);font-size:.72rem;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:54px}
+nav #mic svg{width:28px;height:28px;stroke-width:2}nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}nav .on{color:#ff7b7b;font-weight:700}
+#mic{flex:0 0 62px;height:62px;min-height:62px;margin:-18px 4px 0;border-radius:50%;background:#d63a3f;box-shadow:0 4px 14px #0009;padding:0;justify-content:center;border:4px solid var(--s1)}
+#mic svg,.micbig svg,.kmic svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kmic svg{width:22px;height:22px}
+#toast{position:fixed;left:50%;bottom:calc(140px + var(--sab));transform:translateX(-50%);background:#fff;color:#111;padding:10px 16px;border-radius:12px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;z-index:60;max-width:88vw;text-align:center}#toast.on{opacity:1}
+/* 공통 */
+.card{background:var(--s1);border:1px solid var(--bdr);border-radius:14px;padding:13px;margin-bottom:10px}
+.card h3{font-size:.92rem;margin-bottom:9px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sub{color:var(--txt2);font-size:.82rem;line-height:1.5}.row{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #222c45}.row:first-of-type{border-top:0}
+.row .g{flex:1;min-width:0}.num{font-variant-numeric:tabular-nums;font-weight:700}
+.btn{min-height:46px;border-radius:12px;background:var(--s3);padding:10px 14px;font-weight:700;font-size:.92rem;width:100%}.btn.p{background:#d63a3f;color:#fff}.btn.g{background:#1c8a50;color:#fff}.btn.d{color:#ff8a8a}.btn:disabled{opacity:.4}
+.btns{display:flex;gap:8px;margin-top:10px}.btns.wrap{flex-wrap:wrap}.btns.wrap .btn{width:auto;flex:1 1 44%}
+.mini{font-size:.8rem;padding:8px 11px;border-radius:9px;background:var(--s3);min-height:36px;width:auto}
+.tabs{display:flex;gap:6px;margin-bottom:10px;overflow-x:auto;scrollbar-width:none}.tabs button{flex:1 0 auto;padding:10px 12px;border-radius:10px;background:var(--s1);border:1px solid var(--bdr);font-size:.88rem;color:var(--txt2)}.tabs .on{background:#d63a3f;border-color:#d63a3f;color:#fff;font-weight:700}
+.red{color:var(--red)}.grn{color:var(--grn)}.blu{color:var(--blu)}.ora{color:var(--ora)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{padding:8px 11px;border-radius:99px;background:var(--s3);font-size:.84rem}.chip.on{background:#1c6b45}.chip.bk{background:#1f4f86}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}.sb{background:var(--s1);border:1px solid var(--bdr);border-radius:12px;padding:11px 4px;text-align:center}.sb b{display:block;font-size:1.25rem;font-variant-numeric:tabular-nums}.sb span{font-size:.74rem;color:var(--txt2)}
+.teams{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px;margin-bottom:10px}.tm{border-radius:12px;border:1px solid;padding:10px 4px;text-align:center}.tm b{font-size:1.35rem;display:block;font-variant-numeric:tabular-nums}.tm small{font-size:.74rem;color:var(--txt2);display:block;line-height:1.5}
+.tA{border-color:#2f6eae;background:#0d1e33}.tB{border-color:#23834f;background:#0d2b1a}.tC{border-color:#a33c3c;background:#2b0d0d}.tD{border-color:#6e57b5;background:#1a0d2b}.tE{border-color:#a8832b;background:#2b220d}.tF{border-color:#2a8f96;background:#0d282b}
+.tl{display:flex;align-items:center;gap:5px;padding:5px 4px;border-top:1px solid #222c45;border-radius:8px}.tl .g{flex:1;min-width:0;font-weight:700}.tl.me{background:#2d62d833}.tb{width:40px;height:40px;border-radius:10px;background:var(--s3);color:var(--txt2);font-weight:700;border:2px solid transparent;flex:none}.tb.on{color:#fff;border-width:2px}.tb.on.tA{background:#2f6eae}.tb.on.tB{background:#23834f}.tb.on.tC{background:#a33c3c}.tb.on.tD{background:#6e57b5}.tb.on.tE{background:#8f6c1a}.tb.on.tF{background:#1f7a80}
+.rk{width:30px;text-align:center;font-weight:900;font-size:1rem}
+.badge{font-size:.7rem;background:var(--s3);border-radius:6px;padding:2px 6px;margin-left:4px;color:var(--txt2);white-space:nowrap}
+label.f{display:block;font-size:.82rem;color:var(--txt2);margin:10px 0 5px}
+input[type=text],input[type=password],input[type=number],input[type=date],input[type=tel],select,textarea{width:100%;min-height:46px;background:var(--s2);border:1px solid var(--bdr);border-radius:11px;padding:10px 12px;font-size:16px}
+textarea{resize:vertical;min-height:80px;line-height:1.5}
+/* ── 기록지 (종이) ── */
+.paper{background:var(--paper);color:var(--ink);border-radius:4px;padding:14px 5px 16px;box-shadow:0 8px 24px #0008;margin:0 -5px}
+.ptitle{text-align:center;font-size:1.2rem;font-weight:500;letter-spacing:.04em}
+.pdate{display:block;margin:6px 8px 8px auto;font-size:.92rem;color:var(--ink);min-height:34px}.pdate i{font-style:normal;color:var(--pen);font-weight:700;font-size:1.1rem;margin:0 3px}
+.sh{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+.sh th,.sh td{border:1px solid #30363f;padding:0;text-align:center;height:40px;font-size:13px;overflow:hidden}
+.sh th{font-weight:600;font-size:11px;height:34px;background:#eae8e1}
+.sh td button{width:100%;height:39px;color:inherit;font-size:inherit;padding:0;position:relative;display:block;white-space:nowrap}
+.sh .no{font-size:10.5px;color:#444}.sh .no em{display:block;font-style:normal;font-weight:900;font-size:12.5px;color:var(--pen);line-height:1}
+.sh .av{color:var(--pen);font-size:13px}.sh .nm{font-weight:700;font-size:13.5px;letter-spacing:-.03em;color:var(--ink)}
+.sh .sc{color:var(--pen);font-weight:700;font-size:14.5px}
+.sh .sc .u{display:inline-flex;align-items:center;justify-content:center;min-width:31px;height:27px;border:1.7px solid var(--mark);border-radius:50%;color:var(--mark)}
+.sh .sc sup{position:absolute;top:1px;right:1px;font-size:10px;color:var(--mark);font-weight:900;line-height:1}
+.sh .tsum td{background:#e9edf7;font-weight:800;border-top:2px solid #30363f;border-bottom:2px solid #30363f;line-height:1.05}.sh .tsum .tsl{text-align:right;padding-right:8px;color:var(--ink);font-size:13px}.sh .tsum .tsl small{font-weight:500;color:#4a5160;font-size:11px}.sh .tsum .tot i.h,.sh .tsum .sc i.h{display:block}
+.sh .tsum.tA td{background:#dceafa}.sh .tsum.tB td{background:#dcf2e5}.sh .tsum.tC td{background:#f8e0e0}.sh .tsum.tD td{background:#e8e2f7}.sh .tsum.tE td{background:#f6ebcd}.sh .tsum.tF td{background:#d9f0f1}
+.sh .sc sup.ac{right:auto!important;left:2px;color:#8a4bd6}.chip.acb{min-width:54px;font-weight:700}
+.sh .hi{background:#fff0b8;border-radius:4px;padding:2px}
+.sh th{letter-spacing:-.04em;white-space:nowrap}.sh.g5 .sc{font-size:12px;letter-spacing:-.04em}.sh.g5 .sc .u{min-width:23px;height:24px;border-width:1.4px}.sh.g5 .sc sup{right:0}
+.sh .tot{font-weight:800;font-size:14px}.sh .mon{font-size:11.5px;font-weight:700;letter-spacing:-.04em}
+.sh .mon .u{border:1.7px solid var(--mark);border-radius:50%;padding:5px 2px;color:var(--mark)}.sh .mon.unpaid{color:var(--mark)}.sh .mon.auto{color:#7b7f88}
+.sh td.abs{position:relative}.sh td.abs::after{content:"";position:absolute;left:-1px;right:-1px;top:50%;border-top:1.6px solid var(--pen);pointer-events:none}
+.sh td.sel{background:#cfe0ff;box-shadow:inset 0 0 0 2px #2d62d8}
+.sh tr.ghost td{color:#9a9a96}
+.pfoot{display:grid;grid-template-columns:1fr 1.15fr;gap:2px 8px;margin:14px 6px 0}.pfoot button{display:flex;align-items:baseline;gap:8px;min-height:44px;text-align:left;font-size:.9rem;color:var(--ink);width:100%;padding:8px 2px}
+.pfoot b{color:var(--pen);font-size:1.05rem;font-variant-numeric:tabular-nums}#sheet .ecr{display:flex;gap:6px;align-items:center;margin-top:6px}#sheet .ecr input{flex:1 1 0;width:0;min-width:0;margin:0}#sheet .ecr .mini{flex:none;margin:0!important;white-space:nowrap}
+.pfoot .etc{grid-column:1/-1;display:block;border-top:1px dashed #b5b2a6}.pfoot .etc span{display:block;white-space:pre-wrap;color:var(--pen);line-height:1.6;margin-top:3px;font-weight:600}
+.pfoot small{color:#5c616b;font-size:.75rem}
+/* 키패드 */
+#kp{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--s1);border-top:1px solid var(--bdr);padding:9px 9px calc(9px + var(--sab));max-width:760px;margin:auto}
+.kh{display:flex;align-items:center;gap:8px;margin-bottom:8px}.kh .g{flex:1;font-weight:700;font-size:.95rem}.kv{font-size:1.7rem;font-weight:900;min-width:74px;text-align:right;color:var(--ora);font-variant-numeric:tabular-nums}
+.kg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.kg button{height:50px;border-radius:11px;background:var(--s3);font-size:1.25rem;font-weight:700}.kg .fn{font-size:.88rem;background:#31415f}.kg .p{background:#1c8a50}.kg .kmic{background:#d63a3f;display:flex;align-items:center;justify-content:center}.kg .lis{animation:pu 1s infinite}
+/* 시트 */
+#bg{position:fixed;inset:0;background:#0009;z-index:30;display:flex;align-items:flex-end;justify-content:center}
+#sheet{background:var(--s1);border-radius:20px 20px 0 0;border:1px solid var(--bdr);border-bottom:0;width:100%;max-width:760px;max-height:88%;overflow-y:auto;padding:16px 16px calc(18px + var(--sab))}
+#sheet h2{font-size:1.1rem;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}#sheet .x{width:44px;height:44px;font-size:1.3rem;color:var(--txt2)}
+.seg{display:flex;gap:6px}.seg button{flex:1;min-height:46px;border-radius:11px;background:var(--s3);font-weight:600;font-size:.9rem}.seg .on{background:#2d62d8;color:#fff}
+.micbig{width:92px;height:92px;border-radius:50%;background:#d63a3f;display:flex;align-items:center;justify-content:center;margin:6px auto 10px}.micbig svg{width:42px;height:42px}.micbig.lis{animation:pu 1s infinite}
+@keyframes pu{50%{box-shadow:0 0 0 12px #d63a3f44}}
+.heard{min-height:52px;text-align:center;font-size:1.05rem;line-height:1.5;margin-bottom:8px}
+.cmd{display:flex;gap:8px;padding:9px 10px;border-radius:10px;background:var(--s2);margin-bottom:6px;font-size:.95rem}.cmd.err{background:#3a1518;color:#ffb3b3}.cmd b{min-width:62px}
+.gate{position:fixed;inset:0;overflow:auto;background:radial-gradient(120% 60% at 50% 0,#3a1014,var(--bg) 70%);padding:calc(44px + var(--sat)) 24px 40px;z-index:40}.gate .in{max-width:380px;margin:auto}.gate h1{font-size:2rem;color:#ff6b6b;font-weight:900;text-align:center}.gate p{text-align:center;color:var(--txt2);margin:6px 0 22px;font-size:.92rem;line-height:1.6}.gate .btn{margin-top:12px}.err{color:#ff9a9a;font-size:.88rem;min-height:1.4em;margin-top:8px;text-align:center}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.dt{border-collapse:collapse;font-size:.82rem}.dt th,.dt td{border:1px solid var(--bdr);min-width:40px;height:40px;text-align:center;padding:0 3px}.dt .s{position:sticky;left:0;background:var(--s1);min-width:68px;text-align:left;padding-left:6px;font-weight:700;z-index:1}.dt button{width:100%;height:38px;color:var(--txt2)}.dt .c{background:#1c6b45;color:#fff}.dt .b{background:#1f4f86;color:#fff}
+.spark{width:100%;height:120px;display:block}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:385px){.sh .sc{font-size:13.5px;letter-spacing:-.03em}.sh .sc .u{min-width:28px;height:26px}.sh .nm{font-size:13px}.sh .tot{font-size:13.5px}.sh .hi{padding:2px 0}}
+
+.pcon{display:none}#prt{display:none}
+kbd{display:inline-block;background:var(--s3);border-radius:5px;padding:1px 6px;font:inherit;font-size:.78rem}
+.pcnav{display:none!important}.sh i.h{font-style:normal;color:#6b3fb0;font-weight:700;font-size:10px;letter-spacing:-.03em;display:block;line-height:1}.sh .av i.h{font-size:9.5px}
+.sh .hasH td{height:48px}.sh .hasH td button{height:47px}.sh .hasH .sc .u{height:20px;min-width:27px;border-width:1.4px}.sh .hasH .sc button,.sh .hasH .av button{line-height:1.15}.sh i.avg{font-style:normal;display:block;font-size:9px;font-weight:500;color:#4a5160;line-height:1.1;letter-spacing:-.05em}.sh .tot{line-height:1.1}
+.sh th{position:relative}.sh th button{width:100%;height:33px;font:inherit;letter-spacing:inherit;color:inherit;padding:0;white-space:nowrap;cursor:pointer}.sh th.so{background:#cfe0ff}.sh th.so::after{position:absolute;left:0;right:0;bottom:0;font-size:8px;line-height:9px;color:#1f3fae}.sh th.up::after{content:"▲"}.sh th.dn::after{content:"▼"}.sh th button:hover{background:#dcd9cf}
+.sh .nm sub{font-size:9px;color:#b06a00;vertical-align:baseline;margin-left:1px}.sh .dsr td{background:#e9e7f5}.sh .dsr .nm{font-size:11.5px;color:#4a3f86}
+.pt{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.8rem}.pt th{color:var(--txt2);font-weight:500;text-align:right;padding:6px 3px;white-space:nowrap}.pt td{text-align:right;padding:8px 3px;border-top:1px solid #222c45;white-space:nowrap}.pt th:first-child,.pt td:first-child{text-align:left}.pt td button{color:inherit;font-weight:700;min-height:36px;text-align:left;white-space:nowrap}.pt tr.on td{background:#2d62d833}.pt .sumr td{font-weight:800;border-top:2px solid var(--bdr)}
+.prev{max-height:340px;overflow:auto;border:1px solid var(--bdr);border-radius:10px;margin-top:12px;background:#000}.prev img{display:block;width:100%}
+.chip input{accent-color:#d63a3f}.note{margin-top:6px}.h1row .sync,.logo{white-space:nowrap}
+@media (max-width:480px){.perl .pt th:nth-child(4),.perl .pt td:nth-child(4){display:none}}
+.phead{display:flex;align-items:center;gap:8px;padding:0 6px 4px}.phead .ptitle{flex:1;font-size:1.08rem;text-align:left;letter-spacing:0}.phead .pdate{margin:0;display:inline-block;white-space:nowrap}
+.paper{padding:8px 5px 10px}.sh td,.sh th{height:var(--rh,40px)}.sh td button,.sh th button,.sh .hasH td button{height:calc(var(--rh,40px) - 1px)}.sh .sc .u{height:min(27px,calc(var(--rh,40px) - 5px))}.sh .hasH td{height:max(46px,var(--rh,40px))}.sh .hasH td button{height:45px}
+.pfoot{margin-top:6px;gap:0 8px}.pfoot button{min-height:36px;padding:4px 2px}.pfoot>div{padding:6px 2px}.pkb{display:block;width:100%;margin-top:6px;min-height:38px;border:1px dashed #b5b2a6;border-radius:8px;color:#2d4fae;font-weight:700;font-size:.85rem}
+@media (max-width:899px){.sh .nm sub{position:absolute;top:1px;right:1px;font-size:8px;line-height:1.1;margin:0}.sh .nm sup{position:absolute;top:1px;left:1px;font-size:8px}}
+@media (max-width:899px){.h1row{gap:2px}.h1row .sync{padding:8px 9px;font-size:.8rem}}
+/* ── PC 화면 ── */
+@media screen and (min-width:900px){#app,#bg,#toast,#gate{zoom:var(--z,1)}}
+@media (min-width:900px){
+.pcon{display:inline}
+#app{max-width:none;margin:0;display:grid;grid-template:auto minmax(0,1fr)/204px minmax(0,1fr);grid-template-areas:"n h" "n m"}
+header{grid-area:h;display:flex;flex-direction:row-reverse;align-items:center;gap:16px;padding:10px 24px;background:var(--s1);border-color:var(--bdr)}
+.h1row{flex:none}.h1row .logo{position:fixed;left:22px;top:20px;font-size:1.25rem}.h2row{flex:1;margin:0}.dcur{max-width:320px}.sync{font-size:.82rem}
+nav{grid-area:n;flex-direction:column;border:0;border-right:1px solid var(--bdr);padding:72px 12px 16px;gap:4px;background:linear-gradient(#2a0d10,var(--s1) 180px)}
+nav button{flex:none;flex-direction:row;justify-content:flex-start;gap:12px;font-size:1rem;min-height:48px;padding:0 14px;border-radius:12px;order:1}nav button:hover{background:#ffffff0d}nav .on{background:#d63a3f26}
+#mic{order:2;flex:none;width:100%;height:54px;min-height:54px;margin:16px 0 0;border:0;border-radius:14px;color:#fff;font-weight:700;font-size:.95rem;box-shadow:none;gap:8px}#mic:hover{background:#e34a4f}
+main{grid-area:m;padding:18px 24px 40px}
+button.btn:hover,button.mini:hover,.dnav:hover:not(:disabled),.dcur:hover,.tabs button:hover{filter:brightness(1.15)}button.row:hover{background:#ffffff08}
+.p-home{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start;max-width:1200px}.p-home>.teams,.p-home>.g3,.p-home>.btns{grid-column:1/-1;margin:0!important}.p-home>.card{margin:0}.p-home>.btns+.card{grid-row:span 3}.p-home>.btns .btn{max-width:220px}
+.p-res,.p-more{max-width:860px}.p-fin{max-width:1200px}
+.tabs button{flex:0 0 auto;padding:10px 22px}
+.card .btns .btn,.p-fin>.btn{max-width:360px}
+.sw{display:grid;grid-template-columns:minmax(560px,900px) 300px;gap:20px;align-items:start}
+.sw aside{position:sticky;top:0}.sw aside .teams{margin-bottom:10px}
+.paper{margin:0;padding:20px 24px 22px}.ptitle{font-size:1.5rem}.pdate{font-size:1.05rem}.pdate i{font-size:1.3rem}
+.sh th{font-size:14px;height:34px}.sh th[style]{font-size:13px!important}.sh td{height:34px;font-size:16px}.sh td button{height:33px;cursor:cell}
+.sh .no{font-size:11.5px}.sh .no button{display:flex;align-items:center;justify-content:center;gap:5px}.sh .no em{font-size:14px;display:inline}
+.sh .av,.sh .nm{font-size:16px}.sh .nm button,.sh .no button,.sh .mon button{cursor:pointer}.sh .sc,.sh.g5 .sc{font-size:17px;letter-spacing:0}.sh .sc .u,.sh.g5 .sc .u{min-width:46px;height:28px;border-width:1.8px}.sh .sc sup,.sh.g5 .sc sup{font-size:12px;right:5px}
+.sh .hi{padding:2px 7px}.sh .tot{font-size:17px}.sh .mon{font-size:14.5px}.sh .mon .u{padding:3px 8px}
+.sh td:not(.abs):hover{background:#e6e9f2}
+.pfoot{margin:18px 4px 0;font-size:1rem}.pfoot button,.pfoot div{font-size:1.02rem}.pfoot b{font-size:1.2rem}
+#bg{align-items:center}#sheet{max-width:560px;border-radius:18px;border:1px solid var(--bdr)}
+.dt{width:100%}.gate{padding-top:14vh}#toast{bottom:40px}
+}
+@media (min-width:900px) and (max-width:1120px){.sw{grid-template-columns:minmax(0,1fr)}.sw aside{position:static}}
+@media (min-width:900px){
+.sh .hasH td{height:34px}.sh .hasH td button{height:33px}.sh .hasH .sc button{line-height:33px}nav .pcnav{display:flex!important}.sh .tmc{padding:0}select.ts{appearance:none;width:100%;min-height:0;height:33px;padding:0;border:0;border-radius:0;background:none;color:#8c8f96;text-align:center;text-align-last:center;font-size:14px;font-weight:700;cursor:pointer}select.ts option{color:#111;background:#fff}select.ts:hover{background:#e6e9f2}select.ts.tA{background:#dceafa;color:#1b4f86}select.ts.tB{background:#dcf2e5;color:#17633a}select.ts.tC{background:#f8e0e0;color:#8f2b2b}select.ts.tD{background:#e8e2f7;color:#503c94}select.ts.tE{background:#f6ebcd;color:#6e5210}select.ts.tF{background:#d9f0f1;color:#155c61}.pt{font-size:.98rem}.pt th,.pt td{padding:9px 12px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.sh i.h{display:inline;font-size:13px}.sh .hasH .sc .u{min-width:37px;height:26px;border-width:1.7px}.sh .hasH .sc{font-size:15px}.sh .hasH .hi{padding:2px 3px}.sh .hasH .sc i.h{font-size:12px}.sh .hc{color:#6b3fb0;font-weight:700}.sh .avgc{font-size:14.5px;font-weight:600}.sh .avgc i.h{display:block;font-size:11.5px}.sh .hasH .tot{font-size:15.5px}.sh .nm sub{font-size:11px}.sh .dsr .nm{font-size:14px}.sh.g5 i.h{font-size:11px}.sh.g5 .hasH .sc .u{min-width:34px}.sh.g5 .hasH .sc{font-size:14px}
+.sync{border:1px solid var(--bdr);border-radius:99px;padding:6px 14px;background:var(--s2)}
+}
+@media (min-width:900px){
+main.p-sheet{padding:12px 24px 14px}.paper{padding:10px 24px 12px}.phead{padding:0 2px 6px;position:relative}.phead .ptitle{text-align:center;font-size:1.4rem;letter-spacing:.04em}.phead .pdate{position:absolute;right:0;top:0}
+.sh td,.sh th,.sh .hasH td{height:var(--rh,34px)}.sh td button,.sh th button,.sh .hasH td button,.sh .hasH .sc button,select.ts{height:calc(var(--rh,34px) - 1px)}.sh .hasH .sc button{line-height:calc(var(--rh,34px) - 2px)}.sh .sc .u,.sh.g5 .sc .u,.sh .hasH .sc .u{height:min(28px,calc(var(--rh,34px) - 4px))}.sh .mon .u{padding:min(3px,calc((var(--rh,34px) - 24px) / 2)) 8px}.sh .avgc{line-height:1}
+.pfoot{margin:6px 4px 0}.pfoot button,.pfoot>div{padding:3px 2px;min-height:32px}.pkb{display:none}
+}
+@media (min-width:900px) and (max-width:1420px){.sw{grid-template-columns:minmax(560px,900px) 250px;gap:14px}main.p-sheet{padding-left:14px;padding-right:14px}.paper{padding-left:12px;padding-right:12px}.sh .mon{font-size:12.5px}.sh .mon .u{padding-left:3px;padding-right:3px}.sh .hasH .sc{font-size:13px}.sh .hasH .sc .u{min-width:31px}.sh .hasH .sc i.h{font-size:10.5px}.sh .hasH .tot{font-size:13px}.sh .hasH .tot i.h{font-size:10.5px}.sh .avgc{font-size:13px}.sh .nm{font-size:14.5px}.sw .btn{padding:8px 4px}}
+@media (min-width:900px) and (max-width:1120px){.sw{grid-template-columns:minmax(0,1fr)}}
+@media print{@page{size:A4;margin:10mm}html,body{height:auto;overflow:visible;background:#fff}body>*{display:none!important}body>#prt{display:block!important;width:100%;max-height:270mm;object-fit:contain}}
+
+/* ── 그림 ── */
+.capw{width:540px;background:#131928;color:#eef2ff;padding:16px;font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;border-radius:16px;font-size:16px;line-height:1.35;text-align:left}
+.capw{--txt2:#cdd7ee;--red:#ff7b7b;text-rendering:geometricPrecision}.capw *{box-sizing:border-box}.capw .capt{font-size:20px;font-weight:800;color:#ff8b8b;margin-bottom:12px}.capw .btns,.capw .tabs,.capw .mini,.capw .btn{display:none!important}.capw .card{background:#1b2236}.capw .card:last-child{margin-bottom:0}.capw button{font-family:inherit;border:0}
+.capw .hint{display:none}.capw .scroll{overflow:visible}.capw .dt{width:100%;font-size:12px}.capw .dt th,.capw .dt td{min-width:0;height:30px}.capw .dt button{height:28px}.capw .dt .s{position:static;background:none;min-width:58px;font-size:12.5px}.capw input{border:0;background:#26324c;min-height:34px;padding:4px 10px;font-weight:700;color:#eef2ff;width:100%}
+</style>
+</head>
+<body>
+<div id="gate"></div>
+<div id="app" hidden>
+  <header>
+    <div class="h1row"><b class="logo">한울타리<span class="pcon"> 볼링클럽</span></b><button class="sync" data-a="dataMenu">자료</button><button class="sync" data-a="shareAll">그림 공유</button><button id="savBtn" class="sync pcon" data-a="saveNow">저장</button><button id="syncDot" class="sync" data-a="sync"></button><button id="who" class="who" data-a="me"></button></div>
+    <div class="h2row"><button class="dnav" data-a="prevMeet" aria-label="이전 모임">‹</button><button class="dcur" id="dcur" data-a="pickMeet"></button><button class="dnav" data-a="nextMeet" aria-label="다음 모임">›</button></div>
+  </header>
+  <main id="page"></main>
+  <nav id="nav"></nav>
+</div>
+<div id="kp" hidden></div>
+<div id="bg" hidden><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<img id="prt" alt=""><div id="toast" role="status"></div>
+<input type="file" id="file" accept=".json,.txt,application/json,text/plain" hidden>
+<script>
+/* 여러 휴대폰이 함께 쓰는 클라우드(Firebase) 설정 — 기존과 같은 프로젝트, 저장 위치만 분리 */
+window.HU_CONFIG = {
+  firebase: {
+    apiKey: "AIzaSyCfW2yfHGi62mNE23lJmnmrPDjAhWvblNs",
+    authDomain: "hanultari-f2439.firebaseapp.com",
+    databaseURL: "https://hanultari-f2439-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "hanultari-f2439",
+    storageBucket: "hanultari-f2439.firebasestorage.app",
+    messagingSenderId: "54631756791",
+    appId: "1:54631756791:web:be52231dcc9af64153b4f2"
+  },
+  node: 'hanultari_v3',     // 새 프로그램 저장 위치
+  oldNode: 'hanultari',     // 기존 앱 저장 위치 (읽기만 함)
+  cloud: true               // 사용자가 '공유'를 누를 때만 연결
+};
+</script>
+<script>
+/* 한울타리 볼링클럽 v3 — 계산·변환·음성해석 (화면과 무관한 순수 로직) */
+(function (root) {
+'use strict';
+const DEF = { gameCount:4, feePerGame:3700, awardMinScore:820, award1st:5000, award2nd:5000, awardAver:5000,
+  awardAllCover:5000, fineUnderBasis:46, fineUnderAmount:5000, finePerGame:1000, fineAllUnder:1000, fineMaxLimit:8000,
+  gradeA:200, gradeB:190, gradeC:180,
+  joinFee:100000, assocFee:15000, guestFine:1, guestAward:0, hcpFine:0, hcpAward:0, vOut:'hide', vDue:'show', vScope:'all' };
+/* 정회원 / 명단에 있는 사람(비회원 포함) */
+const isReg = m => !!m && !m.ghost && !m.left && !m.guest, isOn = m => !!m && !m.ghost && !m.left;
+/* 준회원: 직접 정한 값이 없으면 월 회비 15,000원인 회원을 준회원으로 봄 */
+const isAssoc = m => isReg(m) && (m.assoc === undefined ? m.fee === 15000 : !!m.assoc);
+const num = v => typeof v === 'number' && isFinite(v);
+const clone = o => JSON.parse(JSON.stringify(o));
+const sum = a => a.reduce((x, y) => x + y, 0);
+const fmt = n => Number(n || 0).toLocaleString('ko-KR');
+const isAdminRole = r => ['회장', '총무', '경기이사'].includes(r);
+const validOf = r => (r && r.sc || []).filter(num);
+const grade = (av, s) => av >= s.gradeA ? 'A' : av >= s.gradeB ? 'B' : av >= s.gradeC ? 'C' : 'D';
+function today() { const d = new Date(), p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); }
+
+function emptyDb() { return { v:3, settings:{...DEF}, members:[], constitution:[], auth:{}, dues:{}, meets:{}, cur:'', ts:{} }; }
+function newRow(m, gc) { return { av:m.aver || 0, hcp:m.handicap || 0, team:'', sc:Array(gc).fill(null), abs:false, fine:null, paid:'', ac:false, acg:Array(gc).fill(false), award:null, due:null, guest:!!m.guest, ds:null }; }
+function newMeet(db) {
+  const gc = db.settings.gameCount || 4, rows = {}, order = [];
+  db.members.filter(isReg).forEach(m => { rows[m.nm] = newRow(m, gc); order.push(m.nm); });
+  return { info:{ type:'regular', gameCount:gc, gameFee:null, drink:null, etc:'', memo:'', prevAward:null }, order, rows, fin:{ inc:[], exp:[] } };
+}
+const dates = db => Object.keys(db.meets).sort();
+function prevDate(db, date) { return dates(db).filter(d => d < date).pop() || null; }
+
+/* ── 벌금 ── */
+const eff = (row, x, on) => on ? x + (row.hcp || 0) : x;   /* 원래 점수 또는 핸디 포함 점수 */
+function autoFine(row, s) {
+  const v = validOf(row); if (!v.length || !row.av || row.ds || (row.guest && !s.guestFine)) return { amt:0, why:[] };
+  let t = 0, under = 0; const why = [];
+  row.sc.forEach((q, i) => { if (!num(q)) return; const x = eff(row, q, s.hcpFine); if (x >= row.av) return; under++;
+    const d = row.av - x, a = d >= s.fineUnderBasis ? s.fineUnderAmount : s.finePerGame;
+    t += a; why.push(`${i + 1}G ${x} (${d}점 미달) ${fmt(a)}원`); });
+  if (under === v.length && v.length >= 2) { t += s.fineAllUnder; why.push(`전 게임 미달 ${fmt(s.fineAllUnder)}원`); }
+  if (t > s.fineMaxLimit) { t = s.fineMaxLimit; why.push(`최대 한도 ${fmt(t)}원`); }
+  return { amt:t, why };
+}
+const fineOf = (row, s) => row.ds ? 0 : num(row.fine) ? row.fine : autoFine(row, s).amt;
+
+/* ── 올커버: 게임마다 표시(acg). 점수가 있는 게임만 셈. 예전 자료는 사람 단위(ac)라 1회로 봄 ── */
+const acOf = (r, g) => !!(r && r.acg && r.acg[g]) && num(r.sc[g]);
+const acCount = r => { if (!r) return 0; const c = r.sc.filter((_, g) => acOf(r, g)).length; return c || (r.ac && !(r.acg || []).some(Boolean) ? 1 : 0); };
+function setAc(r, g, v) { const a = Array.from({ length:r.sc.length }, (_, i) => !!(r.acg && r.acg[i])); if (g === null) a.fill(false); else a[g] = !!v; r.acg = a; r.ac = g === null ? !!v : a.some(Boolean); }
+
+/* ── 시상 ── */
+/* 동수는 팀 합계에만 들어가고 개인 순위·시상·벌금·성적에서는 빠짐 */
+function stats(meet, withDs) {
+  return meet.order.filter(n => meet.rows[n] && (withDs || !meet.rows[n].ds) && validOf(meet.rows[n]).length).map(nm => {
+    const r = meet.rows[nm], v = validOf(r), total = sum(v);
+    return { nm, row:r, n:v.length, total, avg:total / v.length, totalH:total + (r.hcp || 0) * v.length, over:total - (r.av || 0) * v.length, high:Math.max(...v) };
+  });
+}
+function autoAwards(meet, s) {
+  const st = stats(meet).filter(x => !x.row.guest || s.guestAward), out = {}, add = (nm, label, amt) => { (out[nm] = out[nm] || { amt:0, labels:[] }).amt += amt; out[nm].labels.push(label); };
+  const T = x => s.hcpAward ? x.totalH : x.total, O = x => T(x) - (x.row.av || 0) * x.n, byT = [...st].sort((a, b) => T(b) - T(a)), got = new Set();
+  [['총점 1등', s.award1st], ['총점 2등', s.award2nd]].forEach(([l, a], i) => { const x = byT[i]; if (x && T(x) >= s.awardMinScore) { add(x.nm, l, a); got.add(x.nm); } });
+  [...st].filter(x => O(x) > 0 && x.row.av).sort((a, b) => O(b) - O(a)).forEach(x => { if (got.size >= 3 || got.has(x.nm)) return; got.add(x.nm); add(x.nm, `AV 초과 +${O(x)}`, s.awardAver); });
+  st.forEach(x => { const c = acCount(x.row); if (c) add(x.nm, c > 1 ? `올커버 ${c}회` : '올커버', s.awardAllCover); });   /* 몇 게임을 해도 하루 한 번만 시상 */
+  return out;
+}
+function awardsOf(meet, s) {
+  const a = autoAwards(meet, s);
+  meet.order.forEach(nm => { const r = meet.rows[nm]; if (r && num(r.award)) { if (r.award > 0) a[nm] = { amt:r.award, labels:['직접 입력'] }; else delete a[nm]; } });
+  return a;
+}
+function prevAwards(db, date) {
+  const p = prevDate(db, date); if (!p) return { names:[], amt:0 };
+  const a = awardsOf(db.meets[p], db.settings); return { names:Object.keys(a), amt:sum(Object.values(a).map(x => x.amt)), date:p };
+}
+function prevAwardAmt(db, date) { const i = db.meets[date].info; return num(i.prevAward) ? i.prevAward : prevAwards(db, date).amt; }
+
+/* ── 합계·장부 ── */
+function totals(db, date) {
+  const m = db.meets[date], s = db.settings, t = { fine:0, finePaid:{ cash:0, bank:0 }, due:0, duePost:{ cash:0, bank:0 }, guestPost:{ cash:0, bank:0 }, award:0, games:0, n:0 };
+  m.order.forEach(nm => { const r = m.rows[nm]; if (!r || r.ds) return; const v = validOf(r); if (v.length) t.n++; t.games += v.length;
+    const f = fineOf(r, s); t.fine += f; if (r.paid) t.finePaid[r.paid] += f;
+    if (r.due) { t.due += r.due.amt; if (!r.due.posted) t[r.guest ? 'guestPost' : 'duePost'][r.due.type] += r.due.amt; } });
+  t.award = sum(Object.values(awardsOf(m, s)).map(x => x.amt));
+  t.gameFee = num(m.info.gameFee) ? m.info.gameFee : t.games * (s.feePerGame || 0);
+  t.drink = m.info.drink || 0;
+  return t;
+}
+function balances(db) {
+  const out = {}; let c = 0, b = 0;
+  dates(db).forEach(d => { const f = db.meets[d].fin; if (num(f.openCash)) c = f.openCash; if (num(f.openBank)) b = f.openBank;
+    const g = (k, t) => sum((f[k] || []).filter(x => x.type === t).map(x => x.amt));
+    const r = { openCash:c, openBank:b, ic:g('inc', 'cash'), ib:g('inc', 'bank'), ec:g('exp', 'cash'), eb:g('exp', 'bank') };
+    c += r.ic - r.ec; b += r.ib - r.eb; r.cash = c; r.bank = b; out[d] = r; });
+  return out;
+}
+/* ── 기간별 장부 (월·분기·반년·1년) ── */
+function periodOf(d, unit) {
+  const y = d.slice(0, 4), m = +d.slice(5, 7);
+  if (unit === 'month') return [d.slice(0, 7), `${y}년 ${m}월`];
+  if (unit === 'quarter') { const q = Math.ceil(m / 3); return [`${y}-Q${q}`, `${y}년 ${q}분기 (${q * 3 - 2}~${q * 3}월)`]; }
+  if (unit === 'half') { const h = m <= 6 ? 1 : 2; return [`${y}-H${h}`, `${y}년 ${h === 1 ? '상반기 (1~6월)' : '하반기 (7~12월)'}`]; }
+  return [y, `${y}년 전체`];
+}
+const ICAT = [[/이동/, '현금·통장 이동'], [/입회/, '입회비'], [/참가비|비회원|게임비$/, '참가비'], [/찬조|축하/, '찬조·축하금'], [/회식/, '회식비'], [/벌금/, '벌금'], [/회비/, '회비'], [/이자|이장/, '이자'], [/환급|반납/, '환급'], [/시상/, '시상금 수입']];
+const ECAT = [[/이동/, '현금·통장 이동'], [/리그/, '리그'], [/돌려|환급/, '환급'], [/대여/, '대여'], [/회식/, '회식비'], [/시상|행운상/, '시상'], [/음료/, '음료'], [/게임비/, '게임비'], [/볼링공/, '물품'], [/부친|모친|꽃|경조|조의|축의/, '경조사']];
+const catOf = (desc, k) => { const c = (k === 'inc' ? ICAT : ECAT).find(([re]) => re.test(desc)); return c ? c[1] : '기타'; };
+function periods(db, unit) {
+  const B = balances(db), out = [];
+  dates(db).forEach(d => {
+    const [key, label] = periodOf(d, unit); let p = out[out.length - 1];
+    if (!p || p.key !== key) { p = { key, label, dates:[], openC:B[d].openCash, openB:B[d].openBank, inc:{ cash:0, bank:0 }, exp:{ cash:0, bank:0 }, cats:{ inc:{}, exp:{} }, items:{ inc:[], exp:[] } }; out.push(p); }
+    p.dates.push(d); p.c = B[d].cash; p.b = B[d].bank;
+    ['inc', 'exp'].forEach(k => (db.meets[d].fin[k] || []).forEach(x => { p[k][x.type] += x.amt; const c = catOf(x.desc, k); p.cats[k][c] = (p.cats[k][c] || 0) + x.amt; p.items[k].push({ d, c, ...x }); }));
+  });
+  /* 중간에 '이전 잔고'를 직접 고친 금액 */
+  out.forEach(p => { p.adjC = p.c - (p.openC + p.inc.cash - p.exp.cash); p.adjB = p.b - (p.openB + p.inc.bank - p.exp.bank); });
+  return out;
+}
+/* 기록지 → 장부. src 가 붙은 항목만 다시 만들므로 여러 번 눌러도 중복되지 않음 */
+function postToLedger(db, date) {
+  const m = db.meets[date], t = totals(db, date), pa = prevAwards(db, date), paAmt = prevAwardAmt(db, date);
+  const keep = k => (m.fin[k] || []).filter(x => !x.src), inc = keep('inc'), exp = keep('exp');
+  const put = (arr, src, desc, amt, type) => { if (amt > 0) arr.push({ src, desc, amt, type }); };
+  put(inc, 'fine-c', '벌금', t.finePaid.cash, 'cash'); put(inc, 'fine-b', '벌금', t.finePaid.bank, 'bank');
+  put(inc, 'due-c', '회비', t.duePost.cash, 'cash'); put(inc, 'due-b', '회비', t.duePost.bank, 'bank');
+  put(inc, 'guest-c', '비회원 참가비', t.guestPost.cash, 'cash'); put(inc, 'guest-b', '비회원 참가비', t.guestPost.bank, 'bank');
+  put(exp, 'game', '게임비', t.gameFee, 'bank'); put(exp, 'drink', '음료', t.drink, 'bank');
+  put(exp, 'award', `시상(${pa.names.join(',')})`, paAmt, 'cash');
+  m.fin.inc = inc; m.fin.exp = exp;
+}
+
+/* ── 회비 ── */
+function setDue(db, date, nm, due) {
+  const y = date.slice(0, 4), mo = String(+date.slice(5, 7)), r = db.meets[date].rows[nm], had = !!r.due;
+  r.due = due; if (r.guest) return; const Y = db.dues[y] = db.dues[y] || {}, D = Y[nm] = Y[nm] || {};
+  if (due) D[mo] = { c:due.type === 'cash', k:due.type === 'bank' }; else if (had) D[mo] = { c:false, k:false };
+}
+const dueState = (db, y, mo, nm) => { const d = ((db.dues[y] || {})[nm] || {})[String(mo)]; return d && d.k ? 'bank' : d && d.c ? 'cash' : ''; };
+
+/* ── 동수 ── */
+function syncDs(meet) {
+  const gc = meet.info.gameCount;
+  meet.order.forEach(nm => { const r = meet.rows[nm], d = r && r.ds; if (!d || d.mode === 'manual') return;
+    const use = i => !d.games || d.games.includes(i); let sc = Array(gc).fill(null); r.hcp = 0; r.av = 0; r.abs = false;
+    if (d.mode === 'copy') { const q = meet.rows[d.src]; if (q && !q.ds) { sc = sc.map((_, i) => num(q.sc[i]) ? q.sc[i] : null); r.hcp = q.hcp || 0; r.av = q.av || 0; } }
+    else if (d.mode === 'fix') sc = sc.map(() => num(d.v) ? d.v : null);
+    else if (d.mode === 'avg') sc = sc.map((_, i) => { const v = meet.order.map(n => meet.rows[n]).filter(q => !q.ds && q.team === d.team && num(q.sc[i])).map(q => q.sc[i] + (q.hcp || 0)); return v.length ? Math.round(sum(v) / v.length) : null; });
+    r.sc = sc.map((x, i) => use(i) ? x : null); });
+}
+function teamCount(meet) { const c = {}; meet.order.forEach(n => { const r = meet.rows[n]; if (!r.ds && !r.abs && r.team) c[r.team] = (c[r.team] || 0) + 1; }); return c; }
+function dsName(meet, team) { const b = `${'ABCDEF'.indexOf(team) + 1}팀 동수`; let n = b, i = 2; while (meet.rows[n]) n = b + i++; return n; }
+function addDs(meet, team, d) { const n = dsName(meet, team), r = newRow({}, meet.info.gameCount); r.team = team; r.ds = d; meet.rows[n] = r; meet.order.push(n); return n; }
+const delRow = (meet, n) => { delete meet.rows[n]; meet.order = meet.order.filter(x => x !== n); };
+/* 인원이 적은 팀에 빈 동수 자리를 만듦. 점수는 기록지에 직접 입력. 이미 있는 동수는 그대로 두고, 남는 빈 자리만 뺌 */
+function autoDs(meet) {
+  const c = teamCount(meet), ts = Object.keys(c).sort(); if (ts.length < 2) return null;
+  const mx = Math.max(...ts.map(t => c[t])), out = [];
+  ts.forEach(t => { const have = meet.order.filter(n => meet.rows[n].ds && meet.rows[n].team === t), need = mx - c[t];
+    for (let i = have.length; i < need; i++) out.push(addDs(meet, t, { mode:'manual', auto:true }));
+    have.slice().reverse().filter(n => meet.rows[n].ds.auto && !validOf(meet.rows[n]).length).slice(0, Math.max(0, have.length - need)).forEach(n => delRow(meet, n)); });
+  return out;
+}
+
+/* 그 달 회비를 내야 하는 사람인가: 정회원은 매달, 준회원은 참석한 달만 */
+const attended = (db, y, mo, nm) => dates(db).some(d => d.slice(0, 4) === String(y) && +d.slice(5, 7) === +mo && validOf(db.meets[d].rows[nm]).length > 0);
+const needDue = (db, m, y, mo) => isReg(m) && m.fee > 0 && (!isAssoc(m) || !!dueState(db, y, mo, m.nm) || attended(db, y, mo, m.nm));
+/* ── 이름 변경 ── */
+function renameMember(db, a, b) {
+  const mv = o => { if (o && a in o) { o[b] = o[a]; delete o[a]; } };
+  db.members.forEach(m => { if (m.nm === a) m.nm = b; });
+  mv(db.auth); Object.values(db.dues).forEach(mv);
+  Object.values(db.meets).forEach(m => { if (a in m.rows) { mv(m.rows); m.order = m.order.map(x => x === a ? b : x); } Object.values(m.rows).forEach(r => { if (r.ds && r.ds.src === a) r.ds.src = b; }); });
+}
+const nameOk = n => /^[^.#$\[\]\/<>"'&|\\]{2,12}$/.test(n);
+
+/* ── 기존 v2 백업 변환. 비밀번호 원문은 pw 로만 돌려주고 호출측이 해시 후 버린다 ── */
+function convertV2(o) {
+  const db = emptyDb(), s = o.settings || {};
+  ['gameCount', 'awardMinScore', 'award1st', 'award2nd', 'awardAver', 'awardAllCover', 'fineUnderBasis', 'fineUnderAmount', 'finePerGame', 'fineAllUnder', 'fineMaxLimit', 'gradeA'].forEach(k => { if (num(s[k])) db.settings[k] = s[k]; });
+  /* 구버전: gradeC 이하=C, gradeD 이하=D (B는 gradeC+1 부터) */
+  if (num(s.gradeC)) db.settings.gradeB = s.gradeC + 1; if (num(s.gradeD)) db.settings.gradeC = s.gradeD + 1;
+  db.members = Object.values(o.members || {}).map(m => ({ nm:m.nm, aver:m.aver || 0, handicap:m.handicap || 0, fee:m.fee || 0, role:m.role === '동수' ? '' : (m.role || ''), ghost:m.role === '동수' }));
+  db.constitution = clone(Object.values(o.constitution || {}));
+  const list = clone(Object.values(o.scoreHistory || {})), cur = { date:o.meetDate, meetType:o.meetType, scores:o.scores, finePaid:o.finePaid, finePaidType:o.finePaidType, allCovers:o.allCovers, finance:o.finance };
+  if (o.meetDate) { const h = list.find(x => x.date === o.meetDate); if (h) Object.assign(h, clone(cur)); else list.push({ ...clone(cur), gameCount:s.gameCount }); }
+  list.sort((a, b) => a.date < b.date ? -1 : 1);
+  let pc = null, pb = null;
+  list.forEach(h => {
+    const gc = h.gameCount || 4, rows = {}, order = [];
+    Object.values(h.memberSnap || o.members || {}).forEach(m => {
+      const sc = Array.from({ length:gc }, (_, i) => { const x = ((h.scores || {})[m.nm] || [])[i]; return num(x) ? x : null; });
+      const has = sc.some(num); if (m.role === '동수' && !has) return;
+      const r = newRow(m, gc); r.team = m.team || ''; r.sc = sc; r.abs = !has;
+      r.paid = (h.finePaid || {})[m.nm] ? ((h.finePaidType || {})[m.nm] || 'cash') : ''; r.ac = Object.values(h.allCovers || {}).includes(m.nm);
+      rows[m.nm] = r; order.push(m.nm);
+    });
+    const f = h.finance || {}, it = a => Object.values(a || {}).filter(x => x && !x._auto).map(x => ({ desc:x.desc || '', amt:+x.amt || 0, type:x.type === 'bank' ? 'bank' : 'cash' }));
+    const fin = { inc:it(f.income), exp:it(f.expense) }, g = (k, t) => sum(fin[k].filter(x => x.type === t).map(x => x.amt));
+    const oc = f.prevCash || 0, ob = f.prevBank || 0;
+    if (pc !== oc) fin.openCash = oc; if (pb !== ob) fin.openBank = ob;
+    pc = oc + g('inc', 'cash') - g('exp', 'cash'); pb = ob + g('inc', 'bank') - g('exp', 'bank');
+    const find = re => { const x = fin.exp.find(e => re.test(e.desc) && !/리그|회식/.test(e.desc)); return x ? x.amt : null; };
+    db.meets[h.date] = { info:{ type:h.meetType || 'regular', gameCount:gc, gameFee:find(/게임비/), drink:find(/음료/), etc:'', memo:'', prevAward:null, imported:true }, order, rows, fin };
+  });
+  const y = (o.meetDate || today()).slice(0, 4); db.dues[y] = {};
+  Object.entries(o.dues || {}).forEach(([nm, a]) => { const D = {}; Object.entries(a || {}).forEach(([k, d]) => { if (d && (d.c || d.k)) D[k] = { c:!!d.c, k:!!d.k }; }); db.dues[y][nm] = D; });
+  db.cur = dates(db).pop() || '';
+  return { db, pw:{ members:o.memberPw || {}, admin:s.adminPw ? String(s.adminPw) : '' } };
+}
+/* 불완전한 자료를 안전한 모양으로 */
+function normalize(d) {
+  d = Object.assign(emptyDb(), d); d.settings = { ...DEF, ...(d.settings || {}) };
+  ['members', 'constitution'].forEach(k => { if (!Array.isArray(d[k])) d[k] = []; }); ['auth', 'dues', 'meets'].forEach(k => { d[k] = d[k] || {}; });
+  const gs = new Set(d.members.filter(m => m.ghost).map(m => m.nm));
+  Object.entries(d.meets).forEach(([k, m]) => {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(k)) { delete d.meets[k]; return; }
+    m.info = Object.assign({ type:'regular', gameCount:4, gameFee:null, drink:null, etc:'', memo:'', prevAward:null }, m.info);
+    m.rows = m.rows || {}; m.fin = m.fin || {}; m.fin.inc = m.fin.inc || []; m.fin.exp = m.fin.exp || [];
+    m.order = (m.order || []).filter(n => m.rows[n]); Object.keys(m.rows).forEach(n => { if (!m.order.includes(n)) m.order.push(n); });
+    Object.keys(m.rows).forEach(n => { const r = m.rows[n] = Object.assign(newRow({}, m.info.gameCount), m.rows[n]); r.sc = Array.from({ length:m.info.gameCount }, (_, i) => num(r.sc[i]) ? r.sc[i] : null); r.acg = Array.from({ length:m.info.gameCount }, (_, i) => !!(Array.isArray(r.acg) && r.acg[i])); if (gs.has(n) && !r.ds) r.ds = { mode:'manual' }; });
+  });
+  if (!d.meets[d.cur]) d.cur = dates(d).pop() || '';
+  return d;
+}
+
+/* ── 파일로 주고받기: 모임마다 비교해서 합침 ── */
+const stable = v => Array.isArray(v) ? '[' + v.map(stable).join(',') + ']' : v && typeof v === 'object' ? '{' + Object.keys(v).sort().map(k => JSON.stringify(k) + ':' + stable(v[k])).join(',') + '}' : JSON.stringify(v === undefined ? null : v);
+function groups(db) {
+  const g = { base:stable([db.members, db.settings, db.constitution, db.auth]), dues:stable(db.dues) };
+  dates(db).forEach(d => { g['m:' + d] = stable(db.meets[d]); }); return g;
+}
+/* a = 이 기기, b = 파일. pick: 'a' 이 기기 것, 'b' 파일 것 */
+function mergePlan(a, b) {
+  const ga = groups(a), gb = groups(b), keys = ['base', 'dues', ...[...new Set([...dates(a), ...dates(b)])].sort().reverse().map(d => 'm:' + d)], out = [];
+  keys.forEach(k => { const A = ga[k], B = gb[k], ta = (a.ts || {})[k] || 0, tb = (b.ts || {})[k] || 0; if (A === B) return;
+    out.push({ k, ta, tb, kind:A === undefined ? 'fileOnly' : B === undefined ? 'hereOnly' : tb > ta ? 'fileNew' : ta > tb ? 'hereNew' : 'unknown', pick:A === undefined || tb > ta ? 'b' : 'a' }); });
+  return out;
+}
+function applyMerge(a, b, plan) {
+  const r = clone(a); r.ts = r.ts || {};
+  plan.forEach(p => { if (p.pick !== 'b') return; const src = clone(b);
+    if (p.k === 'base') ['members', 'settings', 'constitution', 'auth'].forEach(x => { r[x] = src[x]; }); else if (p.k === 'dues') r.dues = src.dues;
+    else { const d = p.k.slice(2); if (src.meets[d]) r.meets[d] = src.meets[d]; else delete r.meets[d]; }
+    if (p.tb) r.ts[p.k] = p.tb; else delete r.ts[p.k]; });
+  return normalize(r);
+}
+
+/* ── 동기화용 조각: 사람·날짜 단위라 동시에 입력해도 서로 덮어쓰지 않음 ── */
+function toChunks(db) {
+  const c = {}, J = JSON.stringify;
+  c.settings = J(db.settings); c.members = J(db.members); c.constitution = J(db.constitution);
+  Object.entries(db.auth).forEach(([k, v]) => { c['auth|' + k] = J(v); });
+  Object.entries(db.dues).forEach(([y, o]) => Object.entries(o).forEach(([nm, v]) => { c[`dues|${y}|${nm}`] = J(v); }));
+  Object.entries(db.meets).forEach(([d, m]) => { c[`meet|${d}|info`] = J(m.info); c[`meet|${d}|order`] = J(m.order); c[`meet|${d}|fin`] = J(m.fin); Object.entries(m.rows).forEach(([nm, r]) => { c[`meet|${d}|row|${nm}`] = J(r); }); });
+  return c;
+}
+function fromChunks(c, cur) {
+  const db = emptyDb(); db.cur = cur || '';
+  Object.entries(c).forEach(([p, j]) => { let v; try { v = JSON.parse(j); } catch (e) { return; } const k = p.split('|');
+    if (k.length === 1) { if (['settings', 'members', 'constitution'].includes(k[0])) db[k[0]] = v; } else if (k[0] === 'auth') db.auth[k[1]] = v;
+    else if (k[0] === 'dues') (db.dues[k[1]] = db.dues[k[1]] || {})[k[2]] = v;
+    else if (k[0] === 'meet') { const m = db.meets[k[1]] = db.meets[k[1]] || { rows:{} }; if (k[2] === 'row') m.rows[k[3]] = v; else m[k[2]] = v; } });
+  return normalize(db);
+}
+
+/* ══ 음성 해석 ══ */
+const DG = { '영':0, '공':0, '일':1, '이':2, '삼':3, '사':4, '오':5, '육':6, '륙':6, '칠':7, '팔':8, '구':9 };
+const UNIT = { '십':10, '백':100, '천':1000 };
+function koInt(s) {
+  s = s.replace(/\s/g, ''); if (!s) return NaN; if (/^\d+$/.test(s)) return +s;
+  if (/^[영공일이삼사오육륙칠팔구]+$/.test(s)) return +[...s].map(c => DG[c]).join('');
+  let t = 0, n = 0, d = '';
+  for (const c of s) { if (/\d/.test(c)) { d += c; continue; } if (d) { n = +d; d = ''; } if (c in DG) n = DG[c]; else { const u = UNIT[c]; if (!u) return NaN; t += (n || 1) * u; n = 0; } }
+  if (d) n = +d; return t + n;
+}
+function parseMoney(s) {
+  s = s.replace(/(\d),(?=\d)/g, '$1');
+  const K = '[\\d영공일이삼사오육륙칠팔구십백천]', m = s.match(new RegExp(`(?:${K}+\\s*만\\s*)?${K}+|${K}+\\s*만|만`, 'g')) || [];
+  const best = m.sort((a, b) => b.length - a.length)[0]; if (!best) return null;
+  const p = best.split('만'); let v;
+  if (p.length > 1) { const a = p[0].trim(), r = p[1].trim(); v = (a ? koInt(a) : 1) * 10000 + (r ? koInt(r) : 0); } else v = koInt(best);
+  return isFinite(v) ? v : null;
+}
+function digitsFromKorean(t) {
+  const D = '일이삼사오육륙칠팔구', sp = x => ' ' + x + ' ';
+  t = t.replace(/(\d),(?=\d{3}(?!\d))/g, '$1 ');
+  t = t.replace(new RegExp(`([이삼일]?백)(?:\\s*([${D}]?십))?(?:\\s*([${D}])(?![십백${D}]))?`, 'g'), m => sp(koInt(m)));
+  t = t.replace(new RegExp(`(^|[^가-힣])([일이삼])\\s?([영공${D}])\\s?([영공${D}])(?=$|[^가-힣])`, 'g'), (m, a, x, y, z) => a + sp(koInt(x + y + z)));
+  t = t.replace(new RegExp(`(^|[^가-힣])([${D}]?십[${D}]?)(?=$|[^가-힣])`, 'g'), (m, a, x) => a + sp(koInt(x)));
+  return t;
+}
+function scoreNums(t) { const out = []; (t.match(/\d+/g) || []).forEach(x => { if (x.length > 3 && x.length % 3 === 0) out.push(...x.match(/\d{3}/g).map(Number)); else out.push(+x); }); return out; }
+function jamo(s) { let o = ''; for (const c of s) { const k = c.charCodeAt(0) - 0xAC00; if (k < 0 || k > 11171) { o += c; continue; } o += String.fromCharCode(0x1100 + Math.floor(k / 588), 0x1161 + Math.floor(k % 588 / 28)); if (k % 28) o += String.fromCharCode(0x11A7 + k % 28); } return o; }
+function dist(a, b) { let p = Array.from({ length:b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const q = [i]; for (let j = 1; j <= b.length; j++) q[j] = Math.min(p[j] + 1, q[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = q; } return p[b.length]; }
+const KW = /^(결석|불참|출석|참석|회비|벌금|시상|상금|올커버|에버|평균|핸디|게임|점수|현금|통장|계좌|이체|납부|완료|취소|미납|만원|천원|음료|기타|메모|커버|지워|삭제|자동|번째|첫번|두번|세번|네번|다섯번)/;
+function findNames(text, names) {
+  let t = text; const hits = [];
+  const mask = (i, len, nm) => { hits.push({ i, end:i + len, nm }); t = t.slice(0, i) + '\u0001'.repeat(len) + t.slice(i + len); };
+  [...names].sort((a, b) => b.length - a.length).forEach(nm => { const cs = [...nm.replace(/[-\s]/g, '')].map(c => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), re = new RegExp(cs.join('[\\s-]*')); let m; while ((m = t.match(re))) mask(m.index, m[0].length, nm); });
+  const giv = {}; names.forEach(n => { if (/^[가-힣]{3}$/.test(n)) (giv[n.slice(1)] = giv[n.slice(1)] || []).push(n); });
+  const re = /[가-힣]+/g, toks = []; let m; while ((m = re.exec(t))) toks.push([m.index, m[0]]);
+  toks.forEach(([i, w]) => {
+    const b = w.replace(/(님|씨|이는|은|는|이|가)$/, ''), cand = [w, b].find(x => giv[x] && giv[x].length === 1);
+    if (cand) { mask(i, cand.length, giv[cand][0]); return; }
+    if (KW.test(w) || /^[영공일이삼사오육륙칠팔구십백천만원]+$/.test(w)) return;
+    const c3 = w.slice(0, 3); if (c3.length < 3 || w.length > 5) return;
+    const r = names.filter(n => /^[가-힣]{3}$/.test(n)).map(n => ({ n, d:dist(jamo(c3), jamo(n)) })).sort((x, y) => x.d - y.d);
+    if (r[0] && r[0].d <= 2 && (!r[1] || r[1].d > r[0].d)) mask(i, 3, r[0].n);
+  });
+  return hits.sort((a, b) => a.i - b.i);
+}
+/* 결과: [{t:'score',nm,g,v} …] / {t:'err',msg} */
+function parseVoice(text, db, date) {
+  const meet = db.meets[date], cmds = [], gc = meet.info.gameCount, src = ' ' + text.replace(/[.!?~]/g, ' ').replace(/(일|이|삼|사|오|육)\s*팀\s*동수/g, (m, a) => '일이삼사오육'.indexOf(a) + 1 + '팀 동수') + ' ';
+  const names = [...new Set([...meet.order.filter(n => !meet.rows[n].ds || meet.rows[n].ds.mode === 'manual'), ...db.members.filter(isOn).map(m => m.nm)])];
+  const marks = findNames(src, names); let masked = src; marks.forEach(h => { masked = masked.slice(0, h.i) + '\u0001'.repeat(h.end - h.i) + masked.slice(h.end); });
+  const gre = /(게임\s*비|음료\s*수?\s*값?|기타|메모)/g; let m; while ((m = gre.exec(masked))) marks.push({ i:m.index, end:m.index + m[0].length, gen:m[0].replace(/\s/g, '') });
+  marks.sort((a, b) => a.i - b.i);
+  if (!marks.length) { cmds.push({ t:'err', msg:'이름을 찾지 못했습니다' }); return cmds; }
+  let stop = false;
+  marks.forEach((h, k) => {
+    if (stop) return;
+    let seg = src.slice(h.end, k + 1 < marks.length ? marks[k + 1].i : src.length);
+    if (h.gen) {
+      if (/^메모|^기타/.test(h.gen)) { const s = src.slice(h.end).trim(); stop = true; if (s) cmds.push({ t:h.gen === '메모' ? 'memo' : 'etc', v:s }); return; }
+      const v = parseMoney(seg); if (v === null) cmds.push({ t:'err', msg:h.gen + ' 금액을 알아듣지 못했습니다' }); else cmds.push({ t:/게임/.test(h.gen) ? 'gameFee' : 'drink', v:v < 1000 ? v * 1000 : v }); return;
+    }
+    const nm = h.nm, row = meet.rows[nm], before = cmds.length, out = c => cmds.push({ nm, ...c }), isBank = /통장|계좌|이체|송금/.test(seg), cancel = /취소|미납|지워|삭제/.test(seg), auto = /자동/.test(seg);
+    if (/결석|불참|빠졌|안\s*왔/.test(seg)) { out({ t:'abs', v:true }); return; }
+    if (/출석|참석/.test(seg)) out({ t:'abs', v:false });
+    /* "2게임 올커버" → 그 게임만, 게임을 말하지 않으면 사람 단위 */
+    seg = seg.replace(/(첫|한|일|1|두|둘|이|2|세|셋|삼|3|네|넷|사|4|다섯|오|5)\s*(?:번?\s*째)?\s*(?:게임|G|경기)\s*(?:에|은|는|도)?\s*(?:올\s*커버|all\s*cover)/ig, (a, w) => { const g = [/첫|한|일|1/, /두|둘|이|2/, /세|셋|삼|3/, /네|넷|사|4/, /다섯|오|5/].findIndex(re => re.test(w)); if (g >= gc) out({ t:'err', msg:`${nm}: ${g + 1}게임은 없습니다` }); else out({ t:'acg', g, v:!cancel }); return ' '; });
+    if (/올\s*커버|all\s*cover/i.test(seg)) { out({ t:'ac', v:!cancel }); seg = seg.replace(/올\s*커버|all\s*cover/ig, ' '); }
+    const grab = (re, fn) => { const x = seg.match(re); if (x) { fn(x); seg = seg.replace(x[0], ' '); } };
+    const money = '[\\s은는을]*([\\d영공일이삼사오육륙칠팔구십백천만,\\s]*)\\s*원?';
+    grab(new RegExp('회비' + money), x => { const v = parseMoney(x[1]), mem = db.members.find(q => q.nm === nm); if ((row && row.guest) || (mem && mem.guest)) out({ t:'err', msg:`${nm}: 비회원은 회비·참가비가 없습니다` }); else if (cancel) out({ t:'due', v:null }); else out({ t:'due', v:{ amt:v === null ? (mem && mem.fee || 0) : v < 1000 ? v * 1000 : v, type:isBank ? 'bank' : 'cash' } }); });
+    grab(new RegExp('(?:시상금?|상금)' + money), x => { const v = parseMoney(x[1]); if (cancel) out({ t:'award', v:0 }); else if (auto) out({ t:'award', v:null }); else if (v === null) out({ t:'err', msg:nm + ' 시상 금액을 알아듣지 못했습니다' }); else out({ t:'award', v:v < 1000 ? v * 1000 : v }); });
+    grab(new RegExp('벌금' + money), x => { const v = parseMoney(x[1]); if (auto) out({ t:'fine', v:null }); else if (v !== null) out({ t:'fine', v:v && v < 100 ? v * 1000 : v });
+      if (cancel) out({ t:'paid', v:'' }); else if (/납부|완료|냈|현금|통장|받음|받았|수납/.test(seg) || (v === null && !auto)) out({ t:'paid', v:isBank ? 'bank' : 'cash' }); });
+    [['첫|한|일', 1], ['두|둘|이', 2], ['세|셋|삼', 3], ['네|넷|사', 4], ['다섯|오', 5]].forEach(([w, n]) => { seg = seg.replace(new RegExp(`(^|[^가-힣])(?:${w})\\s*(?:번?째)?\\s*게임`, 'g'), `$1 ${n}게임`); });
+    seg = seg.replace(/(\d)\s*번째\s*게임/g, '$1게임').replace(/에이\s*팀|일\s*팀/g, '1팀').replace(/비\s*팀|이\s*팀/g, '2팀').replace(/삼\s*팀/g, '3팀').replace(/사\s*팀/g, '4팀').replace(/오\s*팀/g, '5팀').replace(/육\s*팀/g, '6팀');
+    grab(/([1-6A-Fa-f])\s*팀/, x => out({ t:'team', v:/\d/.test(x[1]) ? 'ABCDEF'[+x[1] - 1] : x[1].toUpperCase() }));
+    seg = digitsFromKorean(seg);
+    grab(/(?:에버리지|애버리지|에버|애버|평균|AV)\D{0,3}(\d{2,3})/i, x => out({ t:'av', v:+x[1] }));
+    grab(/핸디(?:캡)?\D{0,3}(\d{1,2})/, x => out({ t:'hcp', v:+x[1] }));
+    const bad = v => v < 0 || v > 300, gr = /([1-5])\s*(?:게임|G|경기)\s*(?:은|는|에)?\s*(\d{1,3}(?!\d)(?!\s*(?:게임|G|경기))|지워|취소|삭제)/ig;
+    const rest = seg.replace(gr, (a, g, v) => { g = +g - 1; if (g >= gc) out({ t:'err', msg:`${nm}: ${g + 1}게임은 없습니다` }); else if (/\D/.test(v)) out({ t:'score', g, v:null }); else if (bad(+v)) out({ t:'err', msg:`${nm}: ${v}점은 잘못된 점수입니다` }); else out({ t:'score', g, v:+v }); return ' '; });
+    const ns = scoreNums(rest);
+    if (ns.length) {
+      const sc = row ? row.sc : Array(gc).fill(null); let st = 0;
+      if (ns.length < gc) { const e = sc.findIndex((x, i) => !num(x) && !cmds.some(c => c.nm === nm && c.t === 'score' && c.g === i)); st = e < 0 ? 0 : e; if (st + ns.length > gc) st = 0; }
+      if (ns.length > gc) out({ t:'err', msg:`${nm}: 점수가 ${ns.length}개입니다 (${gc}게임)` });
+      else if (ns.length === 1 && sc.every(num)) out({ t:'err', msg:`${nm}: 이미 모두 입력됨 — "${nm} 2게임 ${ns[0]}"처럼 말해 주세요` });
+      else ns.forEach((v, i) => bad(v) ? out({ t:'err', msg:`${nm}: ${v}점은 잘못된 점수입니다` }) : out({ t:'score', g:st + i, v, warn:v < 60 }));
+    }
+    if (cmds.length === before) out({ t:'err', msg:`${nm}: 내용을 알아듣지 못했습니다` });
+  });
+  return cmds;
+}
+function cmdText(c) {
+  const M = { cash:'현금', bank:'통장' };
+  switch (c.t) {
+    case 'score': return `${c.g + 1}게임 ${c.v === null ? '지움' : c.v}`; case 'abs': return c.v ? '결석' : '출석'; case 'ac': return c.v ? '올커버' : '올커버 취소'; case 'acg': return `${c.g + 1}게임 올커버${c.v ? '' : ' 취소'}`;
+    case 'due': return c.v ? `회비 ${fmt(c.v.amt)}원 (${M[c.v.type]})` : '회비 취소'; case 'award': return c.v === null ? '시상 자동' : `시상 ${fmt(c.v)}원`;
+    case 'fine': return c.v === null ? '벌금 자동계산' : `벌금 ${fmt(c.v)}원`; case 'paid': return c.v ? `벌금 납부 (${M[c.v]})` : '벌금 미납'; case 'team': return `${'ABCDEF'.indexOf(c.v) + 1}팀`;
+    case 'av': return `AV ${c.v}`; case 'hcp': return `핸디 ${c.v}`; case 'gameFee': return `게임비 ${fmt(c.v)}원`; case 'drink': return `음료 ${fmt(c.v)}원`; case 'memo': return `메모: ${c.v}`; case 'etc': return `기타: ${c.v}`; default: return c.msg;
+  }
+}
+function applyCmd(db, date, c) {
+  const m = db.meets[date]; if (c.t === 'err') return;
+  if (!c.nm) { if (c.t === 'memo' || c.t === 'etc') m.info[c.t] = m.info[c.t] ? m.info[c.t] + '\n' + c.v : c.v; else m.info[c.t] = c.v; return; }
+  if (!m.rows[c.nm]) { m.rows[c.nm] = newRow(db.members.find(x => x.nm === c.nm) || {}, m.info.gameCount); m.order.push(c.nm); }
+  const r = m.rows[c.nm];
+  if (r.ds && c.t !== 'score' && c.t !== 'team') return;   /* 동수는 점수만 */
+  if (c.t === 'score') { r.sc[c.g] = c.v; if (c.v !== null) r.abs = false; else if (r.acg && r.acg[c.g]) setAc(r, c.g, false); }
+  else if (c.t === 'abs') { r.abs = c.v; if (c.v) { r.sc = r.sc.map(() => null); setAc(r, null, false); } }
+  else if (c.t === 'acg') setAc(r, c.g, c.v);
+  else if (c.t === 'ac') { if (!c.v) setAc(r, null, false); else if (!acCount(r)) r.ac = true; }
+  else if (c.t === 'due') setDue(db, date, c.nm, c.v);
+  else r[c.t] = c.v;
+}
+root.HU = { acOf, acCount, setAc, groups, mergePlan, applyMerge, stable, isAssoc, attended, needDue, periods, periodOf, catOf, isReg, isOn, eff, syncDs, teamCount, addDs, delRow, autoDs, DEF, num, clone, sum, fmt, isAdminRole, validOf, grade, today, emptyDb, newRow, newMeet, dates, prevDate, autoFine, fineOf, stats, autoAwards, awardsOf, prevAwards, prevAwardAmt, totals, balances, postToLedger, setDue, dueState, renameMember, nameOk, convertV2, normalize, toChunks, fromChunks, parseMoney, digitsFromKorean, scoreNums, parseVoice, cmdText, applyCmd };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>
+/* 한울타리 볼링클럽 v3 — 화면 */
+(function () {
+'use strict';
+const H = window.HU, CFG = window.HU_CONFIG, { fmt, num, sum } = H;
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const LS = { get(k, d) { try { const v = localStorage.getItem('hu3_' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem('hu3_' + k, JSON.stringify(v)); return true; } catch (e) { return false; } }, del(k) { try { localStorage.removeItem('hu3_' + k); } catch (e) {} } };
+const storeOk = (() => { try { localStorage.setItem('hu3_t', '1'); localStorage.removeItem('hu3_t'); return true; } catch (e) { return false; } })();
+/* PC 프로그램이면 exe 옆 파일, 휴대폰이면 브라우저 저장소 */
+let loadErr = '';
+const STORE = {
+  load() { if (!CFG.local) return LS.get('db', {}); try { const x = new XMLHttpRequest(); x.open('GET', './api/data', false); x.setRequestHeader('X-HU', CFG.local.token); x.send(); if (x.status === 204) return {}; if (x.status !== 200) throw 0; return JSON.parse(x.responseText); } catch (e) { loadErr = '자료 파일을 읽지 못했습니다. 프로그램을 닫고 다시 실행해 주세요. 계속되면 자료\\자동백업 폴더의 파일로 바꿔 주세요.'; return {}; } },
+  save(d) { if (loadErr) return false; if (!CFG.local) return LS.set('db', d); try { const x = new XMLHttpRequest(); x.open('PUT', './api/data', false); x.setRequestHeader('X-HU', CFG.local.token); x.send(JSON.stringify(d)); if (x.status !== 204) return false; LS.set('tick', Date.now()); return true; } catch (e) { return false; } }
+};
+const PCQ = matchMedia('(min-width:900px)'), pc = () => force === null ? PCQ.matches : force;
+let cap = false, capAll = false, peek = false, force = null;
+let db = H.normalize(STORE.load()), me = null, page = 'home', sub = { res:'rank', fin:'meet', more:'', mem:'reg' }, kp = null, undo = [];
+const opt = Object.assign({ big:false, dir:'row', cont:false, speak:false }, LS.get('opt', {}));
+const M = { cash:'현금', bank:'통장' }, TEAMN = t => t ? 'ABCDEF'.indexOf(t) + 1 : '', TEAMS = [['A', '1팀'], ['B', '2팀'], ['C', '3팀'], ['D', '4팀'], ['E', '5팀'], ['F', '6팀']];
+const meet = () => db.meets[db.cur], won = n => fmt(n) + '원', admin = () => !cap && !!(me && H.isAdminRole(me.role)), findMe = nm => db.members.find(x => x.nm === nm && H.isReg(x)) || null;
+const DOW = '일월화수목금토', dlabel = d => { const [y, m, x] = d.split('-').map(Number); return `${y}. ${m}. ${x} (${DOW[new Date(y, m - 1, x).getDay()]})`; };
+let savedAt = ''; let tt; function toast(s) { $('toast').textContent = s; $('toast').classList.add('on'); clearTimeout(tt); tt = setTimeout(() => $('toast').classList.remove('on'), 2400); }
+
+/* ═ 저장·되돌리기 ═ */
+function persist() { if (STORE.save(db)) { const d = new Date(); savedAt = `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; const b = $('savBtn'); if (b) b.textContent = '저장됨 ' + savedAt; return; } toast(CFG.local ? '⚠️ 저장하지 못했습니다. 프로그램을 다시 실행해 주세요' : storeOk ? '⚠️ 저장 공간이 부족합니다. 자료를 내보낸 뒤 정리해 주세요' : '⚠️ 이 창에는 저장되지 않습니다. 끝내기 전에 자료를 내보내세요'); $('savBtn').textContent = '⚠ 저장 안 됨'; }
+let grpLast = null;   /* 바뀐 부분에 시각을 적어 두어 다른 기기 자료와 합칠 때 씀 */
+function stamp() { const g = H.groups(db); if (grpLast) Object.keys(g).forEach(k => { if (g[k] !== grpLast[k]) (db.ts = db.ts || {})[k] = Date.now(); }); grpLast = g; }
+function save() { stamp(); persist(); sync.push(); render(); }
+function edit(fn) { if (!admin()) { toast('회장·총무·경기이사만 수정할 수 있습니다'); return false; }
+  sync.flush(); if (!admin()) return false; undo.push({ cur:db.cur, meet:meet() ? H.clone(meet()) : null, dues:H.clone(db.dues) }); if (undo.length > 30) undo.shift(); fn(); if (meet()) H.syncDs(meet()); save(); return true; }
+function doUndo() { const u = undo.pop(); if (!u) return toast('되돌릴 내용이 없습니다'); if (u.meet) db.meets[u.cur] = u.meet; db.dues = u.dues; db.cur = u.cur; save(); toast('이전 상태로 되돌렸습니다'); }
+
+/* ═ 비밀번호 (원문을 저장하지 않음) ═ */
+const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+async function hashPw(pw, salt) {
+  salt = salt || hex(crypto.getRandomValues(new Uint8Array(12))); const E = new TextEncoder();
+  if (crypto.subtle) { const k = await crypto.subtle.importKey('raw', E.encode(pw), 'PBKDF2', false, ['deriveBits']); return { s:salt, h:hex(await crypto.subtle.deriveBits({ name:'PBKDF2', hash:'SHA-256', salt:E.encode(salt), iterations:120000 }, k, 256)) }; }
+  await new Promise(r => setTimeout(r, 30)); return { s:salt, h:pbkdf2js(E.encode(pw), E.encode(salt), 120000) };
+}
+/* crypto.subtle 이 없는 환경(휴대폰에서 파일로 연 경우)용 */
+function pbkdf2js(pw, salt, iter) {
+  const K = new Uint32Array(64), I0 = new Uint32Array(8); let n = 0; for (let c = 2; n < 64; c++) { let p = true; for (let d = 2; d * d <= c; d++) if (c % d === 0) { p = false; break; } if (p) { if (n < 8) I0[n] = (Math.pow(c, 1 / 2) % 1) * 4294967296; K[n++] = (Math.pow(c, 1 / 3) % 1) * 4294967296; } }
+  const w = new Uint32Array(64), comp = (h, b) => { for (let i = 0; i < 16; i++) w[i] = b[i]; for (let i = 16; i < 64; i++) { const x = w[i - 15], y = w[i - 2]; w[i] = w[i - 16] + ((x >>> 7 | x << 25) ^ (x >>> 18 | x << 14) ^ x >>> 3) + w[i - 7] + ((y >>> 17 | y << 15) ^ (y >>> 19 | y << 13) ^ y >>> 10); }
+    let [a, B, c, d, e, f, g, q] = h; for (let i = 0; i < 64; i++) { const t1 = (q + ((e >>> 6 | e << 26) ^ (e >>> 11 | e << 21) ^ (e >>> 25 | e << 7)) + (e & f ^ ~e & g) + K[i] + w[i]) | 0, t2 = (((a >>> 2 | a << 30) ^ (a >>> 13 | a << 19) ^ (a >>> 22 | a << 10)) + (a & B ^ a & c ^ B & c)) | 0; q = g; g = f; f = e; e = (d + t1) | 0; d = c; c = B; B = a; a = (t1 + t2) | 0; }
+    h[0] += a; h[1] += B; h[2] += c; h[3] += d; h[4] += e; h[5] += f; h[6] += g; h[7] += q; };
+  const words = u => { const o = []; for (let i = 0; i < u.length; i += 4) o.push((u[i] << 24 | u[i + 1] << 16 | u[i + 2] << 8 | u[i + 3]) >>> 0); return o; };
+  const pad = (u, pre) => { const L = u.length, z = new Uint8Array(Math.ceil((L + 9) / 64) * 64); z.set(u); z[L] = 128; new DataView(z.buffer).setUint32(z.length - 4, (L + pre) * 8); return z; };
+  const sha = (h0, u, pre) => { const h = h0.slice(), z = pad(u, pre); for (let i = 0; i < z.length; i += 64) comp(h, words(z.subarray(i, i + 64))); return h; };
+  const bytes = h => { const o = new Uint8Array(32), v = new DataView(o.buffer); h.forEach((x, i) => v.setUint32(i * 4, x)); return o; };
+  if (pw.length > 64) pw = bytes(sha(I0, pw, 0)); const k = new Uint8Array(64); k.set(pw); const ih = I0.slice(), oh = I0.slice(); comp(ih, words(k.map(x => x ^ 0x36))); comp(oh, words(k.map(x => x ^ 0x5c)));
+  const mac = u => sha(oh, bytes(sha(ih, u, 64)), 64), s1 = new Uint8Array(salt.length + 4); s1.set(salt); s1[s1.length - 1] = 1; let u = mac(s1); const t = u.slice(), blk = new Uint32Array(16); blk[8] = 0x80000000; blk[15] = 96 * 8;
+  for (let i = 1; i < iter; i++) { blk.set(u); let h = ih.slice(); comp(h, blk); blk.set(h); h = oh.slice(); comp(h, blk); u = h; for (let q = 0; q < 8; q++) t[q] ^= u[q]; }
+  return hex(bytes(t));
+}
+const okPw = async (pw, rec) => rec && (await hashPw(pw, rec.s)).h === rec.h;
+async function checkLogin(nm, pw) { const m = findMe(nm); if (!m) return false; if (db.auth[nm]) return okPw(pw, db.auth[nm]);
+  if (H.isAdminRole(m.role) && db.auth['*admin']) return okPw(pw, db.auth['*admin']); return pw === '0000'; }
+
+/* ═ 가져오기 ═ */
+async function importObj(o) {
+  let nd; if (o && o.v === 3 && o.meets) { o = { ...o }; delete o._exp; nd = H.normalize(o); }
+  else if (o && o.members && (o.scoreHistory || o.scores)) { const r = H.convertV2(o); nd = H.normalize(r.db); for (const [n, p] of Object.entries(r.pw.members)) nd.auth[n] = await hashPw(String(p)); if (r.pw.admin) nd.auth['*admin'] = await hashPw(r.pw.admin); }
+  else throw new Error('한울타리 백업 파일이 아닙니다');
+  if (!nd.members.length) throw new Error('회원 정보가 없는 파일입니다');
+  return nd;
+}
+let fileCb = null; function pickFile(cb) { fileCb = cb; $('file').value = ''; $('file').click(); }
+$('file').addEventListener('change', async () => { const f = $('file').files[0]; if (!f) return; try { const raw = JSON.parse((await f.text()).replace(/^\uFEFF/, '')), ex = raw._exp || null; const nd = await importObj(raw); fileCb && fileCb(nd, f.name, ex); } catch (e) { toast('⚠️ 가져오기 실패: ' + (e instanceof SyntaxError ? '자료 파일이 아니거나 파일이 손상되었습니다' : e.message)); } });
+function download(blob, name) { const u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(u), 3000); }
+
+/* ═ 클라우드 동기화 ═ */
+const enc = p => encodeURIComponent(p).replace(/\./g, '%2E'), dec = decodeURIComponent;
+const sync = {
+  state:'local', ref:null, root:null, shadow:LS.get('shadow', {}), on:LS.get('sync', false), timer:null, rt:null,
+  set(s) { this.state = s; const b = $('syncDot'); if (b) b.hidden = s === 'local' && !CFG.local; if (b) b.textContent = ({ local:CFG.local ? '이 PC에 저장' : '이 기기에만 저장', wait:'연결 중…', on:'● 공유 중', off:'○ 오프라인', err:'⚠ 공유 오류' })[s]; },
+  async lib() { if (this.root) return true; if (!CFG.cloud) return false; const load = u => new Promise((y, n) => { const s = document.createElement('script'); s.src = u; s.onload = y; s.onerror = n; document.head.appendChild(s); });
+    try { if (!window.firebase) { await load('https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js'); await load('https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js'); }
+      firebase.initializeApp(CFG.firebase); this.root = firebase.database(); this.ref = this.root.ref(CFG.node + '/c'); return true; } catch (e) { return false; } },
+  async peek() { if (!await this.lib()) throw new Error('인터넷 연결을 확인해 주세요'); const s = await Promise.race([this.ref.once('value'), new Promise((_, n) => setTimeout(() => n(new Error('응답이 없습니다')), 12000))]); const o = {}; s.forEach(c => { o[dec(c.key)] = c.val(); }); return o; },
+  async old() { if (!await this.lib()) throw new Error('인터넷 연결을 확인해 주세요'); const s = await Promise.race([this.root.ref(CFG.oldNode).once('value'), new Promise((_, n) => setTimeout(() => n(new Error('응답이 없습니다')), 12000))]); if (!s.exists()) throw new Error('기존 앱 자료가 없습니다'); return s.val(); },
+  async start() { if (!this.on) return this.set('local'); this.set('wait'); if (!await this.lib()) return this.set('off');
+    this.root.ref('.info/connected').on('value', s => { this.set(s.val() ? 'on' : 'off'); if (s.val()) this.push(); });
+    const got = (s, del) => { const p = dec(s.key), j = del ? undefined : s.val(), mine = p in this.pend ? this.pend[p] : H.toChunks(db)[p]; if (mine !== this.shadow[p] && mine !== j) return; /* 내가 방금 고친 것은 지킴 */
+      if (this.shadow[p] === j) return; if (del) delete this.shadow[p]; else this.shadow[p] = j; this.dirty(p, j); };
+    const fail = e => { this.set('err'); console.warn(e); }; this.ref.on('child_added', s => got(s), fail); this.ref.on('child_changed', s => got(s), fail); this.ref.on('child_removed', s => got(s, true), fail); },
+  pend:{}, dirty(p, j) { this.pend[p] = j; clearTimeout(this.rt); this.rt = setTimeout(() => { if (this.flush()) { me ? render() : gate(); } }, 150); },
+  /* 받은 변경을 자료에 합침. 수정·전송 전에 반드시 먼저 실행해 옛 값을 되보내지 않게 함 */
+  flush() { const ks = Object.keys(this.pend); if (!ks.length) return false; clearTimeout(this.rt); const c = H.toChunks(db); ks.forEach(k => { if (this.pend[k] === undefined) delete c[k]; else c[k] = this.pend[k]; }); this.pend = {}; const t0 = db.ts; db = H.fromChunks(c, db.cur); db.ts = t0 || {}; stamp(); persist(); LS.set('shadow', this.shadow); if (me) me = findMe(me.nm); return true; },
+  push() { clearTimeout(this.timer); if (!this.on || !this.ref) return; this.timer = setTimeout(() => { if (this.flush()) { me ? render() : gate(); } const c = H.toChunks(db), up = {}, may = p => admin() || (me && p === 'auth|' + me.nm);
+    Object.keys(c).forEach(p => { if (c[p] !== this.shadow[p] && may(p)) up[enc(p)] = c[p]; }); Object.keys(this.shadow).forEach(p => { if (!(p in c) && may(p)) up[enc(p)] = null; });
+    if (!Object.keys(up).length) return; const snap = { ...c };
+    this.ref.update(up).then(() => { Object.keys(up).forEach(k => { const p = dec(k); if (up[k] === null) delete this.shadow[p]; else this.shadow[p] = snap[p]; }); LS.set('shadow', this.shadow); if (this.state !== 'on') this.set('on'); }).catch(e => { this.set('err'); toast('⚠️ 클라우드 저장이 거부되었습니다'); console.warn(e); }); }, 500); },
+  enable(c) { this.on = true; LS.set('sync', true); this.shadow = c || {}; LS.set('shadow', this.shadow); this.start(); },
+  disable() { this.on = false; LS.set('sync', false); if (this.ref) this.ref.off(); this.set('local'); }
+};
+
+/* ═ 첫 화면·로그인 ═ */
+function gate() {
+  $('app').hidden = true; const g = $('gate'); g.className = 'gate';
+  if (loadErr) { g.innerHTML = `<div class="in"><h1>한울타리</h1><p>${esc(loadErr)}</p></div>`; return; }
+  if (!db.members.length) {
+    g.innerHTML = `<div class="in"><h1>한울타리</h1><p>볼링클럽 월례회 기록 프로그램<br>PC에서 내보낸 자료 파일을 한 번 가져오면 시작됩니다.</p>
+    <button class="btn p" data-a="gFile">자료 가져오기 (파일 선택)</button>${CFG.cloud ? `<button class="btn" data-a="gCloud">공유 중인 자료 받기</button><button class="btn" data-a="gOld">기존 앱의 현재 자료 가져오기</button>` : ''}<div class="err" id="gerr">${storeOk || CFG.local ? '' : '이 방식으로 열면 자료가 저장되지 않습니다. 인터넷 주소로 열어 주세요.'}</div></div>`; return;
+  }
+  const last = LS.get('lastNm', '');
+  g.innerHTML = `<form class="in" id="login"><h1>한울타리</h1><p>볼링클럽 회원 로그인</p><label class="f" for="lnm">이름</label><select id="lnm">${db.members.filter(H.isReg).map(m => `<option ${m.nm === last ? 'selected' : ''} value="${esc(m.nm)}">${esc(m.nm)}${m.role ? ` (${esc(m.role)})` : ''}</option>`).join('')}</select>
+  <label class="f" for="lpw">비밀번호</label><input id="lpw" type="password" autocomplete="current-password" placeholder="비밀번호"><button class="btn p">로그인</button><div class="err" id="gerr"></div><p style="margin-top:14px">한 번 로그인하면 이 기기에서 계속 유지됩니다.</p></form>`;
+}
+document.addEventListener('submit', async e => { e.preventDefault(); if (e.target.id !== 'login') return; const nm = $('lnm').value;
+  try { if (await checkLogin(nm, $('lpw').value)) { LS.set('me', nm); LS.set('lastNm', nm); me = findMe(nm); enter(); } else $('gerr').textContent = '비밀번호가 맞지 않습니다.'; } catch (x) { $('gerr').textContent = '로그인하지 못했습니다: ' + x.message; } });
+function enter() { $('gate').className = ''; $('gate').innerHTML = ''; $('app').hidden = false; document.documentElement.classList.toggle('big', opt.big); render(); sync.push(); }
+
+const dsText = d => d.mode === 'copy' ? `${d.src} 점수` : d.mode === 'avg' ? `${TEAMN(d.team)}팀 평균` : d.mode === 'fix' ? `정한 점수 ${d.v}` : '직접 입력';
+/* ═ 공통 그리기 ═ */
+const IC = { home:'M4 11 12 4l8 7v9h-5v-6H9v6H4z', sheet:'M6 3h12v18H6zM9 8h6M9 12h6M9 16h4', res:'M8 4h8v5a4 4 0 0 1-8 0zM8 6H4c0 3 2 4 4 4M16 6h4c0 3-2 4-4 4M12 13v4M8 20h8', fin:'M4 7h16v12H4zM4 7l12-3v3M15 13h2', more:'M5 7h14M5 12h14M5 17h14' };
+const MIC = '<svg viewBox="0 0 24 24"><path d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-5a3.5 3.5 0 1 0-7 0v5A3.5 3.5 0 0 0 12 15Zm6-3.5a6 6 0 0 1-12 0M12 17.5V21m-3.5 0h7"/></svg>';
+const NAV = [['home', '홈'], ['sheet', '기록지'], ['res', '순위'], ['fin', '장부'], ['more', '더보기']];
+function render() {
+  if (!me) return gate();
+  $('savBtn').hidden = !admin(); $('savBtn').textContent = savedAt ? '저장됨 ' + savedAt : '저장'; $('who').innerHTML = esc(me.nm) + (me.role ? `<span class="pcon"> ${esc(me.role)}</span>` : ''); $('dcur').textContent = db.cur ? dlabel(db.cur) + ' 모임 ▾' : '모임 만들기';
+  const ds = H.dates(db), i = ds.indexOf(db.cur); document.querySelector('[data-a=prevMeet]').disabled = i <= 0; document.querySelector('[data-a=nextMeet]').disabled = i < 0 || i >= ds.length - 1;
+  $('nav').innerHTML = NAV.map(([k, l]) => `<button data-a="go" data-v="${k}" class="${page === k && !(k === 'more' && pc() && sub.more === 'mem') ? 'on' : ''}"><svg viewBox="0 0 24 24"><path d="${IC[k]}"/></svg>${l}</button>${k === 'sheet' && admin() && db.cur ? `<button id="mic" data-a="voice" aria-label="음성 입력">${MIC}<span class="pcon">음성 입력 (F4)</span></button>` : ''}${k === 'fin' ? `<button class="pcnav ${page === 'more' && sub.more === 'mem' ? 'on' : ''}" data-a="sub" data-k="more" data-v="mem"><svg viewBox="0 0 24 24"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6 9a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M18 14.5a5 5 0 0 1 3 5.5"/></svg>회원</button>` : ''}`).join('');
+  $('page').className = 'p-' + page + (kp && !pc() ? ' kpopen' : '');
+  const st = $('page').scrollTop; $('page').innerHTML = (!db.cur && page !== 'more') ? `<div class="card"><h3>아직 모임이 없습니다</h3><button class="btn p" data-a="newMeet">새 모임 만들기</button></div>` : ({ home:pHome, sheet:pSheet, res:pRes, fin:pFin, more:pMore })[page](); fitRows(); $('page').scrollTop = st;
+  if (kp) drawKp();
+}
+/* 기록지 줄 높이를 화면에 맞춤 */
+function fitRows() {
+  const p = document.querySelector('#page .paper'); if (!p) return; const t = p.querySelector('.sh'), n = t.rows.length, P = pc(), lo = P ? 26 : 34, hi = P ? 38 : 40, pg = $('page');
+  p.style.setProperty('--rh', hi + 'px'); const cs = getComputedStyle(pg), rest = p.offsetHeight - t.offsetHeight, avail = pg.clientHeight - parseFloat(cs.paddingTop) - Math.min(P ? 14 : 8, parseFloat(cs.paddingBottom)) - rest, extra = t.offsetHeight - n * hi;
+  p.style.setProperty('--rh', Math.max(lo, Math.min(hi, Math.floor((avail - Math.max(0, extra)) / n))) + 'px');
+}
+/* PC: 창을 키우면(최대화 등) 처음 창 크기(1440×880)를 기준으로 화면 전체를 같은 비율로 키움. 줄이지는 않음 */
+function fitZoom() { const z = PCQ.matches ? Math.min(innerWidth / 1440, innerHeight / 880) : 1; document.documentElement.style.setProperty('--z', z > 1.03 ? z.toFixed(3) : '1'); }
+fitZoom();
+let fitT; window.addEventListener('resize', () => { fitZoom(); clearTimeout(fitT); fitT = setTimeout(() => { if (me && page === 'sheet') fitRows(); }, 120); });
+const tabs = (k, list) => `<div class="tabs">${list.map(([v, l]) => `<button data-a="sub" data-k="${k}" data-v="${v}" class="${sub[k] === v ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+function openSheet(title, body) { $('sheet').innerHTML = `<h2>${title}<button class="x" data-a="close" aria-label="닫기">✕</button></h2>${body}`; $('bg').hidden = false; $('sheet').scrollTop = 0; }
+function closeSheet() { stopRec(); $('bg').hidden = true; $('sheet').innerHTML = ''; }
+
+/* ═ 홈 ═ */
+function teamStat(m) { const t = {}; H.stats(m, true).forEach(x => { const k = x.row.team; if (!k) return; const o = t[k] = t[k] || { total:0, n:0, g:Array(m.info.gameCount).fill(0), ppl:0, ds:0 }; o.total += x.totalH; o.n += x.n; x.row.ds ? o.ds++ : o.ppl++; x.row.sc.forEach((v, i) => { if (num(v)) o.g[i] += v + (x.row.hcp || 0); }); }); return t; }
+function teamHtml(m) { const t = teamStat(m), ks = Object.keys(t).sort(); return ks.length ? `<div class="teams">${ks.map(k => `<div class="tm t${k}"><small>${TEAMN(k)}팀 · ${t[k].ppl}명${t[k].ds ? ` + 동수 ${t[k].ds}` : ''}</small><b>${fmt(t[k].total)}</b><small>평균 ${(t[k].total / t[k].n).toFixed(1)}<br>${t[k].g.join(' · ')}</small></div>`).join('')}</div>` : ''; }
+function pHome() {
+  const m = meet(), st = H.stats(m), t = H.totals(db, db.cur), b = H.balances(db)[db.cur], all = st.flatMap(x => H.validOf(x.row)), mo = +db.cur.slice(5, 7), y = db.cur.slice(0, 4);
+  const mem = db.members.filter(x => H.needDue(db, x, y, mo)), unpaid = mem.filter(x => !H.dueState(db, y, mo, x.nm)), unf = m.order.filter(n => { const r = m.rows[n]; return H.fineOf(r, db.settings) > 0 && !r.paid; }), aw = H.awardsOf(m, db.settings);
+  return `${teamHtml(m)}<div class="g3"><div class="sb"><b class="ora">${all.length ? Math.max(...all) : '-'}</b><span>하이 점수</span></div><div class="sb"><b class="blu">${all.length ? (sum(all) / all.length).toFixed(1) : '-'}</b><span>전체 평균</span></div><div class="sb"><b class="grn">${t.n}명</b><span>참석</span></div></div>
+  <div class="btns" style="margin:0 0 10px"><button class="btn p" data-a="go" data-v="sheet">기록지 열기</button>${admin() ? `<button class="btn" data-a="newMeet">새 모임</button>` : ''}</div>
+  <div class="card"><h3>순위 <button class="mini" data-a="go" data-v="res">전체 보기</button></h3>${[...st].sort(rankSort).map((x, i) => [x, i]).filter(([x]) => vis(x.nm)).slice(0, 5).map(([x, i]) => `<div class="row"><span class="rk ora">${i + 1}</span><span class="g">${dn(x.nm)}${aw[x.nm] ? `<span class="badge">시상 ${won(aw[x.nm].amt)}</span>` : ''}</span><span class="sub">평균 ${x.avg.toFixed(1)}${x.row.hcp ? '/' + (x.totalH / x.n).toFixed(1) : ''}</span><b class="num">${x.total}${x.row.hcp ? '/' + x.totalH : ''}</b></div>`).join('') || '<p class="sub">점수를 입력하면 순위가 나타납니다.</p>'}</div>
+  <div class="card"><h3>벌금 <span class="red num">${won(t.fine)}</span></h3>${unf.length ? `<p class="sub">미납 ${unf.length}명: ${unf.filter(vis).map(n => `${dn(n)} ${fmt(H.fineOf(m.rows[n], db.settings))}`).join(', ')}</p>` : '<p class="sub">미납 벌금이 없습니다.</p>'}</div>
+  <div class="card"><h3>${mo}월 회비 <span class="grn">${mem.length - unpaid.length}/${mem.length}명</span></h3><p class="sub">${unpaid.length ? `미납 ${unpaid.length}명${visNames(unpaid.map(x => x.nm)).length ? ': ' + visNames(unpaid.map(x => x.nm)).join(', ') : ''}` : '모두 납부했습니다.'}</p></div>
+  <div class="card"><h3>잔고 <span class="num blu">${won(b.cash + b.bank)}</span></h3><p class="sub">현금 ${won(b.cash)} · 통장 ${won(b.bank)}</p></div>`;
+}
+
+/* ═ 가리기: 미참석·회비 미납 회원 ═ */
+const unpaidDue = nm => { const x = db.members.find(q => q.nm === nm); const y = db.cur.slice(0, 4), mo = +db.cur.slice(5, 7); return H.needDue(db, x, y, mo) && !H.dueState(db, y, mo, nm); };
+function hs(nm, withAbs) {
+  const s = db.settings; if (cap ? capAll : peek) return 'show';
+  const r = withAbs && meet().rows[nm], L = []; if (r && !r.ds && r.abs && !H.validOf(r).length) L.push(s.vOut);
+  if (!(s.vScope === 'share' && admin()) && unpaidDue(nm)) L.push(s.vDue);
+  return L.includes('hide') ? 'hide' : L.includes('mask') ? 'mask' : 'show';
+}
+const assocNm = nm => H.isAssoc(db.members.find(q => q.nm === nm));
+const vis = nm => hs(nm) !== 'hide', maskName = n => n[0] + '○'.repeat(Math.max(1, Math.min(3, n.length - 1)));
+const dnRaw = (nm, a) => hs(nm, a) === 'mask' ? maskName(nm) : nm, dn = (nm, a) => esc(dnRaw(nm, a));
+const visNames = l => l.filter(vis).map(n => dn(n)), hideNote = n => n ? `<p class="sub note">숨긴 사람 ${n}명</p>` : '';
+const rankVal = x => db.settings.hcpAward ? x.totalH : x.total, rankSort = (a, b) => rankVal(b) - rankVal(a);
+const both = (raw, h) => h ? `${raw}<i class="h">/${h}</i>` : raw;
+/* 올커버: 게임별 표시가 없는 예전 자료(사람 단위)만 이름 옆 ★ */
+const acF = (r, g) => !!(r && r.acg && r.acg[g]);   /* 점수 넣기 전에 먼저 눌러 둔 표시도 포함 */
+const acOld = r => H.acCount(r) > 0 && !r.sc.some((_, g) => H.acOf(r, g));
+const acChips = nm => { const r = meet().rows[nm]; return `<div class="chips">${r.sc.map((x, g) => `<button class="chip acb ${H.acOf(r, g) ? 'on' : ''}" data-a="acT" data-nm="${esc(nm)}" data-g="${g}" ${num(x) ? '' : 'disabled'}>${g + 1}G${num(x) ? ' ' + x : ''}${H.acOf(r, g) ? ' Ⓐ' : ''}</button>`).join('')}</div>`; };
+
+/* ═ 기록지 정렬: 보이는 순서만 바뀌고 저장된 순서는 그대로 ═ */
+let sortBy = null, sortKeep = null;   /* sortBy = { k, dir } */
+const SORTL = { team:'팀', av:'AV', hcp:'핸디', nm:'성명', tot:'TOTAL', avg:'평균', award:'시상', due:'회비', fine:'벌금' }, sortName = k => SORTL[k] || k.slice(1) + 'G';
+function orderNow() {
+  const m = meet(); if (!sortBy) return m.order;
+  if (kp && sortKeep) { const l = sortKeep.filter(n => m.rows[n]); return [...l, ...m.order.filter(n => !l.includes(n))]; }   /* 입력 중에는 줄을 고정 */
+  const s = db.settings, aw = H.awardsOf(m, s), y = db.cur.slice(0, 4), mo = +db.cur.slice(5, 7), k = sortBy.k;
+  const val = n => { const r = m.rows[n], v = H.validOf(r), z = x => x || null;
+    switch (k) { case 'team': return z(r.team); case 'nm': return dnRaw(n, 1); case 'av': return z(r.av); case 'hcp': return z(r.hcp); case 'tot': return v.length ? sum(v) : null; case 'avg': return v.length ? sum(v) / v.length : null;
+      case 'award': return aw[n] ? aw[n].amt : null; case 'due': return r.due ? r.due.amt : !r.guest && !r.ds && H.dueState(db, y, mo, n) ? 1 : null; case 'fine': return z(H.fineOf(r, s)); default: { const x = r.sc[+k.slice(1) - 1]; return num(x) ? x : null; } } };
+  const L = m.order.map((n, i) => ({ n, i, v:val(n) }));   /* 빈 칸은 항상 아래 */
+  L.sort((a, b) => a.v === null || b.v === null ? (a.v === null) - (b.v === null) || a.i - b.i : (typeof a.v === 'string' ? a.v.localeCompare(b.v, 'ko') : a.v - b.v) * sortBy.dir || a.i - b.i);
+  return sortKeep = L.map(x => x.n);
+}
+/* 팀별로 정렬했을 때 팀 끝마다 넣는 합계 줄: 원래 점수(g, tot)와 핸디 포함 점수(gh, totH). 동수·숨긴 사람도 합계에는 포함 */
+const TCOL = { A:'#dceafa', B:'#dcf2e5', C:'#f8e0e0', D:'#e8e2f7', E:'#f6ebcd', F:'#d9f0f1' };
+function teamSums(m) { const t = {}, gc = m.info.gameCount; m.order.forEach(n => { const r = m.rows[n]; if (!r.team) return; const o = t[r.team] = t[r.team] || { g:Array(gc).fill(0), gh:Array(gc).fill(0), tot:0, totH:0, n:0, ppl:0, ds:0 }, h = r.hcp || 0; let has = 0; r.sc.forEach((v, i) => { if (!num(v) || i >= gc) return; has = 1; o.g[i] += v; o.gh[i] += v + h; o.tot += v; o.totH += v + h; o.n++; }); if (has) r.ds ? o.ds++ : o.ppl++; }); return t; }
+function withSums(order, m) { if (!sortBy || sortBy.k !== 'team') return order.map(nm => ({ nm })); const t = teamSums(m), out = []; order.forEach((nm, i) => { out.push({ nm }); const k = m.rows[nm].team, nx = order[i + 1]; if (k && t[k] && (!nx || m.rows[nx].team !== k)) out.push({ team:k, s:t[k] }); }); return out; }
+const sth = (k, l, st = '') => { const on = sortBy && sortBy.k === k; return `<th${on ? ` class="so ${sortBy.dir > 0 ? 'up' : 'dn'}" aria-sort="${sortBy.dir > 0 ? 'ascending' : 'descending'}"` : ''}${st}><button data-a="sort" data-k="${k}" title="${l} 정렬">${l}</button></th>`; };
+
+/* ═ 기록지 ═ */
+function pSheet() {
+  const ad0 = admin();
+  const m = meet(), s = db.settings, gc = m.info.gameCount, t = H.totals(db, db.cur), aw = H.awardsOf(m, s), [y, mo, d] = db.cur.split('-').map(Number), pa = H.prevAwards(db, db.cur), paAmt = H.prevAwardAmt(db, db.cur);
+  const P = pc(), gw = gc >= 5 ? 7.5 : 8.9, rest = 100 - gw * gc - 5 - 7.4 - 12 - 8.8, w = [5, 7.4, 12, ...Array(gc).fill(gw), 8.8, rest * .345, rest * .265, rest * .39];
+  if (P) { const g = 35 / gc; w.splice(0, w.length, 2.8, 6.2, 5.5, 4.5, 10, ...Array(gc).fill(g), 9.5, 7, 7, 5, 7.5); }
+  const order = orderNow().filter(n => hs(n, 1) !== 'hide'), hidden = m.order.length - order.length, sel = (k, nm, g) => kp && kp.k === k && kp.nm === nm && (k !== 'sc' || kp.g === g);
+  const row = (nm, i) => {
+    const r = m.rows[nm], f = H.fineOf(r, s), auto = H.autoFine(r, s), v = H.validOf(r), n = v.length, due = r.due, ds = !r.guest && !r.ds && H.dueState(db, y, mo, nm), Q = `data-nm="${esc(nm)}"`, abs = r.abs && !n, h = r.hcp || 0, tot = sum(v), hT = h && n ? tot + h * n : 0;
+    const sc = r.sc.map((x, g) => { const un = num(x) && r.av && !r.ds && (!r.guest || s.guestFine) && H.eff(r, x, s.hcpFine) < r.av, big = un && r.av - H.eff(r, x, s.hcpFine) >= s.fineUnderBasis, on = sel('sc', nm, g), buf = on && P && kp.v;
+      return `<td class="sc ${abs ? 'abs' : ''} ${on ? 'sel' : ''}"><button data-a="cell" ${Q} data-g="${g}" aria-label="${esc(nm)} ${g + 1}게임"${buf ? ' data-buf="1"' : ''}>${buf ? buf : num(x) ? (un ? `<span class="u">${x}</span>` : x >= 200 ? `<span class="hi">${x}</span>` : `<span>${x}</span>`) + (h ? `<i class="h">/${x + h}</i>` : '') : ''}${big && !buf ? '<sup>5</sup>' : ''}${!buf && acF(r, g) && !abs ? '<sup class="ac" title="올커버">A</sup>' : ''}</button></td>`; }).join('');
+    const shown = dnRaw(nm, 1), av = n ? (tot / n).toFixed(1) : '', avH = hT ? (hT / n).toFixed(1) : '';
+    return `<tr class="${r.ds ? 'dsr' : ''} ${h ? 'hasH' : ''}">${P ? `<td class="no">${i + 1}</td><td class="tmc">${ad0 ? `<select class="ts ${r.team ? 't' + r.team : ''}" data-t="team" ${Q} aria-label="${esc(nm)} 팀">${[['', '－'], ...TEAMS].map(([v, l]) => `<option value="${v}" ${v === r.team ? 'selected' : ''}>${l}</option>`).join('')}</select>` : TEAMN(r.team)}</td>` : `<td class="no"><button data-a="team" ${Q} aria-label="${esc(nm)} 팀">${r.team ? `<em>${TEAMN(r.team)}</em>` : ''}${i + 1}</button></td>`}<td class="av ${sel('av', nm) ? 'sel' : ''}"><button data-a="av" ${Q}>${r.av || ''}${!P && h ? `<i class="h">+${h}</i>` : ''}</button></td>${P ? `<td class="av hc ${sel('hcp', nm) ? 'sel' : ''}"><button data-a="hcp" ${Q}>${h || ''}</button></td>` : ''}<td class="nm"><button data-a="person" ${Q}>${esc(shown.length > 4 && !P ? shown.slice(0, 5) : shown)}${r.guest ? '<sub>비</sub>' : assocNm(nm) ? '<sub>준</sub>' : ''}${acOld(r) ? '<sup style="color:#8a4bd6">★</sup>' : ''}</button></td>${sc}<td class="tot ${abs ? 'abs' : ''}">${n ? both(tot, hT) : ''}${!P && n ? `<i class="avg">${av}${avH ? '<br>/' + avH : ''}</i>` : ''}</td>${P ? `<td class="tot avgc ${abs ? 'abs' : ''}">${n ? both(av, avH) : ''}</td>` : ''}
+    <td class="mon ${num(r.award) ? '' : 'auto'}"><button data-a="award" ${Q}>${aw[nm] ? fmt(aw[nm].amt) : ''}</button></td><td class="mon"><button data-a="due" ${Q}>${due ? `${due.amt / 1000}✓` : ds ? '<span style="color:#8c8f96">납</span>' : ''}</button></td><td class="mon ${f && !r.paid ? 'unpaid' : ''}"><button data-a="fine" ${Q}>${f ? (r.paid ? `<span class="u">${fmt(f)}</span>` : fmt(f)) : num(r.fine) && auto.amt ? '면제' : ''}</button></td></tr>`; };
+  let pi = 0; const sumRow = x => { const o = x.s, hd = o.totH !== o.tot, c = (a, b) => a ? both(a, hd ? b : 0) : '';
+    return `<tr class="tsum t${x.team}"><td class="tsl" colspan="${P ? 5 : 3}">${TEAMN(x.team)}팀 합계 <small>${o.ppl}명${o.ds ? ' + 동수 ' + o.ds : ''}</small></td>${o.g.map((v, i) => `<td class="sc">${c(v, o.gh[i])}</td>`).join('')}<td class="tot">${c(o.tot, o.totH)}</td>${P ? `<td class="tot avgc">${o.n ? both((o.tot / o.n).toFixed(1), hd ? (o.totH / o.n).toFixed(1) : 0) : ''}</td>` : ''}<td colspan="3"></td></tr>`; };
+  const blank = [], cols = gc + (P ? 5 : 4); for (let i = order.length; i < order.length + 1; i++) blank.push(`<tr class="ghost"><td class="no">${i + 1}</td><td></td>${P ? '<td></td><td></td>' : ''}<td class="nm"><button data-a="addRow" aria-label="이름 추가">${i === order.length ? '＋' : ''}</button></td>${'<td></td>'.repeat(cols)}</tr>`);
+  return `<div class="sw"><div class="paper"><div class="phead"><div class="ptitle">${y} 년 한울타리 월례회</div><button class="pdate" data-a="editDate"><i>${mo}</i>월 <i>${d}</i>일</button></div>
+  <table class="sh${gc >= 5 ? ' g5' : ''}"><colgroup>${w.map(x => `<col style="width:${x}%">`).join('')}</colgroup><thead><tr><th>${P ? '' : '<button data-a="sort" data-k="team" title="팀 정렬" aria-label="팀 정렬">' + (sortBy && sortBy.k === 'team' ? (sortBy.dir > 0 ? '▲' : '▼') : '팀') + '</button>'}</th>${P ? sth('team', '팀') : ''}${sth('av', 'AV')}${P ? sth('hcp', '핸디') : ''}${sth('nm', '성명')}${Array.from({ length:gc }, (_, i) => sth('g' + (i + 1), i + 1 + 'G')).join('')}${sth('tot', 'TOTAL', ' style="font-size:9.5px"')}${P ? sth('avg', '평균') : ''}${sth('award', '시상')}${sth('due', '회비')}${sth('fine', '벌금')}</tr></thead><tbody>${withSums(order, m).map(x => x.nm ? row(x.nm, pi++) : sumRow(x)).join('')}${blank.join('')}</tbody></table>
+  <div class="pfoot"><div>회 비 <b>${fmt(t.due)}</b></div><button data-a="amt" data-v="gameFee">게임비 <b>${fmt(t.gameFee)}</b><small>${num(m.info.gameFee) ? '' : `자동 ${t.games}게임`}</small></button>
+  <div>벌 금 <b>${fmt(t.fine)}</b> <small>${t.fine && t.finePaid.cash + t.finePaid.bank === t.fine ? '완납' : `납부 ${fmt(t.finePaid.cash + t.finePaid.bank)}`}</small></div><button data-a="amt" data-v="drink">음 료 <b>${t.drink ? fmt(t.drink) : ''}</b></button>
+  <button class="etc" data-a="etc">기타 ${paAmt ? `<span>지난 모임 시상 ${fmt(paAmt)} — ${visNames(pa.names).join(', ')}</span>` : ''}${etcList(m.info.etc).map((x, k, a) => `<span>${a.length > 1 ? k + 1 + '. ' : ''}${esc(x)}</span>`).join('')}${m.info.memo ? `<span>메모: ${esc(m.info.memo)}</span>` : ''}${!paAmt && !m.info.etc && !m.info.memo ? '<small>눌러서 입력</small>' : ''}</button></div>${hidden || peek ? `<button class="pkb" data-a="peek">${peek ? '참석자만 보기' : `결석·숨긴 사람 ${hidden}명 보기`}</button>` : ''}</div>
+  <aside>${sortBy ? `<div class="card sortc"><h3>${sortName(sortBy.k)} ${sortBy.dir > 0 ? '▲ 오름차순' : '▼ 내림차순'}</h3><div class="btns" style="margin:0"><button class="btn" data-a="sortOff">원래 순서</button>${ad0 ? '<button class="btn" data-a="sortSave">이 순서로 저장</button>' : ''}</div></div>` : ''}${hidden || peek ? `<button class="btn" style="margin-bottom:10px;background:#5a4a16" data-a="peek">${peek ? '참석자만 보기' : `결석·숨긴 사람 ${hidden}명 보기`}</button>` : ''}${P ? teamHtml(m) + `<div class="card"><h3>요약</h3><div class="row"><span class="g">참석</span><b class="num">${t.n}명 · ${t.games}게임</b></div><div class="row"><span class="g">벌금</span><b class="num red">${won(t.fine)}</b></div><div class="row"><span class="g">미납 벌금</span><b class="num">${won(t.fine - t.finePaid.cash - t.finePaid.bank)}</b></div><div class="row"><span class="g">이번 모임 시상</span><b class="num ora">${won(t.award)}</b></div></div>` : ''}<div class="btns wrap">${ad0 ? `<button class="btn g" data-a="post">장부에 반영</button><button class="btn" data-a="undo">되돌리기</button><button class="btn" data-a="addRow">이름 추가</button><button class="btn" data-a="team">팀 정하기</button><button class="btn" data-a="dsMenu">동수</button><button class="btn" data-a="viewOpt">가리기 설정</button>` : ''}<button class="btn" data-a="shareAll" data-v="sheet">그림 공유</button>${P ? '<button class="btn" data-a="print">인쇄 (A4)</button>' : ''}${ad0 ? `<button class="btn" data-a="meetOpt">모임 설정</button>` : ''}</div>
+  <p class="sub" style="margin-top:10px">제목을 누르면 정렬됩니다 (세 번째 누르면 원래 순서). 핸디가 있는 사람은 “원래 점수/핸디 포함 점수”로 나옵니다. 빨간 동그라미는 AV 미달, 작은 5는 ${s.fineUnderBasis}점 이상 미달입니다. 점수 왼쪽 위 보라색 A는 올커버(ALL COVER)입니다. 벌금 동그라미는 납부 완료, 회색 시상은 자동 계산입니다.</p>${P && ad0 ? `<div class="card keys" style="margin-top:10px"><h3>키보드 입력</h3><p class="sub">점수 칸을 누르고 숫자를 치면 세 자리에서 다음 칸으로 넘어갑니다. 핸디 뺀 원래 점수를 넣으세요.<br><kbd>Enter</kbd> 다음 칸 · <kbd>←↑↓→</kbd> 이동<br><kbd>Delete</kbd> 지움 · <kbd>-</kbd> 결석 · <kbd>A</kbd> 올커버<br><kbd>Esc</kbd> 마침 · <kbd>Ctrl+Z</kbd> 되돌리기<br><kbd>F4</kbd> 음성 · <kbd>Ctrl+S</kbd> 저장 · <kbd>Ctrl+P</kbd> 인쇄</p><button class="mini" data-a="kdir">입력 순서: ${opt.dir === 'row' ? '→ 사람별' : '↓ 게임별'}</button></div>` : ''}</aside></div>`;
+}
+
+/* ═ 키패드 ═ */
+/* 치다 만 숫자를 저장 */
+function kpCommit() { if (kp && kp.v) { const n = +kp.v; kp.v = ''; kpPut(n); } }
+function openKp(o) { const ds = meet().rows[o.nm].ds; if (admin() && ds && (ds.mode !== 'manual' || o.k !== 'sc')) return A.ds({ nm:o.nm }); if (!admin()) return toast('회장·총무·경기이사만 입력할 수 있습니다'); closeSheet(); kp = { ...o, v:'' }; render(); const c = document.querySelector('td.sel'); if (c && pc()) c.scrollIntoView({ block:'nearest' }); else if (c) { const p = $('page').getBoundingClientRect(), r = c.getBoundingClientRect(), lim = p.top + p.height - 300; if (r.bottom > lim || r.top < p.top) $('page').scrollTop += r.top - (p.top + 110); } }
+function closeKp() { stopRec(); kp = null; $('kp').hidden = true; render(); }
+function kpCur() { const r = meet().rows[kp.nm]; return kp.k === 'sc' ? r.sc[kp.g] : kp.k === 'hcp' ? r.hcp || null : r.av; }
+function drawKp() {
+  if (pc()) { $('kp').hidden = true; const b = document.querySelector('td.sel button'); if (!b) return; if (kp.v) { b.textContent = kp.v; b.dataset.buf = '1'; } else if (b.dataset.buf) { delete b.dataset.buf; render(); } return; }
+  const c = kpCur(), K = (v, l, cls = '') => `<button data-a="kk" data-v="${v}" class="${cls}">${l}</button>`;
+  $('kp').hidden = false; $('kp').innerHTML = `<div class="kh"><span class="g">${esc(kp.nm)} · ${kp.k === 'sc' ? kp.g + 1 + '게임' : kp.k === 'hcp' ? '핸디' : 'AV'}</span>${kp.k === 'sc' ? `<button class="mini" data-a="kdir">${opt.dir === 'row' ? '→ 사람별' : '↓ 게임별'}</button><button class="mini" data-a="kk" data-v="ac" style="${acF(meet().rows[kp.nm], kp.g) ?'background:#8a4bd6;color:#fff' : ''}">Ⓐ 올커버</button>` : ''}<span class="kv">${kp.v || (c || '—')}</span></div>
+  <div class="kg">${K(1, 1)}${K(2, 2)}${K(3, 3)}${K('del', '지움', 'fn')}${K(4, 4)}${K(5, 5)}${K(6, 6)}<button data-a="kmic" class="kmic ${rec ? 'lis' : ''}" aria-label="음성">${MIC}</button>${K(7, 7)}${K(8, 8)}${K(9, 9)}${K('next', '다음', 'p')}${K('abs', '결석', 'fn')}${K(0, 0)}${K('undo', '되돌리기', 'fn')}${K('done', '닫기', 'fn')}</div>`;
+}
+/* 입력할 수 있는 줄: 숨긴 사람과 자동 동수는 건너뜀 */
+const kpRows = () => orderNow().filter(n => { const r = meet().rows[n]; return kp && n === kp.nm || (hs(n, 1) !== 'hide' && !(r.ds && r.ds.mode !== 'manual')); });
+function kpNext() { if (kp.k !== 'sc') { const o = kpRows(), i = o.indexOf(kp.nm); if (i < o.length - 1) return openKp({ k:kp.k, nm:o[i + 1] }); return closeKp(); }
+  const m = meet(), gc = m.info.gameCount, o = kpRows().filter(n => !(m.rows[n].abs && n !== kp.nm)), i = o.indexOf(kp.nm); let { nm, g } = kp;
+  if (opt.dir === 'row') { if (g < gc - 1) g++; else if (i < o.length - 1) { nm = o[i + 1]; g = 0; } else return closeKp(); } else { if (i < o.length - 1) nm = o[i + 1]; else if (g < gc - 1) { g++; nm = o[0]; } else return closeKp(); }
+  openKp({ k:'sc', nm, g }); }
+function kpPut(val) { const { k, nm, g } = kp; return edit(() => { const r = meet().rows[nm]; if (k === 'sc') { r.sc[g] = val; if (val !== null) r.abs = false; else if (r.acg && r.acg[g]) H.setAc(r, g, false); } else r[k] = val || 0; }); }
+/* 고른 점수 칸의 올커버를 켜고 끔 */
+function kpAc() { if (!kp || kp.k !== 'sc') return; kpCommit(); const { nm, g } = kp, r = meet().rows[nm]; if (r.ds) return toast('동수에는 올커버를 넣지 않습니다'); if (!edit(() => { const q = meet().rows[nm]; H.setAc(q, g, !acF(q, g)); })) return; const on = acF(meet().rows[nm], g); toast(`${nm} ${g + 1}게임 올커버 ${on ? '표시' : '취소'}${on && !num(meet().rows[nm].sc[g]) ? ' — 이어서 점수를 넣으세요' : ''}`); if (kp && !pc()) drawKp(); }
+function kpKey(v) {
+  if (v === 'done') { if (kp.v) kpPut(+kp.v); return closeKp(); }
+  if (v === 'undo') { kp.v = ''; return doUndo(); }
+  if (v === 'ac') return kpAc();
+  if (v.startsWith('to:')) { const [dr, dg] = v.slice(3).split(',').map(Number); kpCommit(); const o = kpRows(), i = Math.max(0, Math.min(o.length - 1, o.indexOf(kp.nm) + dr)), gc = meet().info.gameCount, g = Math.max(-2, Math.min(gc - 1, (kp.k === 'av' ? -2 : kp.k === 'hcp' ? -1 : kp.g) + dg)); return openKp(g === -2 ? { k:'av', nm:o[i] } : g === -1 ? { k:'hcp', nm:o[i] } : { k:'sc', nm:o[i], g }); }
+  if (v === 'abs') { const nm = kp.nm; if (meet().rows[nm].ds) return; edit(() => { const r = meet().rows[nm]; r.abs = !r.abs; if (r.abs) { r.sc = r.sc.map(() => null); H.setAc(r, null, false); } }); if (meet().rows[nm].abs && hs(nm, 1) === 'hide') toast(nm + ' 결석 — 목록에서 숨겼습니다 (되돌리기 가능)'); if (kp.k === 'sc' && meet().rows[nm].abs) { kp.g = opt.dir === 'row' ? meet().info.gameCount - 1 : kp.g; kpNext(); } return; }
+  if (v === 'del') { if (kp.v) { kp.v = kp.v.slice(0, -1); return drawKp(); } return kpPut(null); }
+  if (v === 'next') { if (kp.v) { const n = +kp.v; kp.v = ''; kpPut(n); } return kpNext(); }
+  const nv = kp.v + v; if (kp.k === 'hcp' && +nv > 99) { kp.v = ''; drawKp(); return toast('핸디는 99까지 넣을 수 있습니다'); } if (+nv > 300) { kp.v = ''; drawKp(); return toast('300점을 넘을 수 없습니다'); }
+  kp.v = nv; if (nv.length === 3) { kp.v = ''; kpPut(+nv); kpNext(); } else drawKp();
+}
+
+/* ═ 음성 ═ */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null;
+function stopRec() { if (rec) { const r = rec; rec = null; r.onend = r.onresult = r.onerror = null; try { r.abort(); } catch (e) {} } }
+const RERR = { 'not-allowed':'마이크 사용을 허용해 주세요 (브라우저 주소창 옆 자물쇠 → 마이크 허용)', 'service-not-allowed':'이 기기에서는 음성인식을 쓸 수 없습니다. 아래 글칸을 누르고 자판의 마이크를 이용해 주세요', 'no-speech':'말소리를 듣지 못했습니다', network:'음성인식에는 인터넷이 필요합니다', 'audio-capture':'마이크를 찾지 못했습니다' };
+function listen(onText, onInterim, onEnd) {
+  if (!SR) { onEnd && onEnd('이 브라우저는 음성인식을 지원하지 않습니다. 글칸을 누르고 자판의 마이크로 말해 주세요'); return; }
+  stopRec(); const r = rec = new SR(); r.lang = 'ko-KR'; r.interimResults = true; r.maxAlternatives = 5; r.continuous = false; let done = false, err = '';
+  r.onresult = e => { let fin = null, inter = ''; for (let i = e.resultIndex; i < e.results.length; i++) { const x = e.results[i]; if (x.isFinal) fin = [...x].map(a => a.transcript); else inter += x[0].transcript; } if (inter && onInterim) onInterim(inter); if (fin) { done = true; onText(fin); } };
+  r.onerror = e => { err = RERR[e.error] || '음성인식 오류: ' + e.error; }; r.onend = () => { if (rec === r) rec = null; onEnd && onEnd(done ? '' : err || RERR['no-speech']); };
+  try { r.start(); } catch (e) { rec = null; onEnd && onEnd('마이크를 시작하지 못했습니다'); }
+}
+function bestParse(alts) { let best = null; alts.forEach(t => { const c = H.parseVoice(t, db, db.cur), e = c.filter(x => x.t === 'err').length, sc = (c.length - e) * 2 - e * 3; if (!best || sc > best.sc) best = { t, c, sc }; }); return best; }
+let vc = null;
+function voiceSheet() {
+  const exl = meet().order.filter(n => !meet().rows[n].ds), ex = i => esc(exl[i + 1] || '홍길동');
+  openSheet('음성 입력', `<button class="micbig" id="vmic" data-a="vmic" aria-label="말하기">${MIC}</button><div class="heard" id="heard">마이크를 누르고 말씀하세요</div><div id="vcmds"></div>
+  <label class="f" for="vtxt">말이 잘못 들렸으면 여기서 고치세요 (자판 마이크도 가능)</label><textarea id="vtxt" style="min-height:56px"></textarea><div class="btns"><button class="btn" data-a="vparse">글 해석</button><button class="btn" data-a="undo">되돌리기</button></div>
+  <div class="btns"><button class="mini" style="flex:1" data-a="vopt" data-v="cont">${opt.cont ? '☑' : '☐'} 적용 후 계속 듣기</button><button class="mini" style="flex:1" data-a="vopt" data-v="speak">${opt.speak ? '☑' : '☐'} 소리로 확인</button></div>
+  <p class="sub" style="margin-top:12px"><b>이렇게 말해 보세요</b><br>“${ex(0)} 172 216 196 195” 네 게임 한 번에<br>“${ex(1)} 2게임 170” · “${ex(2)} 결석”<br>“${ex(2)} 회비 3만 5천원 통장” · “${ex(3)} 벌금 납부”<br>“${ex(0)} 올커버” · “${ex(1)} 1팀” · “${ex(3)} 에버 175”<br>“게임비 14만 8천원” · “음료 2만 2천원” · “기타 ○○”<br>여러 사람을 이어서 말해도 됩니다.</p>`);
+  vlisten();
+}
+function vlisten() { const mic = $('vmic'); if (!mic) return; vc = null; $('vcmds').innerHTML = ''; mic.classList.add('lis'); $('heard').textContent = '듣고 있습니다…';
+  listen(alts => { if (!$('heard')) return; const b = bestParse(alts); $('vtxt').value = b.t; $('heard').textContent = '“' + b.t + '”'; showCmds(b.c); }, i => { if ($('heard')) $('heard').textContent = i; }, e => { if ($('vmic')) $('vmic').classList.remove('lis'); if (e && $('heard')) $('heard').textContent = e; }); }
+function showCmds(c) { vc = c; const ok = c.filter(x => x.t !== 'err'), by = {}; c.forEach(x => { const k = x.t === 'err' ? '⚠' : x.nm || '모임'; (by[k] = by[k] || []).push(x); });
+  $('vcmds').innerHTML = Object.entries(by).map(([k, l]) => `<div class="cmd ${k === '⚠' ? 'err' : ''}"><b>${esc(k)}</b><span>${l.map(x => esc(H.cmdText(x)) + (x.warn ? ' (낮은 점수 확인)' : '')).join(k === '⚠' ? '<br>' : ' · ')}</span></div>`).join('') + `<div class="btns"><button class="btn" data-a="vmic">다시 말하기</button><button class="btn g" data-a="vapply" ${ok.length ? '' : 'disabled'}>적용</button></div>`; }
+function vapply() { const c = (vc || []).filter(x => x.t !== 'err'); if (!c.length) return; vc = null; if (!edit(() => c.forEach(x => H.applyCmd(db, db.cur, x)))) return;
+  toast(`${c.length}건 적용했습니다`); if (opt.speak && window.speechSynthesis) { const u = new SpeechSynthesisUtterance(c.map(x => (x.nm || '') + ' ' + H.cmdText(x)).join(', ')); u.lang = 'ko-KR'; if (opt.cont) u.onend = () => vlisten(); speechSynthesis.speak(u); $('vcmds').innerHTML = ''; return; }
+  $('vcmds').innerHTML = ''; $('heard').textContent = '적용했습니다. 이어서 말씀하세요'; if (opt.cont) setTimeout(vlisten, 300); }
+
+/* ═ 순위·시상 ═ */
+function pRes() {
+  const m = meet(), s = db.settings, st = H.stats(m), k = sub.res; let h = tabs('res', [['rank', '순위'], ['award', '시상'], ['fine', '벌금'], ['hist', '성적']]);
+  if (k === 'rank') h += teamHtml(m) + `<div class="card">${[...st].sort(rankSort).map((x, i) => !vis(x.nm) ? '' : `<div class="row"><span class="rk ${i < 3 ? 'ora' : ''}">${i + 1}</span><span class="g">${dn(x.nm)}${x.row.guest ? '<span class="badge">비회원</span>' : assocNm(x.nm) ? '<span class="badge">준회원</span>' : ''}${x.row.team ? `<span class="badge">${TEAMN(x.row.team)}팀</span>` : ''}<div class="sub">${x.row.sc.map((v, g) => num(v) ? (H.acOf(x.row, g) ? 'Ⓐ' : '') + v + (x.row.hcp ? '/' + (v + x.row.hcp) : '') : '-').join(' · ')}${x.row.hcp ? ` · 핸디 ${x.row.hcp}` : ''}</div></span><span style="text-align:right"><b class="num">${x.total}${x.row.hcp ? '/' + x.totalH : ''}</b><div class="sub">평균 ${x.avg.toFixed(1)}${x.row.hcp ? '/' + (x.totalH / x.n).toFixed(1) : ''} <span class="${x.over >= 0 ? 'grn' : 'red'}">${x.over >= 0 ? '+' : ''}${x.over}</span></div></span></div>`).join('') || '<p class="sub">입력된 점수가 없습니다.</p>'}</div>`;
+  else if (k === 'award') { const a = H.awardsOf(m, s); h += `<div class="card"><h3>이번 모임 시상 <span class="ora num">${won(sum(Object.values(a).map(x => x.amt)))}</span></h3>${Object.entries(a).filter(([n]) => vis(n)).map(([n, x]) => `<div class="row"><span class="g">${dn(n)}<div class="sub">${esc(x.labels.join(', '))}</div></span><b class="num">${won(x.amt)}</b></div>`).join('') || '<p class="sub">시상 기준에 든 사람이 없습니다.</p>'}<p class="sub" style="margin-top:8px">총점 ${s.awardMinScore}점 이상 1·2등, 이후 AV 초과 순서로 최대 3명. 시상금은 다음 모임 기록지의 “기타”에 자동으로 올라갑니다.</p></div>
+    <div class="card"><h3>올커버</h3><div class="chips">${st.filter(x => vis(x.nm) && (!cap || H.acCount(x.row))).map(x => { const gs = x.row.sc.map((_, g) => H.acOf(x.row, g) ? g + 1 + 'G' : '').filter(Boolean), c = H.acCount(x.row); return `<button class="chip ${c ? 'on' : ''}" data-a="ac" data-nm="${esc(x.nm)}">${dn(x.nm)}${c ? ' Ⓐ ' + (gs.join('·') || '✓') : ''}</button>`; }).join('')}</div><p class="sub" style="margin-top:8px">이름을 눌러 올커버를 한 게임을 고릅니다. 기록지에서는 그 점수 왼쪽 위에 A가 붙고, 몇 게임을 해도 하루 한 번 ${won(s.awardAllCover)}이 시상됩니다.</p></div>`; }
+  else if (k === 'fine') { const l = m.order.filter(n => H.fineOf(m.rows[n], s) > 0), t = H.totals(db, db.cur); h += `<div class="card"><h3>벌금 합계 <span class="red num">${won(t.fine)}</span></h3>${l.filter(vis).map(n => { const r = m.rows[n]; return `<button class="row" style="width:100%;text-align:left" data-a="fine" data-nm="${esc(n)}"><span class="g">${dn(n)}<div class="sub">${num(r.fine) ? '직접 입력' : esc(H.autoFine(r, s).why.join(' / '))}</div></span><span style="text-align:right"><b class="num">${won(H.fineOf(r, s))}</b><div class="sub ${r.paid ? 'grn' : 'red'}">${r.paid ? M[r.paid] + ' 납부' : '미납'}</div></span></button>`; }).join('') || '<p class="sub">벌금이 없습니다.</p>'}</div>`; }
+  else { const A = {}; H.dates(db).forEach(d => H.stats(db.meets[d]).forEach(x => { const o = A[x.nm] = A[x.nm] || { t:0, n:0, hi:0, d:0 }; o.t += x.total; o.n += x.n; o.hi = Math.max(o.hi, x.high); o.d++; }));
+    h += `<div class="card"><h3>전체 성적 <span class="sub">${H.dates(db).length}회 모임</span></h3>${Object.entries(A).sort((a, b) => b[1].t / b[1].n - a[1].t / a[1].n).map(([n, o], i) => !vis(n) ? '' : `<button class="row" style="width:100%;text-align:left" data-a="pers" data-nm="${esc(n)}"><span class="rk">${i + 1}</span><span class="g">${dn(n)}<div class="sub">${o.d}회 · ${o.n}게임 · 최고 ${o.hi}</div></span><b class="num">${(o.t / o.n).toFixed(1)}</b></button>`).join('')}</div>`; }
+  return h;
+}
+function personSheet(nm) { const b = personBody(nm); if (!b) return toast('기록이 없습니다'); openSheet(dn(nm) + ' 성적', b + `<button class="btn" data-a="persShare" data-nm="${esc(nm)}">그림으로 공유</button>`); }
+function personBody(nm) {
+  const L = H.dates(db).map(d => ({ d, x:H.stats(db.meets[d]).find(q => q.nm === nm) })).filter(o => o.x), g = L.flatMap(o => H.validOf(o.x.row)); if (!g.length) return '';
+  const av = L.map(o => o.x.avg), mn = Math.min(...av) - 8, mx = Math.max(...av) + 8, X = i => L.length < 2 ? 160 : 14 + i * 292 / (L.length - 1), Y = v => 98 - (v - mn) / (mx - mn) * 80, avg = sum(g) / g.length, rec5 = L.slice(-5).flatMap(o => H.validOf(o.x.row));
+  return `<div class="g3"><div class="sb"><b>${avg.toFixed(1)}</b><span>전체 평균</span></div><div class="sb"><b class="grn">${(sum(rec5) / rec5.length).toFixed(1)}</b><span>최근 5회</span></div><div class="sb"><b class="ora">${Math.max(...g)}</b><span>최고</span></div></div>
+  <div class="card"><h3>모임별 평균</h3><svg class="spark" viewBox="0 0 320 120" role="img" aria-label="모임별 평균 추이"><line x1="14" x2="306" y1="${Y(avg)}" y2="${Y(avg)}" stroke="#4a5a7c" stroke-dasharray="4 4"/><polyline fill="none" stroke="#5fb0ff" stroke-width="2" points="${av.map((v, i) => X(i) + ',' + Y(v)).join(' ')}"/>${av.map((v, i) => `<circle cx="${X(i)}" cy="${Y(v)}" r="3.5" fill="#5fb0ff"/>`).join('')}<text x="306" y="${Math.max(12, Y(av[av.length - 1]) - 8)}" fill="#eef2ff" font-size="12" text-anchor="end">${av[av.length - 1].toFixed(1)}</text><text x="14" y="116" fill="#a5b2cd" font-size="11">${L[0].d.slice(5)}</text><text x="306" y="116" fill="#a5b2cd" font-size="11" text-anchor="end">${L[L.length - 1].d.slice(5)}</text></svg></div>
+  <div class="card">${[...L].reverse().map(o => `<div class="row"><span class="g">${o.d}<div class="sub">${o.x.row.sc.map(v => num(v) ? v : '-').join(' · ')}</div></span><b class="num">${o.x.total}</b><span class="sub">${o.x.avg.toFixed(1)}</span></div>`).join('')}</div>`;
+}
+
+/* ═ 기간별 장부 ═ */
+let perKey = {};
+function pPeriod(unit) {
+  const L = H.periods(db, unit), want = perKey[unit] || H.periodOf(db.cur, unit)[0], p = L.find(x => x.key === want) || L[L.length - 1], S = o => o.cash + o.bank, md = d => +d.slice(5, 7) + '/' + +d.slice(8), sg = n => (n >= 0 ? '+' : '−') + fmt(Math.abs(n));
+  const cat = (k, l, cls) => { const E = Object.entries(p.cats[k]).sort((a, b) => b[1] - a[1]); return `<div class="card"><h3>${l} <span class="num ${cls}">${won(S(p[k]))}</span></h3><p class="sub">현금 ${fmt(p[k].cash)} · 통장 ${fmt(p[k].bank)}</p>${E.map(([c, v]) => `<div class="row"><span class="g"><b>${esc(c)}</b><div class="sub">${p.items[k].filter(x => x.c === c).map(x => `${md(x.d)} ${esc(x.desc)} ${fmt(x.amt)}`).join('<br>')}</div></span><b class="num">${fmt(v)}</b></div>`).join('') || '<p class="sub">내역이 없습니다.</p>'}</div>`; };
+  const net = S(p.inc) - S(p.exp), adj = p.adjC + p.adjB;
+  return `<div class="card perl"><h3>${{ month:'월별', quarter:'분기별', half:'반년', year:'1년' }[unit]} 장부 결과</h3><table class="pt"><thead><tr><th>기간</th><th>수입</th><th>지출</th><th>증감</th><th>마감 잔고</th></tr></thead><tbody>${[...L].reverse().map(x => `<tr class="${x === p ? 'on' : ''}"><td><button data-a="per" data-k="${unit}" data-v="${x.key}">${esc(x.label.replace(/ \(.*/, ''))}</button></td><td class="grn">${fmt(S(x.inc))}</td><td class="red">${fmt(S(x.exp))}</td><td>${sg(S(x.inc) - S(x.exp))}</td><td class="blu">${fmt(x.c + x.b)}</td></tr>`).join('')}</tbody></table><p class="sub hint" style="margin-top:6px">기간을 누르면 아래에 자세한 내역이 나옵니다.</p></div>
+  <div class="card"><h3>${esc(p.label)} <span class="sub">모임 ${p.dates.length}회 (${md(p.dates[0])}~${md(p.dates[p.dates.length - 1])})</span></h3><table class="pt"><thead><tr><th></th><th>현금</th><th>통장</th><th>합계</th></tr></thead><tbody><tr><td>이월 잔고</td><td>${fmt(p.openC)}</td><td>${fmt(p.openB)}</td><td>${fmt(p.openC + p.openB)}</td></tr><tr><td>수입</td><td class="grn">${fmt(p.inc.cash)}</td><td class="grn">${fmt(p.inc.bank)}</td><td class="grn">${fmt(S(p.inc))}</td></tr><tr><td>지출</td><td class="red">${fmt(p.exp.cash)}</td><td class="red">${fmt(p.exp.bank)}</td><td class="red">${fmt(S(p.exp))}</td></tr>${p.adjC || p.adjB ? `<tr><td>잔고 수정</td><td>${sg(p.adjC)}</td><td>${sg(p.adjB)}</td><td>${sg(adj)}</td></tr>` : ''}<tr class="sumr"><td>마감 잔고</td><td>${fmt(p.c)}</td><td>${fmt(p.b)}</td><td class="blu">${fmt(p.c + p.b)}</td></tr></tbody></table><p class="sub" style="margin-top:6px">증감 <b class="${net >= 0 ? 'grn' : 'red'}">${sg(net)}원</b></p><div class="btns"><button class="btn" data-a="shareAll" data-v="${unit}">그림 공유</button><button class="btn" data-a="perPrint" data-v="${unit}">인쇄</button></div></div>
+  <div class="two">${cat('inc', '수입 내역', 'grn')}${cat('exp', '지출 내역', 'red')}</div>`;
+}
+
+/* ═ 장부 ═ */
+function pFin() {
+  const B = H.balances(db), b = B[db.cur], f = meet().fin, ad = admin(); let h = tabs('fin', [['meet', '이번 모임'], ['month', '월별'], ['quarter', '분기별'], ['half', '반년'], ['year', '1년'], ['dues', '회비표']]);
+  if (sub.fin === 'meet') {
+    const bx = (l, o, i, e, c) => `<div class="card" style="margin:0"><h3>${l}</h3><div class="sub">이전 ${fmt(o)}<br><span class="grn">+ ${fmt(i)}</span><br><span class="red">− ${fmt(e)}</span></div><b class="num blu" style="font-size:1.1rem">${won(c)}</b></div>`;
+    const list = (k, l, cls) => `<div class="card"><h3>${l} <span class="num ${cls}">${won(sum(f[k].map(x => x.amt)))}</span></h3>${f[k].map((x, i) => `<button class="row" style="width:100%;text-align:left" data-a="finItem" data-k="${k}" data-i="${i}"><span class="badge" style="margin:0">${M[x.type]}</span><span class="g">${esc(x.desc)}${x.src ? '<span class="badge">기록지</span>' : ''}</span><b class="num">${fmt(x.amt)}</b></button>`).join('') || '<p class="sub">내역이 없습니다.</p>'}${ad ? `<div class="btns"><button class="btn" data-a="finItem" data-k="${k}" data-i="-1">＋ ${l} 추가</button></div>` : ''}</div>`;
+    h += `<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">${bx('현금', b.openCash, b.ic, b.ec, b.cash)}${bx('통장', b.openBank, b.ib, b.eb, b.bank)}</div><div class="card"><h3>총 잔고 <span class="num blu" style="font-size:1.25rem">${won(b.cash + b.bank)}</span></h3>${ad ? '<button class="mini" data-a="openBal">이전 잔고 수정</button>' : ''}</div>${list('inc', '수입', 'grn')}${list('exp', '지출', 'red')}${ad ? '<button class="btn g" data-a="post">기록지 내용을 장부에 반영</button>' : ''}`;
+  } else if (sub.fin !== 'dues') {
+    h += pPeriod(sub.fin);
+  } else {
+    const y = db.cur.slice(0, 4); h += `<div class="card"><h3>${y}년 회비</h3><p class="sub hint" style="margin-bottom:8px">칸을 누를 때마다 미납 → 현금 → 통장으로 바뀝니다.</p><div class="scroll"><table class="dt"><thead><tr><th class="s">이름</th>${Array.from({ length:12 }, (_, i) => `<th>${i + 1}월</th>`).join('')}</tr></thead><tbody>${db.members.filter(m => H.isReg(m) && vis(m.nm)).map(m => `<tr><td class="s">${dn(m.nm)}${H.isAssoc(m) ? ' <small style="color:#f0a832">준</small>' : ''}</td>${Array.from({ length:12 }, (_, i) => { const s = H.dueState(db, y, i + 1, m.nm); return `<td class="${s === 'cash' ? 'c' : s === 'bank' ? 'b' : ''}"><button style="color:inherit" data-a="dueCell" data-nm="${esc(m.nm)}" data-m="${i + 1}">${s === 'cash' ? '현' : s === 'bank' ? '통' : '·'}</button></td>`; }).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+  }
+  return h;
+}
+
+/* ═ 더보기 ═ */
+const SET = [['gameCount', '기본 게임 수'], ['feePerGame', '1인 1게임 요금 (게임비 자동계산)'], ['fineUnderBasis', '큰 벌금 기준: 몇 점 이상 미달'], ['fineUnderAmount', '큰 벌금 금액'], ['finePerGame', 'AV 미달 게임당 벌금'], ['fineAllUnder', '전 게임 미달 추가 벌금'], ['fineMaxLimit', '1인 벌금 한도'], ['awardMinScore', '총점 시상 최소 점수'], ['award1st', '총점 1등 시상금'], ['award2nd', '총점 2등 시상금'], ['awardAver', 'AV 초과 시상금'], ['awardAllCover', '올커버 시상금'], ['joinFee', '입회비'], ['assocFee', '준회원 회비'], ['gradeA', 'A조 (이상)'], ['gradeB', 'B조 (이상)'], ['gradeC', 'C조 (이상)']];
+const SEGS = [['hcpFine', '벌금을 따지는 점수', '원래 점수', '핸디 포함 점수'], ['hcpAward', '순위·시상을 따지는 점수', '원래 점수', '핸디 포함 점수'], ['guestFine', '비회원 벌금', '없음', '있음'], ['guestAward', '비회원 시상', '제외', '포함']];
+function pMore() {
+  const k = sub.more, back = t => `<div class="btns" style="margin:0 0 10px;align-items:center"><button class="mini" data-a="sub" data-k="more" data-v="">← 뒤로</button><b>${t}</b></div>`, ad = admin();
+  if (k === 'mem') { const q = sub.mem, L = db.members.filter(m => q === 'reg' || q === 'assoc' ? H.isReg(m) && H.isAssoc(m) === (q === 'assoc') && (admin() || vis(m.nm)) : q === 'guest' ? m.guest && H.isOn(m) : m.left && !m.ghost);
+    return back('회원 관리') + tabs('mem', [['reg', '정회원'], ['assoc', '준회원'], ['guest', '비회원'], ['left', '탈퇴']]) + (ad && q === 'reg' ? '<div class="btns" style="margin:0 0 10px"><button class="btn p" data-a="mem" data-nm="" data-kind="reg">＋ 회원 가입</button></div>' : ad && q === 'assoc' ? '<div class="btns" style="margin:0 0 10px"><button class="btn p" data-a="mem" data-nm="" data-kind="assoc">＋ 준회원 가입</button></div>' : ad && q === 'guest' ? '<div class="btns" style="margin:0 0 10px"><button class="btn p" data-a="mem" data-nm="" data-kind="guest">＋ 비회원 등록</button></div>' : '') + `<div class="card">${L.map(m => `<button class="row" style="width:100%;text-align:left" data-a="mem" data-nm="${esc(m.nm)}"><span class="g">${admin() ? esc(m.nm) : dn(m.nm)}${m.role ? `<span class="badge">${esc(m.role)}</span>` : ''}<div class="sub">${m.left ? `${esc(m.left)} 탈퇴` : `${m.aver ? H.grade(m.aver, db.settings) + '조 · ' : ''}${m.guest ? '회비 없음' : `회비 ${fmt(m.fee)}`}${m.handicap ? ` · 핸디 ${m.handicap}` : ''}${m.joined ? ` · ${esc(m.joined)} 가입` : ''}`}</div></span><b class="num">${m.aver || ''}</b></button>`).join('') || `<p class="sub">${q === 'left' ? '탈퇴한 회원이 없습니다.' : '등록된 사람이 없습니다.'}</p>`}</div>${ad ? `<p class="sub">이름을 누르면 ${q === 'reg' || q === 'assoc' ? '수정하거나 정회원↔준회원을 바꾸거나 탈퇴 처리할 수 있습니다.' + (q === 'assoc' ? ' 준회원은 참석한 달에만 회비 대상입니다.' : '') : q === 'guest' ? '수정·삭제하거나 정회원으로 바꿀 수 있습니다.' : '재가입시킬 수 있습니다.'}</p>` : ''}`; }
+  if (k === 'rule') return back('회칙') + db.constitution.map((c, i) => `<button class="card" style="width:100%;text-align:left;display:block" data-a="rule" data-i="${i}"><h3>${esc(c.title)}</h3><div class="sub" style="white-space:pre-wrap">${esc(c.body)}</div></button>`).join('') + (ad ? '<button class="btn" data-a="rule" data-i="-1">＋ 조항 추가</button>' : '');
+  if (k === 'set') return back('벌금·시상 기준') + `<div class="card">${SET.map(([a, l]) => `<label class="f" for="s_${a}">${l}</label><input id="s_${a}" type="number" inputmode="numeric" value="${db.settings[a]}" ${ad ? '' : 'disabled'}>`).join('')}${SEGS.map(([a, l, x, y]) => `<label class="f">${l}</label>` + (ad ? seg('s_' + a, db.settings[a] ? '1' : '', [['', x], ['1', y]]) : `<b>${db.settings[a] ? y : x}</b>`)).join('')}${ad ? '<div class="btns"><button class="btn p" data-a="saveSet">저장</button></div>' : ''}</div>`;
+  const it = (a, v, t, d) => `<button class="row" style="width:100%;text-align:left;min-height:56px" data-a="${a}" data-k="more" data-v="${v}"><span class="g">${t}<div class="sub">${d}</div></span><span class="sub">›</span></button>`;
+  return `<div class="card">${it('sub', 'mem', '회원 관리', '가입·탈퇴·준회원·비회원·AV·핸디')}${it('sub', 'rule', '회칙', db.constitution.length + '개 조항')}${it('sub', 'set', '벌금·시상 기준', '금액과 조 편성 기준')}${ad ? it('viewOpt', '', '가리기 설정', '미참석·회비 미납 회원 가리기') : ''}${ad ? it('newMeet', '', '새 모임 만들기', '날짜를 정하면 기록지가 생깁니다') : ''}</div>
+  <div class="card"><h3>자료</h3>${ad ? it('saveNow', '', '지금 저장', savedAt ? `마지막 저장 ${savedAt}` : '고칠 때마다 자동으로 저장됩니다') : ''}${it('shareAll', '', '그림 공유', '모든 화면을 한 장 그림으로 카톡·밴드에')}${it('dataMenu', '', '자료 가져오기·내보내기', 'PC와 휴대폰 사이에 파일로 옮기기')}${it('sync', '', 'PC·휴대폰 공유', ({ on:'공유 중', local:CFG.local ? '이 PC에만 저장 중' : '이 기기에만 저장 중', off:'오프라인', wait:'연결 중', err:'오류' })[sync.state])}</div>
+  <div class="card"><h3>화면</h3><button class="btn" data-a="big">글자 크기: ${opt.big ? '크게' : '보통'}</button><div class="btns"><button class="btn" data-a="me">내 계정</button></div></div><p class="sub" style="text-align:center">한울타리 볼링클럽 v4.1${CFG.local ? ' · 자료는 프로그램 폴더의 “자료”에 자동 저장됩니다' : ''}</p>`;
+}
+
+/* ═ 기록지 그림 (인쇄·공유) ═ */
+function drawSheet(sc = 1, size) {
+  const was = cap; cap = true; try { return drawSheet0(sc, size); } finally { cap = was; }
+}
+function drawSheet0(sc, size) {
+  const m = meet(), s = db.settings, gc = m.info.gameCount, t = H.totals(db, db.cur), aw = H.awardsOf(m, s), [y, mo, d] = db.cur.split('-').map(Number), W = 1240, order = orderNow().filter(n => hs(n, 1) !== 'hide'), hidden = m.order.length - order.length, disp = withSums(order, m), rows = disp.length, rh = 50, top = 170;
+  const pa = H.prevAwards(db, db.cur), paA = H.prevAwardAmt(db, db.cur), etc = [paA ? `지난 모임 시상 ${fmt(paA)} — ${pa.names.filter(vis).map(n => dnRaw(n)).join(', ')}` : '', ...etcList(m.info.etc).map((x, k, a) => (a.length > 1 ? k + 1 + '. ' : '') + x), m.info.memo ? '메모: ' + m.info.memo.replace(/\n/g, ' ') : '', hidden ? `(숨긴 사람 ${hidden}명은 합계에만 포함)` : ''].filter(Boolean), Ht = top + rh * (rows + 1) + 240 + etc.length * 38;
+  if (size) return { W, Ht };
+  const c = document.createElement('canvas'); c.width = Math.round(W * sc); c.height = Math.ceil(Ht * sc); const x = c.getContext('2d'); x.scale(sc, sc); const F = (p, b) => { x.font = `${b ? 700 : 400} ${p}px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif`; };
+  x.fillStyle = '#fff'; x.fillRect(0, 0, W, Ht); x.textBaseline = 'middle'; const T = (a, px, py, al = 'center', col = '#1b2440', p = 24, b, mw) => { F(p, b); x.fillStyle = col; x.textAlign = al; mw ? x.fillText(a, px, py, mw) : x.fillText(a, px, py); };
+  T(`${y} 년 한울타리 월례회`, W / 2, 70, 'center', '#1b2440', 40, 1); T(`${mo} 월  ${d} 일`, W - 90, 135, 'right', '#1f3fae', 28, 1);
+  const cw = [40, 40, 62, 50, 116, ...Array(gc).fill(Math.floor(440 / gc)), 116, 84, 80, 70, 92], k = (W - 40) / sum(cw), X = [20]; cw.forEach(v => X.push(X[X.length - 1] + v * k)); for (let i = 0; i < X.length; i++) X[i] = Math.round(X[i]);
+  const G = 5, C = G + gc, hd = ['팀', '', 'AV', '핸디', '성명', ...Array.from({ length:gc }, (_, i) => i + 1 + 'G'), 'TOTAL', '평균', '시상', '회비', '벌금'], mid = i => (X[i] + X[i + 1]) / 2, wid = i => X[i + 1] - X[i] - 8; x.strokeStyle = '#30363f'; x.lineWidth = 1.5;
+  const line = (a, b, e, f) => { x.beginPath(); x.moveTo(a, b); x.lineTo(e, f); x.stroke(); };
+  for (let r = 0; r <= rows + 1; r++) line(X[0], top + r * rh, X[X.length - 1], top + r * rh); X.forEach(v => line(v, top, v, top + rh * (rows + 1))); hd.forEach((h, i) => T(h, mid(i), top + rh / 2, 'center', '#1b2440', 22, 1));
+  const ring = (cx, cy, w) => { x.beginPath(); x.ellipse(cx, cy, w, 19, 0, 0, 7); x.strokeStyle = '#d42f2f'; x.lineWidth = 2.5; x.stroke(); x.strokeStyle = '#30363f'; x.lineWidth = 1.5; };
+  let pn = 0; disp.forEach((it, i) => {
+    if (!it.nm) {   /* 팀 합계 줄 */
+      const o = it.s, Y = top + rh * (i + 1) + rh / 2, hd = o.totH !== o.tot, box = (a, b) => { x.fillStyle = TCOL[it.team]; x.fillRect(X[a] + 1, Y - rh / 2 + 1, X[b] - X[a] - 2, rh - 2); }, two = (p, a, b, col) => { if (hd) { T(String(a), mid(p), Y - 10, 'center', col, 22, 1, wid(p)); T('/' + b, mid(p), Y + 13, 'center', '#6b3fb0', 18, 1, wid(p)); } else T(String(a), mid(p), Y, 'center', col, 24, 1, wid(p)); };
+      box(0, G); for (let p = G; p <= C + 1; p++) box(p, p + 1); box(C + 2, X.length - 1);
+      T(`${TEAMN(it.team)}팀 합계 (${o.ppl}명${o.ds ? '+동수' + o.ds : ''})`, X[G] - 14, Y, 'right', '#1b2440', 22, 1, X[G] - X[0] - 24);
+      o.g.forEach((q, g) => { if (q) two(G + g, q, o.gh[g], '#1f3fae'); }); if (o.n) { two(C, o.tot, o.totH, '#1b2440'); two(C + 1, (o.tot / o.n).toFixed(1), (o.totH / o.n).toFixed(1), '#1b2440'); }
+      return;
+    }
+    const nm = it.nm, r = m.rows[nm], Y = top + rh * (i + 1) + rh / 2, v = H.validOf(r), f = H.fineOf(r, s), h = r.hcp || 0, n = v.length, tot = sum(v);
+    T(String(TEAMN(r.team)), mid(0), Y, 'center', '#1f3fae', 24, 1); T(String(++pn), mid(1), Y, 'center', '#555', 18); T(String(r.av || ''), mid(2), Y, 'center', '#1f3fae', 24); T(h ? String(h) : '', mid(3), Y, 'center', '#8a4bd6', 22, 1); T(dnRaw(nm, 1) + (r.guest ? '(비)' : assocNm(nm) ? '(준)' : '') + (acOld(r) ? '★' : ''), mid(4), Y, 'center', '#1b2440', 24, 1, wid(4));
+    r.sc.forEach((q, g) => { if (!num(q)) return; const e = H.eff(r, q, s.hcpFine), un = r.av && !r.ds && (!r.guest || s.guestFine) && e < r.av, p = G + g, cx = h ? mid(p) - 22 : mid(p); T(String(q), cx, Y, 'center', un ? '#d42f2f' : '#1f3fae', h ? 23 : 26, 1); if (un) ring(cx, Y, h ? 27 : 32); if (h) T('/' + (q + h), cx + 29, Y, 'left', '#6b3fb0', 19, 1); if (un && r.av - e >= s.fineUnderBasis) T('5', X[p + 1] - 10, Y - 14, 'center', '#d42f2f', 18, 1); if (H.acOf(r, g)) T('A', X[p] + 10, Y - 16, 'center', '#8a4bd6', 16, 1); });
+    if (r.abs && !n) { x.strokeStyle = '#1f3fae'; x.lineWidth = 2; line(X[G] + 10, Y, X[C + 2] - 10, Y); x.strokeStyle = '#30363f'; x.lineWidth = 1.5; }
+    else if (n) { T(h ? `${tot}/${tot + h * n}` : String(tot), mid(C), Y, 'center', '#1b2440', h ? 23 : 26, 1, wid(C)); if (h) { T((tot / n).toFixed(1), mid(C + 1), Y - 11, 'center', '#1b2440', 20, 1); T('/' + ((tot + h * n) / n).toFixed(1), mid(C + 1), Y + 12, 'center', '#6b3fb0', 18, 1); } else T((tot / n).toFixed(1), mid(C + 1), Y, 'center', '#1b2440', 22); }
+    if (aw[nm]) T(fmt(aw[nm].amt), mid(C + 2), Y, 'center', '#1b2440', 20); if (r.due) T(r.due.amt / 1000 + '✓', mid(C + 3), Y, 'center', '#1f3fae', 22, 1); if (f) { T(fmt(f), mid(C + 4), Y, 'center', '#d42f2f', 21, 1); if (r.paid) ring(mid(C + 4), Y, 42); } });
+  const fy = top + rh * (rows + 1) + 50; T(`회 비   ${fmt(t.due)}`, 60, fy, 'left', '#1b2440', 28, 1); T(`게임비   ${fmt(t.gameFee)}`, 680, fy, 'left', '#1b2440', 28, 1); T(`벌 금   ${fmt(t.fine)}`, 60, fy + 60, 'left', '#1b2440', 28, 1); T(`음 료   ${fmt(t.drink)}`, 680, fy + 60, 'left', '#1b2440', 28, 1); T('기 타', 60, fy + 120, 'left', '#1b2440', 28, 1); etc.forEach((e, i) => T(e, 150, fy + 120 + i * 38, 'left', '#1f3fae', 24, 0, W - 190));
+  return c;
+}
+function printSheet() { const i = $('prt'); i.onload = () => window.print(); i.src = drawSheet(2.5).toDataURL('image/png'); }
+
+/* ═ 여러 화면을 한 장 그림으로 ═ */
+const SHOTS = [['sheet', '기록지'], ['home', '홈'], ['rank', '순위'], ['award', '시상'], ['fine', '벌금'], ['hist', '성적'], ['meet', '장부(이번 모임)'], ['month', '월별 장부'], ['quarter', '분기별 장부'], ['half', '반년 장부'], ['year', '1년 장부'], ['dues', '회비표'], ['mem', '회원'], ['rule', '회칙'], ['set', '벌금·시상 기준']];
+const CW = 540; let cssText = null, shot = { pick:[], cols:'0', all:false, extra:null, blob:null };
+function shotHtml(id) {
+  const keep = { page, sub:{ ...sub }, kp }; cap = true; force = false; kp = null;
+  try { if (id === 'home') return pHome(); if (['rank', 'award', 'fine', 'hist'].includes(id)) { sub.res = id; return pRes(); } if (['meet', 'month', 'quarter', 'half', 'year', 'dues'].includes(id)) { sub.fin = id; return pFin(); } sub.more = id; if (id === 'mem') { sub.mem = 'reg'; const a = pMore(); sub.mem = 'assoc'; return a + '<div class="capt" style="font-size:16px;margin-top:14px">준회원</div>' + pMore(); } return pMore(); }
+  finally { cap = false; force = null; page = keep.page; sub = keep.sub; kp = keep.kp; }
+}
+async function htmlPart(title, html) {
+  if (cssText === null) { const st0 = $('hucss'), all = st0 ? st0.textContent : await (await fetch('./style.css')).text(), i = all.indexOf('/* ── PC 화면 ── */'), e = all.indexOf('/* ── 그림 ── */'); cssText = (i < 0 ? all : all.slice(0, i)) + (e < 0 ? '' : all.slice(e)); }
+  const f = document.createElement('iframe'); f.style.cssText = `position:fixed;left:-9999px;top:0;width:${CW}px;height:800px;border:0;visibility:hidden`; f.setAttribute('aria-hidden', 'true'); document.body.append(f);
+  try {
+    const d = f.contentDocument; d.open(); d.write('<!doctype html><meta charset="utf-8"><body></body>'); d.close(); const st = d.createElement('style'); st.textContent = cssText; d.head.append(st);
+    const w = d.createElement('div'); w.className = 'capw'; w.innerHTML = `<div class="capt">${title}</div>` + html; w.querySelectorAll('input').forEach(i => i.setAttribute('value', i.value)); d.body.append(w); const h = Math.ceil(w.getBoundingClientRect().height);
+    const tx = [...w.querySelectorAll('input,.tm,.sb,.chip')].map(q => q.getBoundingClientRect()), tw = d.createTreeWalker(w, 4), rg = d.createRange(); while (tw.nextNode()) if (tw.currentNode.data.trim()) { rg.selectNodeContents(tw.currentNode); tx.push(...rg.getClientRects()); }
+    const free = v => v < h - 8 && !tx.some(q => q.top < v && q.bottom > v), cuts = [...w.querySelectorAll('.card,.row,tr,.g3,.teams')].map(q => q.getBoundingClientRect().bottom).filter(free).sort((a, b) => a - b), fine = tx.map(q => q.bottom + 1).filter(free).sort((a, b) => a - b), x = new XMLSerializer().serializeToString(w);
+    return { h, cuts, fine, async draw(sc) {   // 최종 크기로 바로 그림 (줄이거나 늘리지 않음)
+      const W = Math.round(CW * sc), H2 = Math.round(h * sc), svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H2}" viewBox="0 0 ${CW} ${h}" preserveAspectRatio="none"><style><![CDATA[${cssText}]]></style><foreignObject x="0" y="0" width="${CW}" height="${h}">${x}</foreignObject></svg>`;
+      const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); await img.decode();
+      const c = document.createElement('canvas'); c.width = W; c.height = H2; c.getContext('2d').drawImage(img, 0, 0, W, H2); return c; } };
+  } finally { f.remove(); }
+}
+const SHARP = 4, GAP = 18, HEAD = 74, FF = '"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif';
+async function shotParts(ids, all, extra) {
+  capAll = all; const parts = [];
+  try {
+    for (const id of ids) if (id === 'sheet') { const b = drawSheet(1, 1); parts.push({ h:Math.ceil(CW * b.Ht / b.W), cuts:[], draw:async sc => { capAll = all; try { return drawSheet(Math.round(CW * sc) / b.W); } finally { capAll = false; } } }); } else parts.push(await htmlPart(esc(SHOTS.find(q => q[0] === id)[1]), shotHtml(id)));
+    if (extra) parts.push(await htmlPart(esc(extra.title), extra.html));
+  } finally { capAll = false; }
+  return parts;
+}
+function shotLayout(parts, cols) {
+  if (!cols) return [1, 2, 3].filter(n => n <= Math.max(1, parts.length)).map(n => shotLayout(parts, n)).reduce((a, b) => Math.max(b.W, b.Ht) < Math.max(a.W, a.Ht) ? b : a);
+  cols = Math.min(cols, parts.length); const hs0 = Array(cols).fill(HEAD + GAP), pos = parts.map(p => { const k = hs0.indexOf(Math.min(...hs0)), q = [GAP + k * (CW + GAP), hs0[k]]; hs0[k] += p.h + GAP; return q; });
+  return { W:GAP * 2 + cols * CW + (cols - 1) * GAP, Ht:Math.max(...hs0), pos };
+}
+async function composeParts(parts, cols) {
+  const { W, Ht, pos } = shotLayout(parts, cols), sc = Math.min(SHARP, Math.sqrt((pc() ? 6e7 : 1.6e7) / (W * Ht)), 16000 / Ht, 16000 / W);
+  const out = document.createElement('canvas'); out.width = Math.floor(W * sc); out.height = Math.floor(Ht * sc); const x = out.getContext('2d'); x.fillStyle = '#0c0f1a'; x.fillRect(0, 0, out.width, out.height); x.scale(sc, sc);
+  x.textBaseline = 'middle'; x.fillStyle = '#ff6b6b'; x.font = '900 27px ' + FF; x.textAlign = 'left'; x.fillText('한울타리 볼링클럽', GAP + 4, HEAD / 2 + 6); x.fillStyle = '#eef2ff'; x.font = '700 19px ' + FF; x.textAlign = 'right'; x.fillText(db.cur ? dlabel(db.cur) : '', W - GAP - 4, HEAD / 2 + 6);
+  x.setTransform(1, 0, 0, 1, 0, 0);
+  for (let i = 0; i < parts.length; i++) { const p = parts[i], c = await p.draw(sc), from = Math.round((p.from || 0) * sc), hh = Math.min(Math.round(p.h * sc), c.height - from); x.drawImage(c, 0, from, c.width, hh, Math.round(pos[i][0] * sc), Math.round(pos[i][1] * sc), c.width, hh); c.width = c.height = 0; }
+  return out;
+}
+async function compose(ids, cols, all, extra) { return composeParts(await shotParts(ids, all, extra), cols); }
+function cutPart(p, max) {   // 긴 화면은 줄 사이에서 나눔
+  const r = []; let a = 0; while (p.h - a > max * 1.15) { const f = l => (l || []).filter(v => v > a + max * .5 && v <= a + max).pop(), c = f(p.cuts) || f(p.fine); if (!c) break; r.push({ ...p, from:a, h:c - a }); a = c; }
+  r.push({ ...p, from:a, h:p.h - a }); return r;
+}
+async function composeAll(ids, cols, all, extra) {   // 'p' = 화면마다 따로
+  const parts = await shotParts(ids, all, extra); if (cols !== 'p') return [await composeParts(parts, +cols)];
+  const r = []; for (const p of parts.flatMap(q => cutPart(q, CW * 1.35))) r.push(await composeParts([p], 1)); return r;
+}
+function shareSheet(pre, extra) {
+  shot = { pick:extra ? [] : [pre], cols:shot.cols, all:shot.all, extra:extra || null, blob:null };
+  openSheet(extra ? esc(extra.title) + ' 공유' : '그림 공유', `${extra ? '' : `<p class="sub">함께 넣을 화면을 고르면 한 장으로 이어 붙입니다.</p><div class="chips" id="pk" style="margin:10px 0">${SHOTS.map(([k, l]) => `<button class="chip ${k === pre ? 'on' : ''}" data-a="pk" data-v="${k}">${l}</button>`).join('')}</div><div class="btns"><button class="mini" style="flex:1" data-a="pkAll">모든 화면 고르기</button><button class="mini" style="flex:1" data-a="pkOne" data-v="${pre}">지금 화면만</button></div><label class="f">여러 화면을 붙이는 방법</label>${seg('shc', shot.cols, [['0', '한 장 (자동)'], ['1', '한 줄'], ['2', '두 줄'], ['3', '세 줄'], ['p', '화면마다 따로']])}<p class="sub" style="margin-top:6px">화면이 많을 때는 <b>화면마다 따로</b>가 가장 선명합니다.</p>`}
+  <label class="f">미참석·회비 미납 회원</label>${seg('sha', shot.all ? '1' : '', [['', '가리기 설정대로'], ['1', '모두 보이기']])}<div class="btns"><button class="btn p" data-a="mkShot">그림 만들기</button></div><div id="shotOut"></div>`);
+}
+async function mkShot() {
+  if (!db.cur) return toast('먼저 모임을 만들어 주세요'); const ids = SHOTS.map(q => q[0]).filter(k => shot.pick.includes(k)); if (!ids.length && !shot.extra) return toast('화면을 하나 이상 골라 주세요');
+  if (!shot.extra) shot.cols = segv('shc'); const cols = shot.extra ? '0' : shot.cols; shot.all = !!segv('sha'); const o = $('shotOut'); o.innerHTML = '<p class="sub" style="text-align:center;padding:16px">그림을 만드는 중입니다…</p>'; await new Promise(r => setTimeout(r, 30));
+  try {
+    const cs = await composeAll(ids, cols, shot.all, shot.extra), bs = []; for (const c of cs) { const b = await new Promise(r => c.toBlob(r, 'image/png')); if (!b) throw new Error('그림이 너무 큽니다. 화면 수를 줄이거나 “화면마다 따로”를 골라 주세요'); bs.push(b); }
+    const c = cs[0], b = bs[0], n = cs.length, long = n === 1 && Math.max(c.width, c.height) > 6000;
+    shot.blob = b; shot.size = [c.width, c.height]; if (!$('shotOut')) return; shot.files = bs.map((q, i) => new File([q], `한울타리_${db.cur}${n > 1 ? '_' + String(i + 1).padStart(2, '0') : ''}.png`, { type:'image/png' })); const can = navigator.canShare && navigator.canShare({ files:shot.files });
+    o.innerHTML = `<div class="prev">${bs.map((q, i) => `<img alt="만든 그림 미리보기 ${i + 1}" src="${URL.createObjectURL(q)}">`).join('')}</div><p class="sub" style="text-align:center">${n > 1 ? `사진 ${n}장` : `${c.width}×${c.height}`} · ${(sum(bs.map(q => q.size)) / 1048576).toFixed(1)}MB</p>${long ? '<p class="sub ora" style="text-align:center">그림이 길어 카톡·밴드가 줄여서 흐려질 수 있습니다. “화면마다 따로”를 권합니다.</p>' : ''}${CFG.local ? `<div class="btns"><button class="btn g" data-a="shFile">원본 사진으로 복사 (카톡·밴드에 Ctrl+V)</button></div>` : ''}${can ? `<div class="btns"><button class="btn g" data-a="shSend">${pc() ? '윈도우 공유로 보내기' : '카카오톡·밴드로 보내기'}</button></div>` : ''}${n === 1 && navigator.clipboard && window.ClipboardItem ? `<div class="btns"><button class="btn ${CFG.local || can && !pc() ? '' : 'g'}" data-a="shCopy">${CFG.local ? '그림으로 복사 (위 방법이 안 붙을 때)' : '그림 복사 (카톡·밴드에 Ctrl+V)'}</button></div>` : ''}<div class="btns"><button class="btn" data-a="shSave">파일로 저장</button>${CFG.local ? '<button class="btn" data-a="shDir">사진 폴더 열기</button><button class="btn" data-a="shBand">네이버 밴드 열기</button>' : ''}</div>`;
+    o.scrollIntoView({ block:'start' });
+  } catch (e) { console.warn(e); if ($('shotOut')) $('shotOut').innerHTML = `<div class="cmd err"><span>그림을 만들지 못했습니다. ${esc(e.message || '')}</span></div>`; }
+}
+
+/* ═ 입력 창 ═ */
+const val = id => $(id).value.trim(), intv = id => { const v = $(id).value.replace(/[^\d-]/g, ''); return v === '' ? null : parseInt(v, 10); };
+const numInp = (id, v, ph = '') => `<input id="${id}" type="tel" inputmode="numeric" value="${v == null ? '' : v}" placeholder="${ph}">`;
+const seg = (id, v, list) => `<div class="seg" id="${id}" data-val="${esc(v)}">${list.map(([a, l]) => `<button type="button" data-a="seg" data-v="${a}" class="${a === v ? 'on' : ''}">${l}</button>`).join('')}</div>`, segv = id => $(id).dataset.val;
+const okBtn = (fn, l = '저장') => { okFn = fn; return `<div class="btns"><button class="btn p" data-a="ok">${l}</button></div>`; }; let okFn = null;
+const need = () => admin() || (toast('회장·총무·경기이사만 수정할 수 있습니다'), false);
+const etcList = s => (s || '').split('\n').map(x => x.trim()).filter(Boolean);
+const etcRow = v => `<div class="ecr"><input class="eci" type="text" value="${esc(v)}" aria-label="기타 항목"><button class="mini" type="button" data-a="etcDel" aria-label="이 항목 지우기">✕</button></div>`;
+const micTxt = id => SR ? `<button class="mini" type="button" data-a="txtMic" data-v="${id}" style="margin-top:6px">🎤 말로 입력</button>` : '';
+function validDate(d) { return /^\d{4}-\d{2}-\d{2}$/.test(d) && !isNaN(new Date(d)); }
+
+/* 자료 내보내기·가져오기 */
+const devName = CFG.local ? 'PC' : /Android|iPhone|iPad/i.test(navigator.userAgent) ? '휴대폰' : '웹';
+const expName = x => { const d = new Date(), p = n => String(n).padStart(2, '0'); return `한울타리자료_${H.today()}_${p(d.getHours())}${p(d.getMinutes())}_${devName}.${x}`; };
+const expBlob = type => new Blob([JSON.stringify({ ...db, _exp:{ t:Date.now(), dev:devName } })], { type:type + ';charset=utf-8' });
+const canShareFile = () => { try { return !pc() && !!navigator.canShare && navigator.canShare({ files:[new File(['x'], 'a.txt', { type:'text/plain' })] }); } catch (e) { return false; } };
+let imp = null;
+function impSet(nd) { db = nd; undo = []; kp = null; $('kp').hidden = true; sortBy = null; grpLast = H.groups(db); persist(); sync.push(); closeSheet(); if (me) me = findMe(me.nm); if (!me) LS.del('me'); me ? render() : gate(); }
+function impDo(nd, msg) { const keep = LS.set('before', { t:Date.now(), db }); impSet(nd); toast(msg + (keep ? ' (되돌리기 가능)' : '')); }
+function impSheet(nd, fn, ex) {
+  const plan = H.mergePlan(db, nd); imp = { nd, plan }; const tm = t => t ? new Date(t).toLocaleString('ko-KR', { month:'numeric', day:'numeric', hour:'2-digit', minute:'2-digit' }) : '시각 없음', nmOf = k => k === 'base' ? '회원·설정·회칙' : k === 'dues' ? '회비표' : dlabel(k.slice(2)) + ' 모임', L = { fileOnly:'파일에만 있음', hereOnly:'이 기기에만 있음', fileNew:'파일이 최신', hereNew:'이 기기가 최신', unknown:'서로 다름 — 골라 주세요' };
+  const info = `<p class="sub">${esc(fn)}${ex ? `<br>${esc(ex.dev)}에서 ${new Date(ex.t).toLocaleString('ko-KR')}에 내보냄` : ''}<br>모임 ${H.dates(nd).length}회 · 회원 ${nd.members.filter(H.isOn).length}명</p>`;
+  if (!db.members.length || (me && !admin())) return openSheet('자료 가져오기', info + '<div class="btns"><button class="btn p" data-a="impAll">이 파일 자료로 바꾸기</button></div>');
+  openSheet('자료 가져오기', info + (plan.length ? `<div class="card" style="margin-top:10px"><h3>다른 부분 ${plan.length}곳</h3>${plan.map((p, i) => `<div class="row" style="flex-wrap:wrap"><span class="g" style="flex:1 1 55%"><b>${esc(nmOf(p.k))}</b><div class="sub ${p.kind === 'unknown' ? 'ora' : ''}">${L[p.kind]}${p.kind === 'fileOnly' || p.kind === 'hereOnly' ? '' : `<br>이 기기 ${tm(p.ta)} · 파일 ${tm(p.tb)}`}</div></span><div class="seg" style="flex:1 1 150px"><button data-a="impPick" data-i="${i}" data-v="a" class="${p.pick === 'a' ? 'on' : ''}">${p.kind === 'fileOnly' ? '넣지 않음' : '이 기기'}</button><button data-a="impPick" data-i="${i}" data-v="b" class="${p.pick === 'b' ? 'on' : ''}">${p.kind === 'hereOnly' ? '빼기' : '파일'}</button></div></div>`).join('')}</div><div class="btns"><button class="btn g" data-a="impMerge">고른 대로 합치기</button></div><div class="btns"><button class="btn d" data-a="impAll">파일 자료로 모두 바꾸기</button></div><p class="sub" style="margin-top:8px">같은 모임을 양쪽에서 고쳤다면 한쪽만 남습니다. 최신 쪽이 미리 골라져 있습니다.</p>` : '<div class="card" style="margin-top:10px"><p class="sub">이 기기 자료와 똑같습니다. 바꿀 것이 없습니다.</p></div>'));
+}
+const teamCnt = () => { const c = H.teamCount(meet()), k = Object.keys(c).sort(); return k.length ? k.map(t => `${TEAMN(t)}팀 ${c[t]}명`).join(' · ') : '아직 팀이 없습니다'; };
+const A = {
+  go(e) { page = e.v; if (e.v === 'more') sub.more = ''; kp = null; $('kp').hidden = true; render(); $('page').scrollTop = 0; }, sub(e) { sub[e.k] = e.v; if (e.k === 'more') page = 'more'; render(); $('page').scrollTop = 0; },
+  /* 저장·공유·가리기 */
+  saveNow() { persist(); sync.push(); if (!loadErr) toast(CFG.local ? '저장했습니다 (프로그램 폴더의 “자료”)' : '저장했습니다'); },
+  shareAll(e) { kpCommit(); if (kp) { kp = null; $('kp').hidden = true; render(); } if (!db.cur) return toast('먼저 모임을 만들어 주세요'); const now = page === 'res' ? sub.res : page === 'fin' ? sub.fin : page === 'more' ? (['mem', 'rule', 'set'].includes(sub.more) ? sub.more : 'home') : page; shareSheet(e.v || now); },
+  pk(e, el) { const i = shot.pick.indexOf(e.v); if (i < 0) shot.pick.push(e.v); else shot.pick.splice(i, 1); el.classList.toggle('on', i < 0); },
+  pkAll() { shot.pick = SHOTS.map(q => q[0]); document.querySelectorAll('#pk .chip').forEach(c => c.classList.add('on')); }, pkOne(e) { shot.pick = [e.v]; document.querySelectorAll('#pk .chip').forEach(c => c.classList.toggle('on', c.dataset.v === e.v)); },
+  mkShot, async shSend() { try { await navigator.share({ files:shot.files, title:'한울타리 볼링클럽' }); } catch (e) { if (e.name !== 'AbortError') toast('보내기를 열지 못했습니다. 파일로 저장해 주세요'); } },
+  async shCopy() { try { await navigator.clipboard.write([new ClipboardItem({ 'image/png':shot.blob })]); toast('복사했습니다. 카카오톡이나 밴드 글쓰기에서 Ctrl+V 하세요'); } catch (e) { toast('복사하지 못했습니다. 파일로 저장해 주세요'); } },
+  async shFile() { try { for (let i = 0; i < shot.files.length; i++) { const r = await fetch(`./api/clip?n=${i}&of=${shot.files.length}`, { method:'PUT', headers:{ 'X-HU':CFG.local.token }, body:shot.files[i] }); if (r.status !== 204) throw 0; } toast(`원본 사진 ${shot.files.length}장을 복사했습니다. 카카오톡이나 밴드 글쓰기에서 Ctrl+V 하세요`); } catch (e) { toast('복사하지 못했습니다. 파일로 저장해 주세요'); } },
+  async shSave() { for (const f of shot.files) { download(f, f.name); await new Promise(r => setTimeout(r, 250)); } toast('다운로드 폴더에 저장했습니다'); }, shDir() { fetch('./api/open-shots', { method:'PUT', headers:{ 'X-HU':CFG.local.token } }).catch(() => {}); }, shBand() { fetch('./api/open-band', { method:'PUT', headers:{ 'X-HU':CFG.local.token } }).catch(() => {}); },
+  persShare(e) { const nm = e.nm; cap = true; let h; try { h = personBody(nm); } finally { cap = false; } shareSheet('', { title:dnRaw(nm) + ' 성적', html:h }); },
+  per(e) { perKey[e.k] = e.v; render(); },
+  async perPrint(e) { try { const c = await compose([e.v], 1, false), i = $('prt'); i.onload = () => window.print(); i.src = c.toDataURL('image/png'); } catch (x) { toast('인쇄 그림을 만들지 못했습니다'); } },
+  sort(e) { if (kp) { kp = null; $('kp').hidden = true; } const f = ['team', 'nm'].includes(e.k) ? 1 : -1; sortKeep = null; sortBy = !sortBy || sortBy.k !== e.k ? { k:e.k, dir:f } : sortBy.dir === f ? { k:e.k, dir:-f } : null; render(); },
+  sortOff() { sortBy = sortKeep = null; render(); },
+  sortSave() { const o = [...orderNow()]; if (!edit(() => { meet().order = o; })) return; sortBy = sortKeep = null; render(); toast('이 순서로 저장했습니다 (되돌리기 가능)'); },
+  peek() { peek = !peek; render(); },
+  viewOpt() { if (!need()) return; const s = db.settings, L = [['show', '보이기'], ['mask', '이름 가리기'], ['hide', '숨기기']]; openSheet('가리기 설정', `<label class="f">참석하지 않은 사람 (결석 표시된 사람)</label>${seg('va', s.vOut, L)}<label class="f">이번 달 회비 미납 회원</label>${seg('vd', s.vDue, L)}<label class="f">회비 미납 가리기를 적용할 곳</label>${seg('vs', s.vScope, [['all', '화면과 공유 그림 모두'], ['share', '공유 그림·일반 회원만']])}<p class="sub" style="margin-top:10px">숨겨도 자료는 지워지지 않고 합계에는 그대로 들어갑니다. 회비 미납은 ${+db.cur.slice(5, 7)}월 회비 기준이며, 준회원은 참석한 달만 해당되고 비회원은 해당되지 않습니다. 장부에 직접 적은 글 속의 이름은 가려지지 않습니다.</p>${okBtn(() => { Object.assign(db.settings, { vOut:segv('va'), vDue:segv('vd'), vScope:segv('vs') }); peek = false; closeSheet(); save(); })}`); },
+  /* 동수 */
+  dsMenu() { if (!need()) return; const m = meet(), c = H.teamCount(m), L = m.order.filter(n => m.rows[n].ds); openSheet('동수', `<p class="sub">팀 인원을 맞추는 자리입니다. 팀 합계에만 들어가고 개인 순위·시상·벌금·게임비·성적에서는 빠집니다.</p><div class="card" style="margin-top:10px">${Object.keys(c).sort().map(k => `<div class="row"><span class="g">${TEAMN(k)}팀</span><b class="num">${c[k]}명${L.filter(n => m.rows[n].team === k).length ? ` + 동수 ${L.filter(n => m.rows[n].team === k).length}` : ''}</b></div>`).join('') || '<p class="sub">먼저 기록지에서 팀을 정해 주세요 (번호 칸을 누르면 팀이 바뀝니다).</p>'}</div><button class="btn p" data-a="dsAuto">동수 자리 만들기 (점수 직접 입력)</button><p class="sub" style="margin-top:6px">인원이 적은 팀에 빈 동수 자리를 만듭니다. 점수는 기록지에서 바로 입력하세요. 다른 사람 점수·팀 평균·정한 점수를 쓰려면 “다른 방식으로 만들기”를 누르세요.</p><div class="btns"><button class="btn" data-a="ds" data-nm="">다른 방식으로 만들기</button></div>${L.length ? `<div class="card" style="margin-top:12px">${L.map(n => `<button class="row" style="width:100%;text-align:left" data-a="ds" data-nm="${esc(n)}"><span class="g">${esc(n)}<div class="sub">${esc(dsText(m.rows[n].ds))}</div></span><span class="sub">›</span></button>`).join('')}</div>` : ''}`); },
+  dsAuto() { let o; if (!edit(() => { o = H.autoDs(meet()); })) return; if (!o) return toast('팀이 두 팀 이상이어야 합니다'); if (!o.length) { A.dsMenu(); return toast('더 넣을 동수 자리가 없습니다'); } closeSheet(); page = 'sheet'; render(); toast(`${o.join(', ')} 자리를 만들었습니다. 점수를 입력하세요`); openKp({ k:'sc', nm:o[0], g:0 }); },
+  ds(e) { if (!need()) return; const m = meet(), r = e.nm ? m.rows[e.nm] : null, d = r ? r.ds : { mode:'manual' }, gc = m.info.gameCount, ppl = m.order.filter(n => !m.rows[n].ds), tm = TEAMS;
+    openSheet(e.nm ? esc(e.nm) : '동수 만들기', `<label class="f">넣을 팀</label>${seg('dst', r ? r.team : 'B', tm)}<label class="f" for="dsm">점수 방식</label><select id="dsm"><option value="manual" ${d.mode === 'manual' ? 'selected' : ''}>기록지에 직접 입력</option><option value="copy" ${d.mode === 'copy' ? 'selected' : ''}>다른 사람 점수를 그대로</option><option value="avg" ${d.mode === 'avg' ? 'selected' : ''}>팀 평균 점수 (핸디 포함)</option><option value="fix" ${d.mode === 'fix' ? 'selected' : ''}>정한 점수</option></select>
+    <label class="f" for="dss">누구 점수 (다른 사람 점수일 때)</label><select id="dss">${ppl.map(n => `<option ${d.src === n ? 'selected' : ''} value="${esc(n)}">${esc(n)}${m.rows[n].team ? ` (${TEAMN(m.rows[n].team)}팀)` : ''} AV ${m.rows[n].av || '-'}</option>`).join('')}</select><label class="f">어느 팀 평균 (팀 평균일 때)</label>${seg('dsa', d.team || 'A', tm)}<label class="f" for="dsv">점수 (정한 점수일 때)</label>${numInp('dsv', d.v, '예: 150')}
+    <label class="f">넣을 게임</label><div class="chips">${Array.from({ length:gc }, (_, i) => `<label class="chip"><input type="checkbox" id="dsg${i}" ${!d.games || d.games.includes(i) ? 'checked' : ''}> ${i + 1}G</label>`).join('')}</div>
+    ${okBtn(() => { const mode = val('dsm'), v = intv('dsv'), gs = Array.from({ length:gc }, (_, i) => i).filter(i => $('dsg' + i).checked); if (mode === 'fix' && !(v >= 0 && v <= 300 && v !== null)) return toast('점수를 0~300으로 입력해 주세요'); if (!gs.length) return toast('게임을 하나 이상 골라 주세요'); const n = { mode }; if (mode === 'copy') n.src = val('dss'); if (mode === 'avg') n.team = segv('dsa'); if (mode === 'fix') n.v = v; if (gs.length < gc) n.games = gs; const tk = segv('dst'); edit(() => { if (r) Object.assign(meet().rows[e.nm], { ds:n, team:tk }); else H.addDs(meet(), tk, n); }); closeSheet(); })}${r ? `<div class="btns"><button class="btn d" data-a="rmRow" data-nm="${esc(e.nm)}">이 동수 빼기</button></div>` : ''}`); },
+  /* 회원 가입·탈퇴·비회원 */
+  mem(e) {
+    const m = e.nm ? db.members.find(x => x.nm === e.nm) : null, guest = m ? !!m.guest : e.kind === 'guest', assoc = m ? H.isAssoc(m) : e.kind === 'assoc'; if (!admin()) return e.nm && personSheet(e.nm); if (m && m.left) return A.memLeft(e);
+    const x = m || { nm:'', aver:0, handicap:0, fee:guest ? 0 : assoc ? db.settings.assocFee : 40000, role:'' }, i = db.members.indexOf(m);
+    openSheet(m ? (guest ? '비회원 수정' : '회원 수정') : guest ? '비회원 등록' : assoc ? '준회원 가입' : '회원 가입', `${guest ? '' : `<label class="f">구분</label>${seg('mk', assoc ? '1' : '', [['', '정회원'], ['1', `준회원 (${fmt(db.settings.assocFee)}원)`]])}`}<label class="f" for="mn">이름</label><input id="mn" type="text" maxlength="12" value="${esc(x.nm)}"><label class="f" for="ma">AV${guest ? ' (비우면 벌금 계산 안 됨)' : ''}</label>${numInp('ma', x.aver || '')}<label class="f" for="mh">핸디 (점수에 자동으로 더해집니다)</label>${numInp('mh', x.handicap || '')}${guest ? '<p class="sub" style="margin-top:10px">비회원은 회비·참가비와 시상이 없고, 벌금은 정회원과 같습니다 (AV를 넣어야 계산됩니다).</p>' : `<label class="f" for="mf">회비</label>${numInp('mf', x.fee)}`}
+    ${guest ? '' : `<label class="f" for="mr">역할</label><select id="mr">${[...new Set(['', '회장', '총무', '경기이사', '고문', x.role])].map(r => `<option value="${esc(r)}" ${r === x.role ? 'selected' : ''}>${esc(r) || '회원'}</option>`).join('')}</select>`}
+    ${m ? '' : guest ? '' : `<label class="f" for="mj">가입일</label><input id="mj" type="date" value="${H.today()}"><label class="f" for="jf">입회비</label>${numInp('jf', db.settings.joinFee)}${seg('jt', '', [['', '장부에 안 넣음'], ['cash', '현금'], ['bank', '통장']])}`}
+    ${m || !db.cur ? '' : `<label class="f">지금 기록지(${db.cur.slice(5).replace('-', '/')})에도 올리기</label>${seg('jm', '1', [['1', '올림'], ['', '안 올림']])}`}
+    ${okBtn(() => { const n = val('mn'); if (!H.nameOk(n)) return toast('이름은 2~12자로, 특수문자 없이 입력해 주세요'); const dup = db.members.find(q => q.nm === n); if (n !== e.nm && dup) return toast(dup.left ? '탈퇴 회원에 같은 이름이 있습니다. 탈퇴 명단에서 재가입하거나 이름 뒤에 구분을 붙여 주세요' : '같은 이름이 있습니다');
+      if (m && n !== e.nm && Object.values(db.meets).some(q => q.rows[n])) return toast('지난 기록에 같은 이름이 있어 바꿀 수 없습니다');
+      const o = { aver:intv('ma') || 0, handicap:intv('mh') || 0, fee:guest ? 0 : intv('mf') || 0, role:guest ? '' : val('mr') }; if (!guest) o.assoc = !!segv('mk'); if (m && m.nm === me.nm && !H.isAdminRole(o.role) && !confirm('본인의 관리 권한이 없어집니다. 계속할까요?')) return;
+      const add = !m && db.cur && segv('jm'), jt = !m && !guest ? segv('jt') : '', jf = jt ? intv('jf') || 0 : 0, jd = !m && !guest ? val('mj') : ''; let moved = false;
+      edit(() => { let q = db.members.find(z => z.nm === e.nm);
+        if (!q) { q = { nm:n, ...o, ghost:false }; if (guest) q.guest = true; else q.joined = jd; db.members.push(q); if (add && !meet().rows[n]) { const M0 = meet(); M0.rows[n] = H.newRow(q, M0.info.gameCount); M0.order.push(n); } if (jt && jf && db.cur) meet().fin.inc.push({ desc:`입회비(${n})`, amt:jf, type:jt }); }
+        else { const oh = q.handicap || 0; Object.assign(q, o); if (oh !== o.handicap) { const ld = H.dates(db).pop(), rw = ld && db.meets[ld].rows[e.nm]; if (rw) { rw.hcp = o.handicap; moved = true; } } if (n !== e.nm) { H.renameMember(db, e.nm, n); if (LS.get('me') === e.nm) { LS.set('me', n); LS.set('lastNm', n); } me = db.members.find(z => z.nm === me.nm) || me; } } });
+      undo = []; closeSheet(); toast(m ? (moved ? '저장했습니다. 최근 기록지의 핸디도 바꿨습니다' : '저장했습니다') : guest ? '비회원을 등록했습니다' : '가입 처리했습니다 (첫 비밀번호 0000)'); }, m ? '저장' : guest ? '등록' : '가입')}
+    ${m ? `<div class="btns"><button class="btn" data-a="memMv" data-nm="${esc(e.nm)}" data-v="-1" ${i ? '' : 'disabled'}>▲ 위로</button><button class="btn" data-a="memMv" data-nm="${esc(e.nm)}" data-v="1">▼ 아래로</button></div><div class="btns"><button class="btn" data-a="pers" data-nm="${esc(e.nm)}">개인 성적</button>${guest ? `<button class="btn" data-a="memKind" data-v="reg" data-nm="${esc(e.nm)}">정회원으로</button><button class="btn" data-a="memKind" data-v="assoc" data-nm="${esc(e.nm)}">준회원으로</button>` : `<button class="btn" data-a="memPw" data-nm="${esc(e.nm)}">비밀번호 초기화</button>`}</div><div class="btns"><button class="btn d" data-a="${guest ? 'memDel' : 'memOut'}" data-nm="${esc(e.nm)}">${guest ? '비회원 명단에서 삭제' : '탈퇴 처리'}</button></div>` : ''}`); },
+  memOut(e) { if (e.nm === me.nm) return toast('로그인한 본인은 탈퇴시킬 수 없습니다'); openSheet(esc(e.nm) + ' 탈퇴', `<p class="sub">지난 점수·회비 기록은 그대로 남고, 새 기록지·회비표·로그인 명단에서 빠집니다. 언제든 재가입시킬 수 있습니다.</p><label class="f" for="od">탈퇴일</label><input id="od" type="date" value="${H.today()}">${okBtn(() => { const d = val('od'); if (!validDate(d)) return toast('날짜를 확인해 주세요'); edit(() => { const m = db.members.find(q => q.nm === e.nm); m.left = d; m.role = ''; delete db.auth[e.nm]; H.dates(db).filter(k => k >= d || k === H.dates(db).pop()).forEach(k => { const M0 = db.meets[k], r = M0.rows[e.nm]; if (r && !H.validOf(r).length && !r.due && !r.paid) H.delRow(M0, e.nm); }); }); undo = []; closeSheet(); toast('탈퇴 처리했습니다'); }, '탈퇴 처리')}`); },
+  memLeft(e) { const m = db.members.find(q => q.nm === e.nm); openSheet(esc(e.nm), `<p class="sub">${esc(m.left)} 탈퇴${m.joined ? ` · ${esc(m.joined)} 가입` : ''}</p><div class="btns"><button class="btn p" data-a="memBack" data-nm="${esc(e.nm)}">재가입</button></div><div class="btns"><button class="btn" data-a="pers" data-nm="${esc(e.nm)}">개인 성적</button><button class="btn d" data-a="memDel" data-nm="${esc(e.nm)}">명단에서 완전히 삭제</button></div>`); },
+  memBack(e) { edit(() => { const m = db.members.find(q => q.nm === e.nm); delete m.left; }); sub.mem = 'reg'; undo = []; closeSheet(); render(); toast('재가입 처리했습니다 (비밀번호 0000)'); },
+  memKind(e) { edit(() => { const m = db.members.find(q => q.nm === e.nm); delete m.guest; m.joined = H.today(); m.fee = 40000; }); const as = e.v === 'assoc'; edit(() => { const m = db.members.find(q => q.nm === e.nm); m.assoc = as; if (as) m.fee = db.settings.assocFee; }); sub.mem = as ? 'assoc' : 'reg'; undo = []; closeSheet(); render(); A.mem(e); toast((as ? '준' : '정') + '회원이 되었습니다. 월 회비를 확인해 주세요'); },
+  memDel(e) { if (e.nm === me.nm) return toast('본인은 삭제할 수 없습니다'); if (!confirm(`${e.nm}을(를) 명단에서 삭제할까요? 지난 점수 기록은 남습니다.`)) return; edit(() => { db.members = db.members.filter(m => m.nm !== e.nm); delete db.auth[e.nm]; }); undo = []; closeSheet(); },
+  hcpAll() { edit(() => db.members.forEach(m => { const r = meet().rows[m.nm]; if (r) r.hcp = m.handicap || 0; })); closeSheet(); toast('회원 핸디를 기록지에 넣었습니다'); },
+  close: closeSheet, undo: doUndo, ok() { okFn && okFn(); }, seg(e, el) { const p = el.parentNode; if (p.id === 'mk' && p.dataset.val !== e.v && $('mf')) $('mf').value = e.v ? db.settings.assocFee : 40000; p.dataset.val = e.v; [...p.children].forEach(c => c.classList.toggle('on', c === el)); },
+  prevMeet() { step(-1); }, nextMeet() { step(1); },
+  pickMeet() { openSheet('모임 선택', `${admin() ? '<button class="btn p" data-a="newMeet">＋ 새 모임</button>' : ''}${H.dates(db).reverse().map(d => { const t = H.totals(db, d); return `<button class="row" style="width:100%;text-align:left;min-height:54px" data-a="setMeet" data-v="${d}"><span class="g ${d === db.cur ? 'ora' : ''}">${dlabel(d)}</span><span class="sub">참석 ${t.n}명 · 벌금 ${fmt(t.fine)}</span></button>`; }).join('')}`); },
+  setMeet(e) { db.cur = e.v; undo = []; closeSheet(); persist(); render(); },
+  newMeet() { if (!need()) return; openSheet('새 모임', `<label class="f" for="nd">모임 날짜</label><input id="nd" type="date" value="${H.today()}"><label class="f">게임 수</label>${seg('ng', String(db.settings.gameCount), ['3', '4', '5'].map(v => [v, v + '게임']))}${okBtn(() => { const d = val('nd'); if (!validDate(d)) return toast('날짜를 확인해 주세요'); if (db.meets[d]) { db.cur = d; toast('이미 있는 모임을 열었습니다'); } else { const gc = +segv('ng'), m = H.newMeet({ ...db, settings:{ ...db.settings, gameCount:gc } }); db.meets[d] = m; db.cur = d; } undo = []; page = 'sheet'; closeSheet(); save(); }, '만들기')}`); },
+  editDate() { if (!need()) return; openSheet('모임 날짜 변경', `<input id="nd" type="date" value="${db.cur}">${okBtn(() => { const d = val('nd'); if (!validDate(d)) return toast('날짜를 확인해 주세요'); if (d !== db.cur && db.meets[d]) return toast('그 날짜의 모임이 이미 있습니다'); if (d !== db.cur) { db.meets[d] = db.meets[db.cur]; delete db.meets[db.cur]; db.cur = d; undo = []; } closeSheet(); save(); }, '변경')}`); },
+  meetOpt() { openSheet('모임 설정', `<button class="btn" data-a="editDate">날짜 변경</button><label class="f">게임 수</label>${seg('mg', String(meet().info.gameCount), ['3', '4', '5'].map(v => [v, v + '게임']))}${okBtn(() => { const g = +segv('mg'), m = meet(); if (m.order.some(n => m.rows[n].sc.slice(g).some(num)) && !confirm('줄어드는 게임의 점수가 지워집니다. 계속할까요?')) return; edit(() => { m.info.gameCount = g; m.order.forEach(n => { m.rows[n].sc = Array.from({ length:g }, (_, i) => num(m.rows[n].sc[i]) ? m.rows[n].sc[i] : null); }); }); closeSheet(); })}<div class="btns"><button class="btn" data-a="absRest">점수 없는 사람 모두 결석</button></div><div class="btns"><button class="btn" data-a="avToMem">이 기록지의 AV를 회원 AV로 저장</button></div><div class="btns"><button class="btn" data-a="hcpAll">회원 핸디를 이 기록지에 다시 넣기</button></div><div class="btns"><button class="btn d" data-a="delMeet">이 모임 삭제</button></div>`); },
+  absRest() { edit(() => meet().order.forEach(n => { const r = meet().rows[n]; if (!H.validOf(r).length && !r.ds) r.abs = true; })); closeSheet(); },
+  avToMem() { edit(() => db.members.forEach(m => { const r = meet().rows[m.nm]; if (r && r.av) m.aver = r.av; })); closeSheet(); toast('회원 AV에 저장했습니다'); },
+  delMeet() { if (!confirm(`${dlabel(db.cur)} 모임의 점수와 장부를 모두 삭제합니다. 되돌릴 수 없습니다.`)) return; delete db.meets[db.cur]; db.cur = H.dates(db).pop() || ''; undo = []; closeSheet(); save(); },
+  cell(e) { openKp({ k:'sc', nm:e.nm, g:+e.g }); }, av(e) { openKp({ k:'av', nm:e.nm }); }, hcp(e) { openKp({ k:'hcp', nm:e.nm }); }, kk(e) { kpKey(e.v); }, kdir() { opt.dir = opt.dir === 'row' ? 'col' : 'row'; LS.set('opt', opt); kp && !pc() ? drawKp() : render(); }, print:printSheet,
+  kmic() { if (rec) { stopRec(); return drawKp(); } listen(alts => { if (!kp) return; const ns = alts.map(a => H.scoreNums(H.digitsFromKorean(' ' + a.replace(/점/g, ' ') + ' ')).filter(n => n <= 300)).sort((a, b) => b.length - a.length)[0] || []; if (!ns.length) return toast('숫자를 알아듣지 못했습니다'); ns.forEach(n => { if (kp) { kpPut(n); kpNext(); } }); }, i => { const k = document.querySelector('.kv'); if (k) k.textContent = i.slice(-6); }, er => { if (kp) drawKp(); if (er) toast(er); }); drawKp(); },
+  team(e) { if (!need()) return; const m = meet(), L = m.order.filter(n => hs(n, 1) !== 'hide'); openSheet('팀 정하기', `<p class="sub">이름 옆의 번호를 누르면 바로 정해집니다. 다시 누르면 팀에서 빠집니다.</p><div id="tcnt" class="sub" style="margin:8px 0;color:var(--ora);font-weight:700">${teamCnt()}</div>${L.map(n => { const r = m.rows[n]; return `<div class="tl ${n === e.nm ? 'me' : ''}" data-tl="${esc(n)}"><span class="g">${dn(n, 1)}${r.ds ? '<span class="badge">동수</span>' : r.abs && !H.validOf(r).length ? '<span class="badge">결석</span>' : ''}</span>${TEAMS.map(([v], i) => `<button class="tb ${r.team === v ? 'on t' + v : ''}" data-a="teamSet" data-nm="${esc(n)}" data-v="${v}" aria-label="${esc(n)} ${i + 1}팀">${i + 1}</button>`).join('')}</div>`; }).join('')}<div class="btns"><button class="btn d" data-a="teamClear">팀 모두 지우기</button><button class="btn p" data-a="close">완료</button></div>`); const t = $('sheet').querySelector('.tl.me'); if (t) t.scrollIntoView({ block:'center' }); },
+  teamSet(e, el) { if (!edit(() => { const r = meet().rows[e.nm]; r.team = r.team === e.v ? '' : e.v; })) return; const t = meet().rows[e.nm].team; [...el.parentNode.querySelectorAll('.tb')].forEach(b => { b.className = 'tb' + (b.dataset.v === t ? ' on t' + t : ''); }); $('tcnt').textContent = teamCnt(); },
+  teamClear() { if (!confirm('모든 사람의 팀을 지울까요?')) return; edit(() => meet().order.forEach(n => { meet().rows[n].team = ''; })); A.team({}); },
+  person(e) { const r = meet().rows[e.nm]; if (r.ds) return A.ds({ nm:e.nm }); if (!admin()) return personSheet(e.nm); const i = meet().order.indexOf(e.nm); openSheet(esc(e.nm), `<label class="f">팀</label>${seg('pt', r.team, [['', '없음'], ...TEAMS])}<label class="f">출석</label>${seg('pa', r.abs ? '1' : '', [['', '출석'], ['1', '결석']])}<label class="f">올커버 (게임을 누르면 바로 저장)</label>${acChips(e.nm)}<label class="f" for="ph">핸디</label>${numInp('ph', r.hcp)}${okBtn(() => { edit(() => { const q = meet().rows[e.nm]; q.team = segv('pt'); q.abs = !!segv('pa'); if (q.abs) { q.sc = q.sc.map(() => null); H.setAc(q, null, false); } q.hcp = intv('ph') || 0; }); closeSheet(); })}<div class="btns"><button class="btn" data-a="mv" data-nm="${esc(e.nm)}" data-v="-1" ${i ? '' : 'disabled'}>▲ 위로</button><button class="btn" data-a="mv" data-nm="${esc(e.nm)}" data-v="1">▼ 아래로</button></div><div class="btns"><button class="btn" data-a="pers" data-nm="${esc(e.nm)}">개인 성적</button><button class="btn d" data-a="rmRow" data-nm="${esc(e.nm)}">기록지에서 빼기</button></div>`); },
+  mv(e) { edit(() => { const o = meet().order, i = o.indexOf(e.nm), j = i + +e.v; if (j >= 0 && j < o.length) [o[i], o[j]] = [o[j], o[i]]; }); A.person(e); },
+  rmRow(e) { if (H.validOf(meet().rows[e.nm]).length && !confirm('입력된 점수도 함께 빠집니다. 계속할까요?')) return; edit(() => { const m = meet(); delete m.rows[e.nm]; m.order = m.order.filter(n => n !== e.nm); }); closeSheet(); },
+  addRow() { if (!need()) return; const l = db.members.filter(m => H.isOn(m) && !meet().rows[m.nm]), ch = (t, q) => q.length ? `<label class="f">${t}</label><div class="chips">${q.map(m => `<button class="chip" data-a="addMem" data-nm="${esc(m.nm)}">${esc(m.nm)}</button>`).join('')}</div>` : ''; const off = meet().order.filter(n => { const q = meet().rows[n]; return q.abs && !q.ds && !H.validOf(q).length; }); openSheet('기록지에 추가', `${off.length ? `<label class="f">결석자를 참석으로</label><div class="chips">${off.map(n => `<button class="chip" data-a="unAbs" data-nm="${esc(n)}">${esc(n)}</button>`).join('')}</div>` : ''}${ch('정회원', l.filter(m => !m.guest))}${ch('비회원 명단', l.filter(m => m.guest))}<div class="btns"><button class="btn" data-a="dsMenu">동수 넣기</button></div><label class="f" for="gn">새 비회원 이름</label><input id="gn" type="text" maxlength="12"><label class="f" for="ga">AV (비우면 벌금 계산 안 됨)</label>${numInp('ga')}<label class="f" for="gh">핸디</label>${numInp('gh')}<label class="f">다음에도 쓰도록 비회원 명단에 저장</label>${seg('gs', '1', [['1', '저장'], ['', '이번만']])}${okBtn(() => { const n = val('gn'); if (!H.nameOk(n)) return toast('이름은 2~12자로 입력해 주세요'); if (meet().rows[n]) return toast('이미 기록지에 있습니다'); if (db.members.some(q => q.nm === n)) return toast('명단에 있는 이름입니다. 위에서 고르거나 이름을 구분해 주세요'); const g = { nm:n, aver:intv('ga') || 0, handicap:intv('gh') || 0, fee:0, role:'', ghost:false, guest:true }, keep = segv('gs'); edit(() => { const m = meet(); m.rows[n] = H.newRow(g, m.info.gameCount); m.order.push(n); if (keep) db.members.push(g); }); closeSheet(); }, '비회원 올리기')}`); },
+  unAbs(e) { edit(() => { meet().rows[e.nm].abs = false; }); closeSheet(); toast(e.nm + ' 참석으로 바꿨습니다'); },
+  addMem(e) { edit(() => { const m = meet(); m.rows[e.nm] = H.newRow(db.members.find(x => x.nm === e.nm), m.info.gameCount); m.order.push(e.nm); }); closeSheet(); },
+  award(e) { if (!need() || meet().rows[e.nm].ds) return; const r = meet().rows[e.nm], a = H.autoAwards(meet(), db.settings)[e.nm]; openSheet(esc(e.nm) + ' 시상', `<p class="sub">자동 계산: ${a ? `${won(a.amt)} (${esc(a.labels.join(', '))})` : '없음'}</p><label class="f" for="aa">직접 입력 (비우면 자동, 0이면 없음)</label>${numInp('aa', r.award, '예: 5000')}${okBtn(() => { const v = intv('aa'); edit(() => { meet().rows[e.nm].award = v; }); closeSheet(); })}`); },
+  due(e) { if (!need() || meet().rows[e.nm].ds) return; if (meet().rows[e.nm].guest && !meet().rows[e.nm].due) return toast('비회원은 회비·참가비가 없습니다'); const r = meet().rows[e.nm], mem = db.members.find(x => x.nm === e.nm) || {}, d = r.due, mo = +db.cur.slice(5, 7), was = !r.guest && H.dueState(db, db.cur.slice(0, 4), mo, e.nm); openSheet(`${esc(e.nm)} ${r.guest ? '참가비' : mo + '월 회비'}`, `${was && !d ? `<p class="sub">이미 ${M[was]}으로 납부되어 있습니다.</p>` : ''}<label class="f">납부</label>${seg('dt', d ? d.type : '', [['', '미납'], ['cash', '현금'], ['bank', '통장']])}<label class="f" for="da">금액</label>${numInp('da', d ? d.amt : mem.fee || 35000)}<label class="f">장부</label>${seg('dp', d && d.posted ? '1' : '', [['', '장부에 반영할 것'], ['1', '이미 장부에 있음']])}${okBtn(() => { const t = segv('dt'), a = intv('da') || 0, p = !!segv('dp'); edit(() => H.setDue(db, db.cur, e.nm, t ? { amt:a, type:t, ...(p ? { posted:true } : {}) } : null)); closeSheet(); })}`); },
+  fine(e) { if (!need() || meet().rows[e.nm].ds) return; const r = meet().rows[e.nm], a = H.autoFine(r, db.settings); openSheet(esc(e.nm) + ' 벌금', `<p class="sub">자동 계산 ${won(a.amt)}<br>${esc(a.why.join(' / '))}</p><label class="f">납부</label>${seg('ft', r.paid, [['', '미납'], ['cash', '현금'], ['bank', '통장']])}<label class="f" for="fa">금액 직접 입력 (비우면 자동)</label>${numInp('fa', r.fine, '자동 ' + fmt(a.amt))}${okBtn(() => { const p = segv('ft'), v = intv('fa'); edit(() => { const q = meet().rows[e.nm]; q.paid = p; q.fine = v; }); closeSheet(); })}`); },
+  amt(e) { if (!need()) return; const l = e.v === 'gameFee' ? '게임비' : '음료', i = meet().info; openSheet(l, `<label class="f" for="am">금액${e.v === 'gameFee' ? ' (비우면 자동계산)' : ''}</label>${numInp('am', i[e.v])}${okBtn(() => { const v = intv('am'); edit(() => { meet().info[e.v] = v; }); closeSheet(); })}`); },
+  etc() { if (!need()) return; const i = meet().info, p = H.prevAwards(db, db.cur); openSheet('기타', `<label class="f" for="pw">지난 모임 시상 지급액 (비우면 자동 ${fmt(p.amt)})</label>${numInp('pw', i.prevAward)}<label class="f" for="ecnew">기타 <small style="font-weight:400">— 항목을 여러 개 넣을 수 있습니다</small></label><div id="ecl">${etcList(i.etc).map(etcRow).join('')}</div><div class="ecr"><input id="ecnew" class="eci" type="text" placeholder="새 항목 입력"><button class="mini" type="button" data-a="etcAdd">＋ 추가</button></div>${micTxt('ecnew')}<label class="f" for="mm">메모</label><textarea id="mm">${esc(i.memo)}</textarea>${micTxt('mm')}${okBtn(() => { const a = intv('pw'), b = [...document.querySelectorAll('#sheet .eci')].map(x => x.value.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n'), c = val('mm'); edit(() => Object.assign(meet().info, { prevAward:a, etc:b, memo:c })); closeSheet(); })}`); },
+  etcAdd() { const t = $('ecnew'), v = t.value.replace(/\s+/g, ' ').trim(); if (!v) { t.focus(); return toast('추가할 내용을 입력하세요'); } $('ecl').insertAdjacentHTML('beforeend', etcRow(v)); t.value = ''; t.focus(); },
+  etcDel(e, el) { el.parentNode.remove(); },
+  txtMic(e, el) { if (rec) { stopRec(); el.textContent = '🎤 말로 입력'; return; } el.textContent = '듣는 중… 누르면 멈춤'; listen(a => { const t = $(e.v); if (t) t.value = (t.value ? t.value + ' ' : '') + a[0].trim(); }, null, er => { el.textContent = '🎤 말로 입력'; if (er) toast(er); }); },
+  post() { if (!need()) return; const t = H.totals(db, db.cur), m = meet(), pa = H.prevAwardAmt(db, db.cur), dup = m.info.imported || [...m.fin.inc, ...m.fin.exp].some(x => !x.src && /벌금|게임비|음료|^회비|^시상/.test(x.desc)); openSheet('장부에 반영', `${dup ? '<div class="cmd err"><span>이 모임 장부에는 직접 입력한 벌금·게임비 등이 이미 있습니다. 반영하면 두 번 들어갈 수 있습니다.</span></div>' : ''}<div class="card"><div class="row"><span class="g">수입 · 납부된 벌금</span><b class="num">${won(t.finePaid.cash + t.finePaid.bank)}</b></div><div class="row"><span class="g">수입 · 회비</span><b class="num">${won(t.duePost.cash + t.duePost.bank)}</b></div>${t.guestPost.cash + t.guestPost.bank ? `<div class="row"><span class="g">수입 · 비회원 참가비</span><b class="num">${won(t.guestPost.cash + t.guestPost.bank)}</b></div>` : ''}<div class="row"><span class="g">지출 · 게임비 (통장)</span><b class="num">${won(t.gameFee)}</b></div><div class="row"><span class="g">지출 · 음료 (통장)</span><b class="num">${won(t.drink)}</b></div><div class="row"><span class="g">지출 · 지난 모임 시상 (현금)</span><b class="num">${won(pa)}</b></div></div><p class="sub">다시 눌러도 중복되지 않고 최신 금액으로 바뀝니다. 미납 벌금은 들어가지 않습니다.</p>${okBtn(() => { edit(() => H.postToLedger(db, db.cur)); closeSheet(); sub.fin = 'meet'; page = 'fin'; render(); toast('장부에 반영했습니다'); }, dup ? '그래도 반영' : '반영')}`); },
+  voice() { if (need()) voiceSheet(); }, vmic() { if (rec) { stopRec(); $('vmic').classList.remove('lis'); $('heard').textContent = '멈췄습니다'; } else vlisten(); }, vparse() { const t = val('vtxt'); if (!t) return toast('내용을 입력해 주세요'); stopRec(); $('vmic').classList.remove('lis'); $('heard').textContent = '“' + t + '”'; showCmds(H.parseVoice(t, db, db.cur)); }, vapply, vopt(e, el) { opt[e.v] = !opt[e.v]; LS.set('opt', opt); el.textContent = (opt[e.v] ? '☑ ' : '☐ ') + (e.v === 'cont' ? '적용 후 계속 듣기' : '소리로 확인'); },
+  ac(e) { if (!need()) return; openSheet(esc(e.nm) + ' 올커버', `<p class="sub">올커버를 한 게임을 누르세요. 다시 누르면 취소됩니다. 시상금은 몇 게임을 해도 하루 한 번 ${won(db.settings.awardAllCover)}입니다.</p>${acChips(e.nm)}<div class="btns"><button class="btn p" data-a="close">완료</button></div>`); },
+  acT(e, el) { const g = +e.g; if (!edit(() => { const r = meet().rows[e.nm]; H.setAc(r, g, !acF(r, g)); })) return; const r = meet().rows[e.nm], on = H.acOf(r, g); el.classList.toggle('on', on); el.textContent = `${g + 1}G ${r.sc[g]}${on ? ' Ⓐ' : ''}`; },
+  pers(e) { personSheet(e.nm); },
+  finItem(e) { if (!need()) return; const k = e.k, i = +e.i, x = i < 0 ? { desc:'', amt:null, type:'cash' } : meet().fin[k][i]; openSheet(k === 'inc' ? '수입' : '지출', `<label class="f" for="fd">내용</label><input id="fd" type="text" value="${esc(x.desc)}">${micTxt('fd')}<label class="f" for="fm">금액</label>${numInp('fm', x.amt)}<label class="f">구분</label>${seg('fk', x.type, [['cash', '현금'], ['bank', '통장']])}${okBtn(() => { const d = val('fd'), a = intv('fm'), t = segv('fk'); if (!d || !a) return toast('내용과 금액을 입력해 주세요'); edit(() => { const n = { desc:d, amt:a, type:t }; if (i < 0) meet().fin[k].push(n); else { if (x.src) n.src = x.src; meet().fin[k][i] = n; } }); closeSheet(); })}${i < 0 ? '' : `<div class="btns"><button class="btn d" data-a="finDel" data-k="${k}" data-i="${i}">삭제</button></div>`}`); },
+  finDel(e) { if (!confirm('이 내역을 삭제할까요?')) return; edit(() => meet().fin[e.k].splice(+e.i, 1)); closeSheet(); },
+  openBal() { const b = H.balances(db)[db.cur]; openSheet('이전 잔고 수정', `<p class="sub">바로 앞 모임의 마감 잔고가 자동으로 이어집니다. 실제 금액과 다를 때만 고치세요.</p><label class="f" for="oc">현금</label>${numInp('oc', b.openCash)}<label class="f" for="ob">통장</label>${numInp('ob', b.openBank)}${okBtn(() => { const c = intv('oc'), k = intv('ob'); edit(() => { const f = meet().fin; if (c !== null && c !== b.openCash) f.openCash = c; if (k !== null && k !== b.openBank) f.openBank = k; }); closeSheet(); })}`); },
+  dueCell(e) { edit(() => { const y = db.cur.slice(0, 4), s = H.dueState(db, y, e.m, e.nm), Y = db.dues[y] = db.dues[y] || {}, D = Y[e.nm] = Y[e.nm] || {}; D[e.m] = s === '' ? { c:true, k:false } : s === 'cash' ? { c:false, k:true } : { c:false, k:false }; }); },
+  memMv(e) { edit(() => { const l = db.members, i = l.findIndex(m => m.nm === e.nm), j = i + +e.v; if (j >= 0 && j < l.length) [l[i], l[j]] = [l[j], l[i]]; }); A.mem(e); },
+  async memPw(e) { db.auth[e.nm] = await hashPw('0000'); save(); toast('초기화했습니다'); },
+  rule(e) { if (!admin()) return; const i = +e.i, c = i < 0 ? { title:'', body:'' } : db.constitution[i]; openSheet('회칙 수정', `<label class="f" for="rt">제목</label><input id="rt" type="text" value="${esc(c.title)}"><label class="f" for="rb">내용</label><textarea id="rb" style="min-height:160px">${esc(c.body)}</textarea>${micTxt('rb')}${okBtn(() => { const n = { title:val('rt'), body:val('rb') }; if (!n.title) return toast('제목을 입력해 주세요'); if (i < 0) db.constitution.push(n); else db.constitution[i] = n; closeSheet(); save(); })}${i < 0 ? '' : `<div class="btns"><button class="btn d" data-a="ruleDel" data-i="${i}">삭제</button></div>`}`); },
+  ruleDel(e) { if (!confirm('이 조항을 삭제할까요?')) return; db.constitution.splice(+e.i, 1); closeSheet(); save(); },
+  saveSet() { if (!need()) return; for (const [k] of SEGS) db.settings[k] = segv('s_' + k) ? 1 : 0; for (const [k, l] of SET) { const v = Number($('s_' + k).value); if (!Number.isInteger(v) || v < 0 || (k === 'gameCount' && (v < 1 || v > 5))) return toast(l + ' 값을 확인해 주세요'); db.settings[k] = v; } save(); toast('저장했습니다'); },
+  backup() { download(expBlob('application/json'), expName('json')); LS.set('lastExp', Date.now()); closeSheet(); toast('자료 파일을 내보냈습니다 (다운로드 폴더)'); },
+  dataMenu() { const last = LS.get('lastExp', 0), bk = LS.get('before', null); openSheet('자료 가져오기·내보내기', `<p class="sub">PC와 휴대폰이 같은 자료 파일을 주고받습니다. 한쪽에서 내보낸 파일을 다른 쪽에서 가져오세요.</p>${storeOk || CFG.local ? '' : '<div class="cmd err" style="margin-top:8px"><span>이 창에는 자료가 저장되지 않습니다. 끝내기 전에 꼭 내보내세요.</span></div>'}
+    <div class="card" style="margin-top:10px"><h3>내보내기</h3><p class="sub">${last ? '마지막 내보내기 ' + new Date(last).toLocaleString('ko-KR') : '아직 내보낸 적이 없습니다'}</p>${canShareFile() ? '<div class="btns"><button class="btn g" data-a="expShare">카카오톡 등으로 보내기</button></div>' : ''}<div class="btns"><button class="btn ${canShareFile() ? '' : 'g'}" data-a="backup">파일로 저장</button></div></div>
+    <div class="card"><h3>가져오기</h3><p class="sub">지금 자료와 비교해서 보여 준 뒤, 합치거나 바꿀 수 있습니다.</p>${admin() || !me ? '<div class="btns"><button class="btn p" data-a="restore">파일 선택</button></div>' : '<div class="btns"><button class="btn p" data-a="restore">파일로 바꾸기</button></div>'}${bk ? `<div class="btns"><button class="btn" data-a="impUndo">가져오기 전으로 되돌리기 (${new Date(bk.t).toLocaleString('ko-KR')})</button></div>` : ''}</div><p class="sub">자료 파일에는 회원 이름·회비·장부가 들어 있으니 단체방에 올리지 말고 “나와의 채팅” 등으로만 옮기세요.</p>`); },
+  restore() { pickFile((nd, fn, ex) => impSheet(nd, fn, ex)); },
+  impPick(e, el) { imp.plan[+e.i].pick = e.v; [...el.parentNode.children].forEach(c => c.classList.toggle('on', c === el)); },
+  impMerge() { impDo(H.applyMerge(db, imp.nd, imp.plan), '합쳤습니다'); },
+  impAll() { if (!confirm(`이 기기 자료를 파일 자료로 모두 바꿉니다.${sync.on ? ' 공유 중인 모든 기기에도 반영됩니다.' : ''} 계속할까요?`)) return; impDo(imp.nd, '파일 자료로 바꿨습니다'); },
+  impUndo() { const b = LS.get('before', null); if (!b || !confirm('가져오기 전 자료로 되돌립니다. 그 뒤에 입력한 내용은 사라집니다. 계속할까요?')) return; LS.del('before'); impSet(H.normalize(b.db)); toast('가져오기 전으로 되돌렸습니다'); },
+  async expShare() { const b = expBlob('text/plain'), f = new File([b], expName('txt'), { type:'text/plain' }); try { await navigator.share({ files:[f], title:'한울타리 자료' }); LS.set('lastExp', Date.now()); closeSheet(); } catch (x) { if (x.name !== 'AbortError') toast('보내기를 열지 못했습니다. 파일로 저장해 주세요'); } },
+  sync() { const on = sync.on; openSheet('PC·휴대폰 공유', !CFG.cloud ? '<p class="sub">PC 시험 화면에서는 공유를 사용하지 않습니다.</p>' : on ? `<p class="sub">상태: ${esc($('syncDot').textContent)}<br>점수는 사람별로 따로 저장되어 여러 명이 동시에 입력해도 서로 지우지 않습니다.</p><div class="btns"><button class="btn d" data-a="syncOff">이 기기 공유 끄기</button></div>` : `<p class="sub">공유를 시작하면 휴대폰에서도 같은 기록을 보고 고칠 수 있습니다. 기존 앱의 자료는 건드리지 않습니다.</p><div class="btns">${admin() ? '<button class="btn p" data-a="syncUp">이 기기 자료로 공유 시작</button>' : ''}<button class="btn" data-a="gCloud">공유 자료 받기</button></div><div class="err" id="gerr"></div>`); },
+  async syncUp() { if (!need()) return; try { const c = await sync.peek(); if (Object.keys(c).length && !confirm('이미 공유 중인 자료가 있습니다. 이 기기 자료로 모두 바꿀까요?')) return; sync.enable(c); sync.push(); closeSheet(); toast('공유를 시작했습니다'); } catch (e) { $('gerr').textContent = '연결 실패: ' + e.message; } }, syncOff() { sync.disable(); closeSheet(); render(); },
+  async gCloud() { try { const c = await sync.peek(); if (!c.members) throw new Error('아직 공유된 자료가 없습니다. 관리자가 먼저 공유를 시작해야 합니다'); if (me && !confirm('이 기기 자료를 공유 자료로 바꿉니다. 계속할까요?')) return; db = H.fromChunks(c); persist(); sync.enable(c); closeSheet(); if (me) me = findMe(me.nm); me ? render() : gate(); } catch (e) { const g = $('gerr'); if (g) g.textContent = e.message; } },
+  async gOld() { const g = $('gerr'); g.textContent = '가져오는 중…'; try { db = await importObj(await sync.old()); persist(); gate(); } catch (e) { g.textContent = e.message; } }, gFile() { pickFile(nd => { db = nd; grpLast = H.groups(db); persist(); gate(); }); },
+  me() { openSheet(esc(me.nm), `<p class="sub">${me.role ? esc(me.role) + ' · ' : ''}${admin() ? '수정 권한 있음' : '보기 전용'}</p><label class="f" for="p0">현재 비밀번호</label><input id="p0" type="password"><label class="f" for="p1">새 비밀번호 (4자 이상)</label><input id="p1" type="password">${okBtn(async () => { const n = $('p1').value; if (n.length < 4) return toast('4자 이상 입력해 주세요'); if (!await checkLogin(me.nm, $('p0').value)) return toast('현재 비밀번호가 맞지 않습니다'); db.auth[me.nm] = await hashPw(n); closeSheet(); save(); toast('비밀번호를 바꿨습니다'); }, '비밀번호 변경')}<div class="btns"><button class="btn d" data-a="logout">로그아웃</button></div>`); },
+  logout() { LS.del('me'); me = null; kp = null; $('kp').hidden = true; closeSheet(); gate(); }, big() { opt.big = !opt.big; LS.set('opt', opt); document.documentElement.classList.toggle('big', opt.big); render(); }
+};
+function step(n) { const ds = H.dates(db), i = ds.indexOf(db.cur) + n; if (ds[i]) { db.cur = ds[i]; undo = []; if (kp) { kp = null; $('kp').hidden = true; } persist(); render(); } }
+document.addEventListener('click', e => { if (e.target.id === 'bg') return closeSheet(); const el = e.target.closest('[data-a]'); if (!el || el.disabled) return; if (!/^(kk|kdir|kmic|undo)$/.test(el.dataset.a)) kpCommit(); const f = A[el.dataset.a]; if (f) f(el.dataset, el); });
+/* 기록지 팀 칸에서 바로 고르기 */
+document.addEventListener('change', e => { const t = e.target; if (t.dataset && t.dataset.t === 'team') { kpCommit(); const nm = t.dataset.nm, v = t.value; edit(() => { meet().rows[nm].team = v; }); const q = [...document.querySelectorAll('select.ts')].find(x => x.dataset.nm === nm); if (q) q.focus(); } });
+document.addEventListener('keydown', e => {
+  const t = e.target, typing = /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName), modal = !$('bg').hidden; if (e.isComposing || !me) return;
+  if (modal) { if (e.key === 'Escape') { e.preventDefault(); closeSheet(); } else if (e.key === 'Enter' && t.id === 'ecnew' && t.value.trim()) { e.preventDefault(); if (!e.isComposing) A.etcAdd(); } else if (e.key === 'Enter' && t.tagName === 'INPUT' && okFn && $('sheet').querySelector('[data-a=ok]')) { e.preventDefault(); okFn(); } return; }
+  if (e.ctrlKey || e.metaKey || e.altKey) { if (typing) return; const k = e.key.toLowerCase(); if (k === 'z' || e.code === 'KeyZ') { e.preventDefault(); if (kp) kp.v = ''; doUndo(); } else if (k === 's' || e.code === 'KeyS') { e.preventDefault(); kpCommit(); if (admin()) A.saveNow(); } else if ((k === 'p' || e.code === 'KeyP') && db.cur) { e.preventDefault(); kpCommit(); printSheet(); } return; }
+  if (e.key === 'F4' && db.cur) { e.preventDefault(); kpCommit(); A.voice(); return; }
+  if (!kp || typing) return;
+  const mv = { ArrowUp:'-1,0', ArrowDown:'1,0', ArrowLeft:'0,-1', ArrowRight:'0,1' }[e.key], k = /^\d$/.test(e.key) ? e.key : mv ? 'to:' + mv : e.key === 'Tab' ? 'to:0,' + (e.shiftKey ? -1 : 1) : e.code === 'KeyA' || /^[aAㅁ]$/.test(e.key) ? 'ac' : { Enter:'next', Backspace:'del', Delete:'del', '-':'abs', Escape:'done' }[e.key];
+  if (k) { e.preventDefault(); kpKey(k); }
+});
+PCQ.addEventListener('change', () => { if (me) render(); });
+window.addEventListener('storage', e => { if (e.key === (CFG.local ? 'hu3_tick' : 'hu3_db')) { db = H.normalize(STORE.load()); if (me) { me = findMe(me.nm); me ? render() : gate(); } } });
+
+/* ═ 시작 ═ */
+const saved = LS.get('me', ''); me = findMe(saved); grpLast = H.groups(db); me ? enter() : gate(); sync.start(); if (!CFG.local && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('./sw.js').catch(() => {});
+if (!CFG.cloud) window.__hu = { get db() { return db; }, importObj, compose, hs, pbkdf2js, impSheet, composeAll, expBlob, parse:t => H.parseVoice(t, db, db.cur), drawSheet, login(n) { me = db.members.find(m => m.nm === n); enter(); }, setDb(d) { db = d; persist(); } };
+})();
+</script>
+</body>
+</html>
