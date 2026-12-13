@@ -113,9 +113,9 @@ kbd{display:inline-block;background:var(--s3);border-radius:5px;padding:1px 6px;
 @media (max-width:899px){.h1row{gap:2px}.h1row .sync{padding:8px 9px;font-size:.8rem}}
 /* ── PC 화면 ── */
 @media screen and (min-width:900px){#app,#bg,#toast,#gate{zoom:var(--z,1)}}
-/* 가로로 돌린 휴대폰·태블릿: 숫자판을 오른쪽 아래에 작게 */
-@media screen and (min-width:900px){#kp{left:auto;right:8px;bottom:8px;width:330px;margin:0;border:1px solid var(--bdr);border-radius:14px;padding:8px;box-shadow:0 6px 24px #0009}main.kpopen{padding-bottom:36px}#kp .kh .g{white-space:nowrap;font-size:.85rem}#kp .kh .mini{padding-left:7px;padding-right:7px;white-space:nowrap;font-size:.8rem}}
-@media screen and (min-width:900px) and (max-height:560px){#kp .kg button{height:40px}#kp .kg{gap:5px}}
+/* 숫자판: 입력하는 칸 옆에 뜨는 작은 창 (위치는 app.js placeKp) */
+#kp.pop{right:auto;bottom:auto;max-width:none;margin:0;border:1px solid var(--bdr);border-radius:14px;padding:8px;box-shadow:0 6px 24px #000b}#kp.pop .kg{gap:5px}#kp.pop .kg button{height:44px}#kp.pop .kh{gap:5px}#kp.pop .kh .g{white-space:nowrap;font-size:.82rem;min-width:0;overflow:hidden;text-overflow:ellipsis}#kp.pop .kh .kv{min-width:44px;font-size:1.3rem;text-align:right;flex:none}#kp.pop .kh .mini{padding-left:7px;padding-right:7px;white-space:nowrap;font-size:.78rem}
+@media (max-height:560px){#kp.pop .kg button{height:38px}}
 @media (min-width:900px){
 .pcon{display:inline}
 #app{max-width:none;margin:0;display:grid;grid-template:auto minmax(0,1fr)/204px minmax(0,1fr);grid-template-areas:"n h" "n m"}
@@ -714,7 +714,8 @@ function fitRows() {
 /* PC: 창을 키우면(최대화 등) 처음 창 크기(1440×880)를 기준으로 화면 전체를 같은 비율로 키움. 줄이지는 않음 */
 function fitZoom() { const z = PCQ.matches ? Math.min(innerWidth / 1440, innerHeight / 880) : 1; document.documentElement.style.setProperty('--z', z > 1.03 ? z.toFixed(3) : '1'); }
 fitZoom();
-let fitT; window.addEventListener('resize', () => { fitZoom(); clearTimeout(fitT); fitT = setTimeout(() => { if (me && page === 'sheet') fitRows(); }, 120); });
+$('page').addEventListener('scroll', () => { if (kp) placeKp(); }, { passive:true });
+let fitT; window.addEventListener('resize', () => { fitZoom(); clearTimeout(fitT); fitT = setTimeout(() => { if (me && page === 'sheet') fitRows(); if (kp) placeKp(); }, 120); if (kp) placeKp(); });
 const tabs = (k, list) => `<div class="tabs">${list.map(([v, l]) => `<button data-a="sub" data-k="${k}" data-v="${v}" class="${sub[k] === v ? 'on' : ''}">${l}</button>`).join('')}</div>`;
 function openSheet(title, body) { $('sheet').innerHTML = `<h2>${title}<button class="x" data-a="close" aria-label="닫기">✕</button></h2>${body}`; $('bg').hidden = false; $('sheet').scrollTop = 0; }
 function closeSheet() { stopRec(); $('bg').hidden = true; $('sheet').innerHTML = ''; }
@@ -801,15 +802,22 @@ function pSheet() {
 /* ═ 키패드 ═ */
 /* 치다 만 숫자를 저장 */
 function kpCommit() { if (kp && kp.v) { const n = +kp.v; kp.v = ''; kpPut(n); } }
-function openKp(o) { const ds = meet().rows[o.nm].ds; if (admin() && ds && (ds.mode !== 'manual' || o.k !== 'sc')) return A.ds({ nm:o.nm }); if (!admin()) return toast('회장·총무·경기이사만 입력할 수 있습니다'); closeSheet(); kp = { ...o, v:'' }; render(); const c = document.querySelector('td.sel'); if (c && kbd()) c.scrollIntoView({ block:'nearest' }); else if (c) { const p = $('page').getBoundingClientRect(), r = c.getBoundingClientRect(), lim = p.top + p.height - 300; if (r.bottom > lim || r.top < p.top) $('page').scrollTop += r.top - (p.top + 110); } }
-function closeKp() { stopRec(); kp = null; $('kp').hidden = true; render(); }
+function openKp(o) { const ds = meet().rows[o.nm].ds; if (admin() && ds && (ds.mode !== 'manual' || o.k !== 'sc')) return A.ds({ nm:o.nm }); if (!admin()) return toast('회장·총무·경기이사만 입력할 수 있습니다'); closeSheet(); kp = { ...o, v:'' }; render(); const c = document.querySelector('td.sel'); if (c && kbd()) c.scrollIntoView({ block:'nearest' }); else if (c) { const p = $('page').getBoundingClientRect(), r = c.getBoundingClientRect(), lim = p.top + p.height - 300; if (r.bottom > lim || r.top < p.top) $('page').scrollTop += r.top - (p.top + 110); } placeKp(); }
+function closeKp() { stopRec(); kp = null; $('kp').hidden = true; $('kp').classList.remove('pop'); $('kp').style.cssText = ''; render(); }
 function kpCur() { const r = meet().rows[kp.nm]; return kp.k === 'sc' ? r.sc[kp.g] : kp.k === 'hcp' ? r.hcp || null : r.av; }
 function drawKp() {
   if (kbd()) { $('kp').hidden = true; const b = document.querySelector('td.sel button'); if (!b) return; if (kp.v) { b.textContent = kp.v; b.dataset.buf = '1'; } else if (b.dataset.buf) { delete b.dataset.buf; render(); } return; }
   const c = kpCur(), K = (v, l, cls = '') => `<button data-a="kk" data-v="${v}" class="${cls}">${l}</button>`;
-  $('kp').hidden = false; $('kp').innerHTML = `<div class="kh"><span class="g">${esc(kp.nm)} · ${kp.k === 'sc' ? kp.g + 1 + '게임' : kp.k === 'hcp' ? '핸디' : 'AV'}</span>${kp.k === 'sc' ? `<button class="mini" data-a="kdir">${opt.dir === 'row' ? '→ 사람별' : '↓ 게임별'}</button><button class="mini" data-a="kk" data-v="ac" style="${acF(meet().rows[kp.nm], kp.g) ?'background:#8a4bd6;color:#fff' : ''}">Ⓐ 올커버</button>` : ''}<span class="kv">${kp.v || (c || '—')}</span></div>
+  $('kp').hidden = false; $('kp').innerHTML = `<div class="kh"><span class="g">${esc(kp.nm)} ${kp.k === 'sc' ? kp.g + 1 + 'G' : kp.k === 'hcp' ? '핸디' : 'AV'}</span>${kp.k === 'sc' ? `<button class="mini" data-a="kdir">${opt.dir === 'row' ? '→ 사람별' : '↓ 게임별'}</button><button class="mini" data-a="kk" data-v="ac" style="${acF(meet().rows[kp.nm], kp.g) ?'background:#8a4bd6;color:#fff' : ''}">Ⓐ 올커버</button>` : ''}<span class="kv">${kp.v || (c || '—')}</span></div>
   <div class="kg">${K(1, 1)}${K(2, 2)}${K(3, 3)}${K('del', '지움', 'fn')}${K(4, 4)}${K(5, 5)}${K(6, 6)}<button data-a="kmic" class="kmic ${rec ? 'lis' : ''}" aria-label="음성">${MIC}</button>${K(7, 7)}${K(8, 8)}${K(9, 9)}${K('next', '다음', 'p')}${K('abs', '결석', 'fn')}${K(0, 0)}${K('undo', '되돌리기', 'fn')}${K('done', '닫기', 'fn')}</div>`;
+  placeKp();
 }
+/* 숫자판을 입력하는 칸의 오른쪽 아래 모서리에 둠. 자리가 없으면 칸 위, 그것도 안 되면 칸 옆 */
+function placeKp() { const el = $('kp'), c = document.querySelector('td.sel'); if (!kp || kbd() || el.hidden) return; if (!c) { el.classList.remove('pop'); el.style.cssText = ''; return; }
+  el.classList.add('pop'); const vw = innerWidth, vh = innerHeight, W = Math.min(300, vw - 12); el.style.width = W + 'px'; const Hh = el.offsetHeight, r = c.getBoundingClientRect(), cl = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+  let x = cl(r.right, 6, vw - W - 6), y = r.bottom + 2;
+  if (y + Hh > vh - 6) { if (r.top - Hh - 2 >= 6) y = r.top - Hh - 2; else { y = cl(r.top, 6, Math.max(6, vh - Hh - 6)); x = r.right + 4 + W <= vw - 6 ? r.right + 4 : r.left - W - 4 >= 6 ? r.left - W - 4 : x; } }
+  el.style.left = x + 'px'; el.style.top = y + 'px'; }
 /* 입력할 수 있는 줄: 숨긴 사람과 자동 동수는 건너뜀 */
 const kpRows = () => orderNow().filter(n => { const r = meet().rows[n]; return kp && n === kp.nm || (hs(n, 1) !== 'hide' && !(r.ds && r.ds.mode !== 'manual')); });
 function kpNext() { if (kp.k !== 'sc') { const o = kpRows(), i = o.indexOf(kp.nm); if (i < o.length - 1) return openKp({ k:kp.k, nm:o[i + 1] }); return closeKp(); }
